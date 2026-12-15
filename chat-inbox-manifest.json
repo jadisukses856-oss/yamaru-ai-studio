@@ -65,6 +65,22 @@
       "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-diy-pot-botol-v2.zip",
       "dibuat": "2026-12-15",
       "ukuran": 38703649
+    },
+    {
+      "id": "paket-tutorial-yamaru-v1197",
+      "judul": "Tutorial YAMARU AI STUDIO v11.9.7",
+      "jenis": "paket",
+      "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-tutorial-yamaru-v1197.zip",
+      "dibuat": "2026-12-15",
+      "ukuran": 3743546
+    },
+    {
+      "id": "paket-tutorial-apikey-v1",
+      "judul": "Tutorial: Cara Buat API Key ElevenLabs",
+      "jenis": "paket",
+      "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-tutorial-apikey-v2.zip",
+      "dibuat": "2026-12-15",
+      "ukuran": 2951198
     }
   ]
 }
