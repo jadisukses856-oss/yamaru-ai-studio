@@ -1,0 +1,529 @@
+{
+ "packVersion": "2026.12.15.2",
+ "catatanJujur": "Tidak ada jaminan trending, viral, atau angka views. Modul-modul ini mengoptimalkan faktor yang bisa dikendalikan kreator (hook, retensi, judul, thumbnail, jadwal, evaluasi) untuk meningkatkan peluang video naik. Hasil akhir bergantung pada kualitas konten, konsistensi upload, dan respons penonton.",
+ "modules": {
+  "seo": {
+   "label": "Master SEO",
+   "ringkasan": "Judul, deskripsi, dan hashtag dioptimalkan untuk pencarian + rasa penasaran di tiap platform.",
+   "prinsip": [
+    "Judul adalah pintu masuk pencarian dan rekomendasi: gabungkan kata kunci yang dicari orang dengan celah rasa penasaran yang jujur.",
+    "Dua baris pertama deskripsi adalah yang terbaca mesin pencari dan penonton — kata kunci utama wajib di sana.",
+    "Hashtag bertingkat bekerja lebih baik daripada hashtag acak: besar untuk jangkauan, sedang untuk relevansi, niche untuk komunitas.",
+    "Kata kunci yang diucapkan di narasi awal dan tampil di teks layar memperkuat sinyal topik video."
+   ],
+   "aturan": [
+    "Judul YouTube maksimal 60 karakter agar tidak terpotong; kata kunci utama di 5 kata pertama.",
+    "Judul Shorts/TikTok/Reels: hook dulu, kata kunci menyusul — tetap spesifik, tanpa clickbait menyesatkan.",
+    "Deskripsi: baris 1 memuat kata kunci utama, baris 2 ringkasan manfaat/isi, lalu sumber (bila faktual), label AI, hashtag.",
+    "Hashtag 10-15: 3 besar (kategori luas), 5 sedang (topik), 5 niche (spesifik judul/niche kreator).",
+    "Ucapkan kata kunci utama dalam 10 detik pertama narasi dan tampilkan di teks layar scene pembuka.",
+    "Satu video satu topik utama — judul, narasi, thumbnail, dan hashtag harus membicarakan hal yang sama."
+   ],
+   "checklist": [
+    "Judul ≤60 karakter dan memuat kata kunci utama",
+    "Deskripsi 2 baris pertama memuat kata kunci",
+    "Hashtag bertingkat besar/sedang/niche",
+    "Kata kunci diucapkan di 10 detik pertama",
+    "Teks layar pembuka memuat kata kunci"
+   ],
+   "kesalahan": [
+    "Judul clickbait yang tidak ditepati isi (penonton kabur, sinyal retensi jatuh)",
+    "Hashtag spam tidak relevan",
+    "Judul terlalu panjang terpotong di hasil pencarian",
+    "Mengganti topik di tengah video tanpa jembatan"
+   ],
+   "contoh": {
+    "judulBuruk": "Video seru banget wajib nonton!!!",
+    "judulBaik": "Kenapa Kota Kuno Ini Hilang dari Peta? (54 karakter, kata kunci 'kota kuno' + celah penasaran)",
+    "deskripsi": "Kota kuno yang hilang dari peta ini menyimpan kisah yang jarang diceritakan. Dalam video ini kita menelusuri jejaknya dari peta lama sampai reruntuhannya."
+   }
+  },
+  "algoritma": {
+   "label": "Master Algoritma per Medsos",
+   "ringkasan": "Sinyal tiap platform diterjemahkan jadi aturan produksi konkret: retensi, CTR, completion, share, save, percakapan.",
+   "prinsip": [
+    "Semua platform memberi hadiah pada kepuasan penonton, bukan sekadar klik: retensi dan penyelesaian tontonan adalah sinyal inti.",
+    "Setiap platform punya sinyal unggulan berbeda — satu video dioptimalkan untuk sinyal bersama, metadata disesuaikan per platform.",
+    "Interaksi bermakna (share ke teman, simpan, balasan) berbobot lebih tinggi daripada like pasif.",
+    "Label AI yang jujur menjaga kelayakan rekomendasi; menyembunyikan AI berisiko pembatasan."
+   ],
+   "aturan": [
+    "YouTube: jaga retensi 30 detik pertama (hook + janji jelas), thumbnail memicu klik jujur (CTR), hindari jeda kosong; Shorts: akhir menyambung ke awal (loop) dan cegah swipe-away di 2 detik pertama.",
+    "TikTok: kejar completion rate dan rewatch — video >1 menit, struktur berlapis (hook → isi bernilai → penutup yang mengundang tonton ulang), pertanyaan pemicu share.",
+    "Instagram Reels: dorong share ke DM dan save — buat momen 'ini berguna buat temanmu' dan ringkasan yang layak disimpan.",
+    "Facebook: share dan komentar bermakna adalah sinyal utama; label AI wajib aktif agar video AI realistis tetap eligible rekomendasi.",
+    "Threads: balasan dan percakapan mengangkat distribusi — akhiri dengan pertanyaan yang mudah dijawab.",
+    "Semua platform: satu ide besar per video, ritme potong rapat, subtitle terbaca, audio jernih."
+   ],
+   "checklist": [
+    "Hook 2 detik pertama jelas janjinya",
+    "Tidak ada jeda kosong >2 detik",
+    "Ada momen share/save yang disengaja",
+    "Penutup mengundang komentar/rewatch",
+    "Label AI aktif di semua platform"
+   ],
+   "kesalahan": [
+    "Membuka video dengan basa-basi/logo panjang (swipe-away)",
+    "Menjanjikan hal yang tidak ada di isi (retensi anjlok)",
+    "Menutup video datar tanpa ajakan interaksi",
+    "Mengunggah slideshow diam tanpa narasi bernilai"
+   ],
+   "contoh": {
+    "youtube": "Hook 0-3 dtk: pertanyaan besar + visual konflik; menit pertama menjawab sebagian, sisanya dibuka bertahap.",
+    "tiktok": "Struktur 3 lapis: hook konflik → bukti/fakta mengejutkan → penutup yang membuat penonton menonton ulang dari awal."
+   }
+  },
+  "risetide": {
+   "label": "Master Riset Ide Konten",
+   "ringkasan": "Memilih ide dari tren format, celah kompetitor (ATM pola), kalender momen, dan seri bersambung — dengan skor peluang, bukan janji.",
+   "prinsip": [
+    "Ide yang naik biasanya pertemuan tiga hal: format yang sedang dicari penonton, sudut yang belum jenuh, dan eksekusi yang rapi.",
+    "ATM (Amati-Tiru pola-Modifikasi) berarti mempelajari pola video yang berhasil lalu membuat versi original — bukan menyalin isi.",
+    "Momen (hari besar, musim, peristiwa) memberi angin musiman; kalender momen Indonesia + global memperluas peluang.",
+    "Seri bersambung mengubah penonton sekali lewat menjadi penonton setia yang menunggu part berikutnya."
+   ],
+   "aturan": [
+    "Petakan 5-10 video teratas di niche: catat pola hook, durasi, struktur — lalu buat sudut berbeda (celah kompetitor).",
+    "Skor peluang ide (0-100) dari sinyal: kekuatan hook, kebaruan sudut, kesesuaian momen, kemudahan produksi, potensi seri. Skor adalah alat prioritas, bukan ramalan hasil.",
+    "Validasi cepat: buat 3 varian hook untuk 1 ide, pilih yang paling spesifik dan jujur sebelum produksi penuh.",
+    "Susun kalender momen 30 hari: momen Indonesia (hari besar, musim, agenda publik) + momen global yang relevan niche.",
+    "Setiap ide pemenang dirancang bisa jadi seri (Part 2, 3) dengan cliffhanger jujur."
+   ],
+   "checklist": [
+    "Pola kompetitor dipetakan, sudut berbeda ditemukan",
+    "Skor peluang dihitung dari 5 sinyal",
+    "3 varian hook dibuat dan dipilih",
+    "Momen kalender dicek",
+    "Potensi seri dinilai"
+   ],
+   "kesalahan": [
+    "Menyalin isi video kompetitor persis (melanggar originalitas & monetisasi)",
+    "Mengejar tren yang tidak nyambung niche",
+    "Memproduksi ide tanpa varian hook",
+    "Menganggap skor peluang sebagai jaminan hasil"
+   ],
+   "contoh": {
+    "ide": "Fakta kota kuno hilang dari peta",
+    "skor": "Hook 90 (pertanyaan misteri spesifik), kebaruan 75 (sudut peta lama), momen 60, produksi 80, seri 85 → peluang prioritas tinggi untuk diproduksi lebih dulu."
+   }
+  },
+  "manajemen": {
+   "label": "Master Manajemen Media Sosial",
+   "ringkasan": "Jadwal posting, konsistensi seri, rotasi format, dan siklus evaluasi 48 jam berbasis metrik nyata.",
+   "prinsip": [
+    "Konsistensi mengalahkan ledakan sesaat: jadwal tetap memberi sinyal keandalan ke penonton dan platform.",
+    "Jam posting mengikuti kebiasaan penonton Indonesia, dengan jendela global untuk penonton mancanegara.",
+    "Keputusan lanjut/ubah diambil dari data 48 jam pertama, bukan perasaan.",
+    "Rotasi format menjaga kanal segar tanpa kehilangan identitas niche."
+   ],
+   "aturan": [
+    "Jam ramai Indonesia (WIB): 06.00-08.00, 12.00-13.00, 19.00-21.00; jendela global: 19.00-22.00 WIB menjangkau Asia malam + Eropa sore.",
+    "Minimal 1 video/hari untuk kanal bertumbuh; seri bersambung di jam yang sama agar penonton hafal jadwal.",
+    "Rotasi format mingguan: 60% format andalan niche, 25% format eksplorasi, 15% momen/tren.",
+    "Evaluasi 48 jam: lihat retensi rata-rata, CTR thumbnail (YouTube), share rate, dan komentar bermakna → putuskan: lanjutkan seri, ubah hook, ganti thumbnail, atau perbaiki struktur.",
+    "Catat setiap keputusan di kalender konten agar pola pemenang terakumulasi."
+   ],
+   "checklist": [
+    "Jadwal posting tetap per platform",
+    "Seri di jam yang sama",
+    "Rotasi format mingguan terencana",
+    "Evaluasi 48 jam dilakukan dengan angka nyata",
+    "Keputusan tercatat di kalender"
+   ],
+   "kesalahan": [
+    "Posting acak tanpa jadwal",
+    "Mengganti niche tiap minggu",
+    "Menilai video dari views saja tanpa retensi/share",
+    "Mengulang format gagal tanpa mengubah hook/thumbnail"
+   ],
+   "contoh": {
+    "evaluasi": "48 jam: retensi 68%, CTR 7,2%, share rate tinggi → lanjutkan seri dengan hook serupa. Retensi 32% → perbaiki 10 detik pertama sebelum membuat part berikutnya."
+   }
+  },
+  "hook": {
+   "label": "Master Hook",
+   "ringkasan": "2 detik pertama visual + teks + suara selaras, curiosity gap jujur, janji spesifik yang ditepati isi.",
+   "prinsip": [
+    "Penonton memutuskan lanjut atau pergi dalam 2 detik pertama — hook adalah kontrak janji video.",
+    "Curiosity gap yang jujur menampilkan taruhan tetapi menyembunyikan hasil; clickbait menyesatkan menghancurkan retensi.",
+    "Visual, teks layar, dan suara harus mengatakan hal yang sama di detik pertama (satu pesan, tiga saluran).",
+    "Pola interupsi (gerakan, kontras, pertanyaan) menghentikan jempol — lalu isi harus menepati janjinya."
+   ],
+   "aturan": [
+    "Detik 0-2: visual konflik/emosi besar + teks hook maks 4 kata + narasi langsung ke taruhan — tanpa intro/logo.",
+    "Pilih SATU formula: PILIHAN MUSTAHIL, RAHASIA, AKHIR DULU, ANGKA+TARUHAN (angka hanya bila benar), PERTANYAAN MENGGANTUNG.",
+    "Janji hook wajib ditepati sebelum 60% durasi; jawaban penuh boleh di akhir, tetapi penonton harus merasa maju.",
+    "Sisipkan penahan tengah (cliffhanger kecil) agar penonton melewati titik bosan.",
+    "Akhir video: jawab janji + buka pertanyaan baru untuk komentar/seri berikutnya."
+   ],
+   "checklist": [
+    "Hook tampil di detik 0 (visual+teks+suara)",
+    "Satu formula hook dipilih dan konsisten",
+    "Janji hook ditepati isi",
+    "Ada penahan di tengah video",
+    "Penutup menjawab + membuka pertanyaan"
+   ],
+   "kesalahan": [
+    "Membuka dengan 'halo guys' atau logo (2 detik terbuang)",
+    "Hook menjanjikan hal yang tidak ada di video",
+    "Teks hook >4 kata tidak terbaca",
+    "Visual detik pertama tidak nyambung narasi"
+   ],
+   "contoh": {
+    "buruk": "Halo semua, di video kali ini kita akan membahas…",
+    "baik": "Visual: kota kuno di peta lama. Teks: 'HILANG DARI PETA?' Narasi: 'Kota ini pernah ada di semua peta — lalu menghilang.'"
+   }
+  },
+  "thumbnail": {
+   "label": "Master Thumbnail",
+   "ringkasan": "Satu wajah/emosi besar atau satu objek dominan, teks maks 4 kata terbaca seukuran kuku, kontras tinggi, A/B 2 varian.",
+   "prinsip": [
+    "Thumbnail bersaing dalam ukuran seukuran kuku — kesederhanaan menang atas detail.",
+    "Satu subjek dominan + satu emosi jelas terbaca lebih cepat daripada banyak elemen.",
+    "Teks thumbnail melengkapi judul, bukan mengulang judul.",
+    "Konsistensi seri (warna/komposisi khas) membuat penonton mengenali kanal dalam sekejap."
+   ],
+   "aturan": [
+    "Satu wajah dengan emosi besar ATAU satu objek dominan memenuhi 50-60% frame; mata di sepertiga atas bila ada orang.",
+    "Teks maks 4 kata, huruf tebal kontras, terbaca saat diperkecil seukuran kuku.",
+    "Kontras warna: subjek terang di latar gelap (atau sebaliknya), hindari warna menyatu.",
+    "Komposisi sepertiga: subjek di dua pertiga atas, bagian bawah bersih untuk teks hook.",
+    "Buat 2 varian cover (A/B): beda emosi/ekspresi atau beda sudut — pilih dari respons 48 jam (CTR).",
+    "Thumbnail wajib jujur: visual dan teks harus benar-benar ada di isi video."
+   ],
+   "checklist": [
+    "Satu subjek dominan 50-60% frame",
+    "Teks ≤4 kata terbaca seukuran kuku",
+    "Kontras warna tinggi",
+    "2 varian A/B disiapkan",
+    "Visual jujur sesuai isi"
+   ],
+   "kesalahan": [
+    "Terlalu banyak elemen kecil",
+    "Teks panjang menutupi subjek",
+    "Wajah datar tanpa emosi",
+    "Thumbnail menjanjikan adegan yang tidak ada di video"
+   ],
+   "contoh": {
+    "varianA": "Close-up wajah terkejut + peta kuno di tangan, teks 'HILANG DARI PETA?'",
+    "varianB": "Objek dominan: gerbang kota kuno tertutup kabut, teks 'KOTA YANG LENYAP'"
+   }
+  },
+  "retensi": {
+   "label": "Master Retensi & Storytelling",
+   "ringkasan": "Kurva retensi dijaga dari hook sampai payoff: open loop, eskalasi tiap 15-20 detik, loop ending.",
+   "prinsip": [
+    "Penonton bertahan karena pertanyaan yang belum terjawab — open loop adalah mesin retensi.",
+    "Retensi jatuh di titik datar; eskalasi kecil tiap 15-20 detik (fakta baru, konflik naik, visual berubah) menahan penonton melewati titik bosan.",
+    "Informasi menumpuk di awal membuat penonton merasa sudah tahu semuanya lalu pergi.",
+    "Akhir yang menyambung ke awal (loop) menaikkan tontonan ulang, terutama di Shorts/TikTok."
+   ],
+   "aturan": [
+    "Struktur kurva: hook (janji) → open loop (pertanyaan besar dibuka) → eskalasi tiap 15-20 detik → payoff (janji ditepati) → loop ending (kalimat akhir menyambung ke hook).",
+    "Sisipkan pola interupsi visual tiap pergantian scene: sudut kamera, skala subjek, atau cahaya berubah nyata.",
+    "Cliffhanger tengah di sekitar 50% durasi: fakta/konflik baru yang membuat penonton menunggu paruh kedua.",
+    "Jangan menumpuk informasi di awal: satu fakta besar per scene, jawaban dibuka bertahap.",
+    "Payoff wajib sebelum 90% durasi; sisa 10% untuk penutup + pertanyaan komentar."
+   ],
+   "checklist": [
+    "Open loop dibuka di 5 detik pertama",
+    "Eskalasi tiap 15-20 detik",
+    "Cliffhanger di tengah video",
+    "Payoff sebelum 90% durasi",
+    "Loop ending menyambung ke hook"
+   ],
+   "kesalahan": [
+    "Membuka semua jawaban di awal (tidak ada alasan menonton sampai akhir)",
+    "Scene datar berurutan tanpa perubahan visual/konflik",
+    "Payoff tidak pernah datang (penonton merasa ditipu)",
+    "Menutup video mendadak tanpa penutup"
+   ],
+   "contoh": {
+    "kurva": "0-3 dtk hook 'HILANG DARI PETA?' → 3-15 dtk open loop (kota ini ada di peta 1800) → 15-35 dtk eskalasi (peta berikutnya kosong) → 35-50 dtk cliffhanger (satu nama tersisa) → 50-58 dtk payoff → 58-60 dtk loop: '…dan peta itu masih ada sampai hari ini.'"
+   }
+  },
+  "audio": {
+   "label": "Master Audio & Musik Aman",
+   "ringkasan": "Musik bebas lisensi yang aman monetisasi, narasi dominan jernih, suara konsisten per seri.",
+   "prinsip": [
+    "Musik berhak cipta tanpa lisensi memicu klaim Content ID dan memotong penghasilan — keamanan lisensi lebih penting daripada lagu tren.",
+    "Narasi adalah bintang audio: musik latar mendukung, tidak menenggelamkan suara.",
+    "Suara narator yang konsisten membangun identitas seri yang dikenali penonton."
+   ],
+   "aturan": [
+    "Gunakan hanya musik bebas lisensi/royalty-free dari pustaka resmi platform atau sumber berlisensi jelas; catat sumber musik di paket upload.",
+    "Level: narasi dominan (target -12 s.d. -18 LUFS), musik latar jauh di bawah narasi; turunkan musik otomatis saat narasi bicara (ducking).",
+    "Satu suara narator konsisten per seri; ganti suara hanya di seri baru.",
+    "Hindari lagu tren berhak cipta untuk video monetisasi, kecuali memakai audio resmi dari pustaka platform dengan syaratnya.",
+    "Periksa tidak ada dengung/clipping; jeda antar-scene bersih."
+   ],
+   "checklist": [
+    "Musik bebas lisensi + sumber tercatat",
+    "Narasi dominan, musik tidak menenggelamkan",
+    "Suara konsisten per seri",
+    "Tidak ada clipping/dengung"
+   ],
+   "kesalahan": [
+    "Memakai lagu populer tanpa lisensi (klaim & demonetisasi)",
+    "Musik lebih keras dari narasi",
+    "Suara narator berganti-ganti dalam satu seri"
+   ],
+   "contoh": {
+    "catatan": "Musik latar: pustaka audio resmi platform (bebas lisensi untuk kreator). Narasi -14 LUFS, musik ducking -12 dB di bawah narasi."
+   }
+  },
+  "subtitle": {
+   "label": "Master Subtitle & Aksesibilitas",
+   "ringkasan": "Subtitle karaoke terbaca di semua ukuran layar, kata kunci ditebalkan, versi Inggris untuk jangkauan global.",
+   "prinsip": [
+    "Mayoritas penonton menonton tanpa suara di awal — subtitle adalah jembatan retensi, bukan hiasan.",
+    "Subtitle harus terbaca dalam 1 detik: kontras tinggi, ukuran cukup, posisi aman dari tombol UI platform.",
+    "Versi subtitle Inggris membuka penonton mancanegara untuk topik universal."
+   ],
+   "aturan": [
+    "Karaoke per kata/frasa pendek (maks 5-6 kata per baris), huruf tebal dengan outline/shadow kontras.",
+    "Posisi subtitle di zona aman: hindari 15% terbawah (tertutup UI TikTok/Reels) dan tepi kanan (tombol aksi).",
+    "Tebalkan/warnai kata kunci penting (angka, nama, kata taruhan) agar mata menangkap inti.",
+    "Sediakan file .srt Bahasa Indonesia dan versi Inggris pada paket upload untuk topik universal.",
+    "Subtitle wajib sinkron dengan suara; periksa tidak ada kata terpotong di tepi layar."
+   ],
+   "checklist": [
+    "Karaoke terbaca seukuran layar HP",
+    "Posisi aman dari UI platform",
+    "Kata kunci ditebalkan",
+    "SRT ID tersedia, EN untuk topik universal",
+    "Sinkron dengan suara"
+   ],
+   "kesalahan": [
+    "Subtitle kecil tanpa kontras",
+    "Teks tertutup tombol UI platform",
+    "Subtitle tidak sinkron (penonton bingung)",
+    "Baris terlalu panjang memenuhi layar"
+   ],
+   "contoh": {
+    "baris": "Kota ini HILANG dari peta (kata HILANG ditebalkan kuning, posisi di atas zona UI bawah)"
+   }
+  },
+  "cta": {
+   "label": "Master CTA & Konversi",
+   "ringkasan": "Satu CTA utama per video, berjenjang dari komentar sampai produk, tanpa mengganggu retensi.",
+   "prinsip": [
+    "CTA yang terlalu banyak membingungkan; satu CTA utama yang jelas mengalahkan lima ajakan lemah.",
+    "CTA bekerja bila penonton sudah menerima nilai — minta setelah memberi.",
+    "Funnel yang sehat: tonton → komentar → follow → bio → produk; tiap video mendorong satu langkah."
+   ],
+   "aturan": [
+    "Satu CTA utama per video; pilih jenjangnya: komentar (pertanyaan spesifik) → follow (janji seri berikutnya) → klik bio → produk.",
+    "Penempatan: awal tanpa CTA (jaga hook), tengah ajakan halus di cliffhanger ('tonton sampai akhir'), akhir CTA utama.",
+    "Pertanyaan komentar harus mudah dijawab dalam 3 kata (pilihan A/B, pengalaman pribadi).",
+    "Untuk funnel produk: sebut manfaat konkret + arahkan ke bio/pinned comment; tanpa janji penghasilan/hasil.",
+    "CTA visual (teks layar) selaras dengan CTA suara di momen yang sama."
+   ],
+   "checklist": [
+    "Satu CTA utama dipilih",
+    "CTA akhir setelah payoff",
+    "Pertanyaan komentar mudah dijawab",
+    "Funnel bio/pinned comment siap",
+    "Tanpa janji penghasilan/hasil"
+   ],
+   "kesalahan": [
+    "Meminta follow di detik pertama sebelum memberi nilai",
+    "Lima CTA sekaligus",
+    "CTA produk dengan klaim hasil pasti",
+    "Pertanyaan komentar terlalu sulit/umum"
+   ],
+   "contoh": {
+    "ctaAkhir": "Menurutmu kota ini hilang karena bencana atau sengaja dihapus? Tulis A atau B di komentar — part 2 kita bedah petanya."
+   }
+  },
+  "seri": {
+   "label": "Master Seri & Loyalitas",
+   "ringkasan": "Seri bersambung dengan tokoh konsisten, callback antar-episode, dan jadwal rilis yang dihafal penonton.",
+   "prinsip": [
+    "Penonton setia lahir dari kelanjutan: seri memberi alasan untuk kembali besok.",
+    "Konsistensi tokoh, gaya visual, dan suara membuat seri terasa satu dunia.",
+    "Callback (mengingatkan momen episode lalu) memberi hadiah pada penonton lama dan rasa penasaran pada penonton baru."
+   ],
+   "aturan": [
+    "Rancang seri minimal 3 part: Part 1 membuka konflik, Part 2 menaikkan taruhan, Part 3 payoff + jembatan seri berikutnya.",
+    "Tokoh, pakaian, gaya visual, dan suara narator sama persis antar-part.",
+    "Sisipkan callback singkat di awal part lanjutan (maks 5 detik) tanpa mengulang isi part lalu.",
+    "Judul seri konsisten: nama seri + Part N + hook part ini.",
+    "Rilis seri di jam yang sama pada hari berurutan; kumpulkan dalam playlist/koleksi."
+   ],
+   "checklist": [
+    "Tokoh & gaya konsisten antar-part",
+    "Callback ≤5 detik di awal part lanjutan",
+    "Judul memuat nama seri + Part N",
+    "Jadwal rilis seri tetap",
+    "Playlist/koleksi dibuat"
+   ],
+   "kesalahan": [
+    "Tokoh berubah wajah/pakaian antar-part",
+    "Part 2 mengulang isi Part 1",
+    "Seri berhenti tanpa payoff",
+    "Judul seri tidak konsisten sehingga sulit diikuti"
+   ],
+   "contoh": {
+    "judul": "Misteri Peta Hilang — Part 2: Satu Nama Tersisa"
+   }
+  },
+  "analitik": {
+   "label": "Master Analitik & Eksperimen",
+   "ringkasan": "Eksperimen satu variabel per uji, keputusan dari data 48 jam nyata, jurnal eksperimen tercatat.",
+   "prinsip": [
+    "Perbaikan tanpa data adalah tebakan; data 48 jam pertama cukup untuk keputusan arah.",
+    "Satu variabel per eksperimen (hook ATAU thumbnail ATAU jam posting) agar sebab-akibat terbaca.",
+    "Ambang keputusan ditetapkan sebelum melihat hasil, bukan sesudahnya."
+   ],
+   "aturan": [
+    "A/B thumbnail: 2 varian cover, nilai CTR setelah 48 jam (YouTube) atau views awal; varian pemenang jadi pola seri berikutnya.",
+    "A/B hook: video berikutnya memakai formula hook berbeda pada topik serupa; bandingkan retensi 30 detik pertama.",
+    "Ambang contoh: retensi ≥60% lanjutkan pola; 40-59% perbaiki penahan tengah; <40% ganti hook. CTR ≥6% pertahankan gaya thumbnail; <6% uji varian B.",
+    "Catat tiap eksperimen di Jurnal Eksperimen Analisa PROYEK: variabel, varian, angka nyata, keputusan.",
+    "Pengguna memasukkan angka dari analitik platform — aplikasi tidak mengarang data."
+   ],
+   "checklist": [
+    "Satu variabel per eksperimen",
+    "Ambang keputusan ditetapkan di awal",
+    "Angka 48 jam dimasukkan dari analitik nyata",
+    "Jurnal eksperimen terisi",
+    "Keputusan diterapkan di video berikutnya"
+   ],
+   "kesalahan": [
+    "Mengubah hook+thumbnail+jam sekaligus (tidak tahu mana yang bekerja)",
+    "Menilai dari views saja",
+    "Tidak mencatat eksperimen sehingga pola pemenang hilang",
+    "Menganggap satu video gagal berarti niche gagal"
+   ],
+   "contoh": {
+    "eksperimen": "Variabel: thumbnail. A: wajah terkejut. B: objek dominan. 48 jam: CTR A 4,1% vs B 7,3% → pola B dipakai untuk seri ini."
+   }
+  },
+  "keamanan": {
+   "label": "Master Keamanan Akun & Kepatuhan",
+   "ringkasan": "Label AI, hak cipta, dan aturan platform dijaga agar akun sehat dan video tetap eligible rekomendasi.",
+   "prinsip": [
+    "Akun yang sehat adalah aset: satu pelanggaran berat bisa menghapus jangkauan bertahun-tahun.",
+    "Kejujuran label AI menjaga kelayakan rekomendasi; menyembunyikan AI berisiko pembatasan distribusi.",
+    "Konten original bernilai adalah syarat monetisasi di semua platform — repetisi massal ditolak."
+   ],
+   "aturan": [
+    "Label AI aktif: YouTube 'AI use: Yes', TikTok switch Konten AI ON, IG/FB 'Add AI label' ON (termasuk suara AI realistis).",
+    "Hak cipta: gambar, musik, dan klip hanya dari sumber berlisensi/original; jangan menayangkan ulang karya orang.",
+    "Hindari konten repetitif/massal tanpa nilai baru, engagement bait menipu, dan klaim menyesatkan (termasuk clickbait yang tidak ditepati).",
+    "SARA & UU ITE: Penjaga Konten memeriksa naskah; jangan menuduh orang nyata tanpa fakta bersumber.",
+    "Kesehatan akun: jadwal upload wajar (hindari spam puluhan video/jam), balas komentar secara manusiawi, patuhi batas otomasi."
+   ],
+   "checklist": [
+    "Label AI aktif di platform tujuan",
+    "Semua aset berlisensi/original",
+    "Tidak ada engagement bait/clikbait menyesatkan",
+    "Penjaga Konten LOLOS",
+    "Jadwal upload wajar, bukan spam"
+   ],
+   "kesalahan": [
+    "Upload tanpa label AI",
+    "Memakai musik/gambar berhak cipta tanpa lisensi",
+    "Video repetitif hasil template tanpa nilai baru",
+    "Spam upload mengejar kuantitas"
+   ],
+   "contoh": {
+    "checklist": "Sebelum posting: label AI ON ✓ musik pustaka resmi ✓ naskah LOLOS Penjaga Konten ✓ judul jujur sesuai isi ✓"
+   }
+  },
+  "lokalisasi": {
+   "label": "Master Lokalisasi Global",
+   "ringkasan": "Versi Inggris untuk topik universal: subtitle EN, judul dwibahasa, jam zona global.",
+   "prinsip": [
+    "Topik universal (sains, sejarah, misteri, hewan) bisa menembus penonton mancanegara dengan subtitle Inggris yang rapi.",
+    "Judul dwibahasa menjaga penonton Indonesia sambil membuka pintu pencarian global.",
+    "Idiom lokal yang tidak diterjemahkan membuat penonton global bingung — jelaskan atau ganti padanan universal."
+   ],
+   "aturan": [
+    "Untuk topik universal: sertakan subtitle EN (.srt) dan judul EN pada paket upload; judul utama tetap Bahasa Indonesia + EN dalam kurung bila muat.",
+    "Posting di jendela global 19.00-22.00 WIB (Asia malam, Eropa sore, Amerika pagi) untuk video target global.",
+    "Hindari idiom/singkatan lokal tanpa penjelasan pada video global; gunakan istilah universal.",
+    "Hashtag campuran: niche Indonesia + hashtag global bahasa Inggris yang relevan.",
+    "Kata kunci Inggris dimasukkan di deskripsi agar terbaca pencarian global."
+   ],
+   "checklist": [
+    "Topik dinilai universal atau lokal",
+    "Subtitle EN disertakan bila universal",
+    "Judul dwibahasa disiapkan",
+    "Jam posting jendela global",
+    "Hashtag global relevan ditambah"
+   ],
+   "kesalahan": [
+    "Memaksa semua video jadi global padahal topiknya sangat lokal",
+    "Subtitle EN hasil terjemahan kaku tanpa cek",
+    "Judul EN clickbait yang tidak sesuai isi"
+   ],
+   "contoh": {
+    "judul": "Kenapa Kota Kuno Ini Hilang dari Peta? (Why Did This Ancient City Vanish From Maps?)"
+   }
+  },
+  "monetisasi": {
+   "label": "Master Monetisasi",
+   "ringkasan": "Jalur penghasilan sah dipetakan dengan syaratnya — tanpa janji angka, fokus pada kelayakan dan originalitas.",
+   "prinsip": [
+    "Penghasilan kreator adalah hasil kelayakan + konsistensi, bukan janji platform atau aplikasi mana pun.",
+    "Originalitas adalah syarat inti semua program monetisasi; konten daur ulang tanpa nilai baru ditolak.",
+    "Diversifikasi jalur (iklan, affiliate, produk sendiri) membuat penghasilan lebih tahan guncangan algoritma."
+   ],
+   "aturan": [
+    "YouTube Partner Program: kejar ambang kelayakan (per 1 Feb 2027: 8.000 jam tonton publik/12 bulan atau 20 jt views Shorts/90 hari untuk monetisasi penuh) dengan konten original bernilai.",
+    "TikTok: video >1 menit original Full HD untuk rewards; hindari slideshow tidak original.",
+    "Affiliate & produk digital sendiri (mis. Lynk): promosikan dengan jujur, labeli konten promosi, tanpa klaim penghasilan.",
+    "Jaga label AI dan hak cipta bersih — pelanggaran menutup pintu monetisasi.",
+    "Larangan keras di konten: janji penghasilan, testimoni karangan, klaim views pasti."
+   ],
+   "checklist": [
+    "Jalur monetisasi dipilih dan syaratnya dipahami",
+    "Konten original bernilai",
+    "Label AI & hak cipta bersih",
+    "Promosi jujur tanpa janji hasil",
+    "Konsistensi jadwal menuju ambang kelayakan"
+   ],
+   "kesalahan": [
+    "Menjanjikan penghasilan di konten/landing",
+    "Mengunggah ulang konten orang demi mengejar jam tonton",
+    "Mengabaikan label AI sampai akun dibatasi"
+   ],
+   "contoh": {
+    "langkah": "Fokus 90 hari: 1 video/hari original >1 menit, evaluasi 48 jam tiap video, bangun seri andalan — ambang kelayakan dikejar dari akumulasi tontonan nyata, bukan jalan pintas."
+   }
+  },
+  "produksicepat": {
+   "label": "Master Produksi Cepat",
+   "ringkasan": "Batch produksi seri dan template per format agar konsisten dengan waktu terbatas (target kreator 3 jam/hari).",
+   "prinsip": [
+    "Konsistensi menang atas kesempurnaan: sistem produksi yang ringan membuat jadwal bertahan.",
+    "Batch menghemat waktu: riset sekali untuk satu seri, produksi berurutan, render antre.",
+    "Aset sendiri yang sah boleh didaur ulang (klip, latar, musik berlisensi) — aset orang lain tidak."
+   ],
+   "aturan": [
+    "Batch mingguan: 1 sesi riset ide (5-7 ide berskor peluang) → produksi seri berurutan → render antre → jadwalkan upload.",
+    "Template per format: Master Skill format + hook + thumbnail varian disiapkan sekali, dipakai berulang dengan isi baru.",
+    "Target realistis 3 jam/hari: 30 mnt riset/ide, 90 mnt produksi 2 video, 30 mnt upload+balas komen, 30 mnt evaluasi.",
+    "Daur ulang aset sah: klip sendiri, cover varian, musik berlisensi yang sama untuk identitas seri.",
+    "Antrean render: selesaikan naskah semua part dulu, render berurutan tanpa menunggu satu-satu."
+   ],
+   "checklist": [
+    "Batch ide mingguan berskor peluang",
+    "Template format siap pakai",
+    "Render antre berurutan",
+    "Jadwal upload terjadwal otomatis",
+    "Evaluasi masuk slot harian"
+   ],
+   "kesalahan": [
+    "Produksi satu-satu tanpa batch (waktu habis di persiapan)",
+    "Menunggu render sambil tidak mengerjakan apa-apa",
+    "Mengejar kuantitas dengan mengorbankan originalitas"
+   ],
+   "contoh": {
+    "jadwal": "Senin: riset 7 ide. Selasa-Kamis: produksi 2 video/hari (batch seri). Jumat: evaluasi 48 jam + eksperimen. Upload terjadwal 19.30 WIB tiap hari."
+   }
+  }
+ }
+}
