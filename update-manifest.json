@@ -1,16 +1,1 @@
-{
- "minVersion": "11.0.0",
- "notes": "v11.9.6 Skor Cepat: skor kesiapan upload dua tahap (skor awal dari metadata, target desain ±1 detik bukan jaminan; pemeriksaan gambar menyusul dengan progres), cache analisa untuk file yang tidak berubah, pemeriksaan gambar paket tanpa membongkar seluruh zip, grid PROYEK dari thumbnail kecil, antrean analisa satu per satu. Plus: AI & akun manual makin aman tersimpan (jalur muat/simpan diperkuat, tidak tertimpa, hanya hilang bila dihapus manual) dan kotak centang tampil/sembunyi isi tiap kartu (bawaan semua tampil, pilihan tersimpan). Daftar cek dan rumus skor sama seperti v11.9.5.",
- "skillPack": {
-  "notes": "Paket Master Skill v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format.",
-  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
-  "version": "2026.12.15.1"
- },
- "systemSkillPack": {
-  "notes": "Paket Master Skill Sistem v2026.12.15.2: 16 modul berkelompok (Konten: Hook, Retensi & Storytelling, Thumbnail, SEO, Riset Ide; Distribusi: Algoritma, Manajemen, Lokalisasi Global, CTA & Konversi; Kualitas: Audio & Musik Aman, Subtitle & Aksesibilitas, Seri & Loyalitas; Bisnis: Analitik & Eksperimen, Monetisasi, Keamanan Akun, Produksi Cepat) dengan prinsip, aturan terapan, checklist, kesalahan dihindari, dan contoh per modul.",
-  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json",
-  "version": "2026.12.15.2"
- },
- "version": "11.9.6",
- "zipUrl": "https://lynk.id/yamaru678"
-}
+{"minVersion":"11.0.0","notes":"v11.9.7 Tutorial & Desain Simetris: menu TUTORIAL baru di dalam aplikasi — video Tutorial YAMARU AI STUDIO (upgrade v11.9.7) dan Cara Buat API Key ElevenLabs bisa diputar langsung, dan keduanya otomatis masuk kartu PROYEK lewat Kotak Masuk. Tampilan panel diperbarui menjadi sistem desain simetris elegan terstruktur: kartu sejajar dengan judul bergaris pemisah, tombol sama tinggi, ubin gaya visual sama rata, kartu Proyek sama tinggi dengan tombol aksi sejajar di bawah — lebih mudah dipakai. Bantuan chat kini menjawab cara buat API key ElevenLabs dan lokasi menu Tutorial. Semua fitur v11.9.6 (Skor Cepat dua tahap, cache analisa, kotak centang kartu, persistensi entri manual, Rantai Cadangan Suara) tetap utuh; daftar cek dan rumus skor tidak berubah.","skillPack":{"notes":"Paket Master Skill v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format.","url":"https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json","version":"2026.12.15.1"},"systemSkillPack":{"notes":"Paket Master Skill Sistem v2026.12.15.2: 16 modul berkelompok (Konten: Hook, Retensi & Storytelling, Thumbnail, SEO, Riset Ide; Distribusi: Algoritma, Manajemen, Lokalisasi Global, CTA & Konversi; Kualitas: Audio & Musik Aman, Subtitle & Aksesibilitas, Seri & Loyalitas; Bisnis: Analitik & Eksperimen, Monetisasi, Keamanan Akun, Produksi Cepat) dengan prinsip, aturan terapan, checklist, kesalahan dihindari, dan contoh per modul.","url":"https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json","version":"2026.12.15.2"},"version":"11.9.7","zipUrl":"https://lynk.id/yamaru678"}
