@@ -1,16 +1,16 @@
 {
- "version": "11.9.3",
- "minVersion": "11.0.0",
- "zipUrl": "https://lynk.id/yamaru678",
- "notes": "v11.9.3: 16 Master Skill Sistem terintegrasi ke naskah (Hook, Retensi, CTA), cover (Thumbnail), paket upload & Auto Upload (SEO, Algoritma, Audio aman, Subtitle SRT ID/EN, CTA funnel Lynk, Lokalisasi EN, checklist Keamanan), ide konten (Riset Ide berskor peluang), Mode Series (Seri & Loyalitas), Analisa PROYEK (Evaluasi 48 jam + Jurnal Eksperimen), dan laporan Agen AI (Manajemen, Monetisasi, Produksi Cepat). Bahasa peluang — tanpa jaminan trending/views/penghasilan. Jalur online resmi, importer dual-skema, kartu PROYEK otomatis, Mode Pemilik/Pembeli tetap utuh.",
- "skillPack": {
-  "version": "2026.12.15.1",
-  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
-  "notes": "Paket Master Skill v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format."
- },
- "systemSkillPack": {
-  "version": "2026.12.15.2",
-  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json",
-  "notes": "Paket Master Skill Sistem v2026.12.15.2: 16 modul berkelompok (Konten: Hook, Retensi & Storytelling, Thumbnail, SEO, Riset Ide; Distribusi: Algoritma, Manajemen, Lokalisasi Global, CTA & Konversi; Kualitas: Audio & Musik Aman, Subtitle & Aksesibilitas, Seri & Loyalitas; Bisnis: Analitik & Eksperimen, Monetisasi, Keamanan Akun, Produksi Cepat) dengan prinsip, aturan terapan, checklist, kesalahan dihindari, dan contoh per modul."
- }
+  "version": "11.9.4",
+  "minVersion": "11.0.0",
+  "zipUrl": "https://lynk.id/yamaru678",
+  "notes": "v11.9.4: jaminan persistensi entri manual (AI manual, akun sosmed, akun Google, API key, token tersimpan permanen; hapus hanya manual) + Cadangan Pengaturan ekspor/impor + cadangan otomatis + log jumlah entri dimuat.",
+  "skillPack": {
+    "version": "2026.12.15.1",
+    "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
+    "notes": "Paket Master Skill v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format."
+  },
+  "systemSkillPack": {
+    "version": "2026.12.15.2",
+    "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json",
+    "notes": "Paket Master Skill Sistem v2026.12.15.2: 16 modul berkelompok (Konten: Hook, Retensi & Storytelling, Thumbnail, SEO, Riset Ide; Distribusi: Algoritma, Manajemen, Lokalisasi Global, CTA & Konversi; Kualitas: Audio & Musik Aman, Subtitle & Aksesibilitas, Seri & Loyalitas; Bisnis: Analitik & Eksperimen, Monetisasi, Keamanan Akun, Produksi Cepat) dengan prinsip, aturan terapan, checklist, kesalahan dihindari, dan contoh per modul."
+  }
 }
