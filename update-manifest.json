@@ -1,11 +1,11 @@
 {
+  "version": "11.9.2",
   "minVersion": "11.0.0",
-  "notes": "v11.9.1: importer Paket Scene dual-skema (paket chat terbaca penuh: teks, cover, durasi), Kotak Masuk Otomatis via manifest (video chat masuk kartu PROYEK sendiri), kartu PROYEK otomatis, Mode Pemilik/Pembeli, Master Skill 201 format. Penjaga Konten, lisensi, blur data pribadi tetap utuh.",
-  "version": "11.9.1",
   "zipUrl": "https://lynk.id/yamaru678",
+  "notes": "v11.9.2: jalur online resmi aktif (upgrade, Master Skill, pengumuman, verifikasi lisensi, Kotak Masuk Otomatis terhubung ke repo resmi Yamaru Apps). Importer Paket Scene dual-skema, kartu PROYEK otomatis, Mode Pemilik/Pembeli, Master Skill 201 format. Penjaga Konten, lisensi, blur data pribadi tetap utuh.",
   "skillPack": {
     "version": "2026.12.15.1",
-    "url": "https://raw.githubusercontent.com/yamaru-apps/yamaru-ai-studio/main/master-skills-pack.json",
-    "notes": "Paket Master Skill awal v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format."
+    "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
+    "notes": "Paket Master Skill v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format."
   }
 }
