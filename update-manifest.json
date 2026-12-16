@@ -2,11 +2,11 @@
  "version": "11.9.8",
  "minVersion": "11.0.0",
  "zipUrl": "https://lynk.id/yamaru678",
- "notes": "Upgrade v2026.12.16.7: standar gerak mulut & lip-sync wajib di Master Skill Film Dunia Terpadu (arahan berbicara di prompt dialog, QC gerak mulut, teknik off-screen/reaction shot) di atas v2026.12.16.6.",
+ "notes": "Upgrade v2026.12.16.10: 3 format ATM baru dari video pemilik — Musuh Jadi Sekutu (kriminal), Kolosal Kerajaan (legenda Indonesia), Dracin CEO (nikah paksa identitas rahasia). Total 244 format.",
  "skillPack": {
-  "version": "2026.12.16.5",
+  "version": "2026.12.16.10",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
-  "notes": "239 Master Skill Format: standar sinematik + ATM sinema 14 negara + standar profesional dunia."
+  "notes": "244 Master Skill Format termasuk Musuh Jadi Sekutu, Kolosal Kerajaan, Dracin CEO."
  },
  "systemSkillPack": {
   "version": "2026.12.16.7",

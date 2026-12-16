@@ -1,11 +1,11 @@
 {
- "packVersion": "2026.12.16.5",
+ "packVersion": "2026.12.16.10",
  "app": "YAMARU AI STUDIO",
- "count": 239,
+ "count": 244,
  "skills": {
   "dracin": {
    "formatId": "dracin",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Drama Cina (Dracin)",
    "cluster": "cerita",
    "factual": false,
@@ -53,7 +53,7 @@
   },
   "dongeng": {
    "formatId": "dongeng",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Dongeng Anak",
    "cluster": "cerita",
    "factual": false,
@@ -101,7 +101,7 @@
   },
   "ceritarakyat": {
    "formatId": "ceritarakyat",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Cerita Rakyat",
    "cluster": "cerita",
    "factual": false,
@@ -149,7 +149,7 @@
   },
   "fabel": {
    "formatId": "fabel",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fabel Hewan",
    "cluster": "cerita",
    "factual": false,
@@ -197,7 +197,7 @@
   },
   "legenda": {
    "formatId": "legenda",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Legenda & Mitos",
    "cluster": "cerita",
    "factual": false,
@@ -245,7 +245,7 @@
   },
   "mitologi": {
    "formatId": "mitologi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Mitologi Dunia",
    "cluster": "cerita",
    "factual": true,
@@ -293,7 +293,7 @@
   },
   "thriller": {
    "formatId": "thriller",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Thriller",
    "cluster": "cerita",
    "factual": false,
@@ -341,7 +341,7 @@
   },
   "romansa": {
    "formatId": "romansa",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Romansa",
    "cluster": "cerita",
    "factual": false,
@@ -389,7 +389,7 @@
   },
   "sinetronmini": {
    "formatId": "sinetronmini",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinetron Mini",
    "cluster": "cerita",
    "factual": false,
@@ -437,7 +437,7 @@
   },
   "motioncomic": {
    "formatId": "motioncomic",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Komik Bergerak",
    "cluster": "cerita",
    "factual": false,
@@ -485,7 +485,7 @@
   },
   "audiobook": {
    "formatId": "audiobook",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Audiobook Visual",
    "cluster": "cerita",
    "factual": false,
@@ -533,7 +533,7 @@
   },
   "pantun": {
    "formatId": "pantun",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Pantun",
    "cluster": "komedi",
    "factual": false,
@@ -583,7 +583,7 @@
   },
   "tebak": {
    "formatId": "tebak",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tebak-Tebakan",
    "cluster": "komedi",
    "factual": false,
@@ -634,7 +634,7 @@
   },
   "kuis": {
    "formatId": "kuis",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kuis Interaktif",
    "cluster": "kreator",
    "factual": true,
@@ -685,7 +685,7 @@
   },
   "parodi": {
    "formatId": "parodi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Parodi",
    "cluster": "komedi",
    "factual": false,
@@ -733,7 +733,7 @@
   },
   "standup": {
    "formatId": "standup",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Stand-Up Komedi",
    "cluster": "komedi",
    "factual": false,
@@ -781,7 +781,7 @@
   },
   "storytelling": {
    "formatId": "storytelling",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Storytelling Personal",
    "cluster": "cerita",
    "factual": false,
@@ -829,7 +829,7 @@
   },
   "geografi": {
    "formatId": "geografi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Geografi Dunia",
    "cluster": "fakta",
    "factual": true,
@@ -877,7 +877,7 @@
   },
   "arkeologi": {
    "formatId": "arkeologi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Arkeologi",
    "cluster": "fakta",
    "factual": true,
@@ -925,7 +925,7 @@
   },
   "penemuan": {
    "formatId": "penemuan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Penemuan & Inventor",
    "cluster": "fakta",
    "factual": true,
@@ -973,7 +973,7 @@
   },
   "psikologi": {
    "formatId": "psikologi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Psikologi Umum",
    "cluster": "fakta",
    "factual": true,
@@ -1021,7 +1021,7 @@
   },
   "matematika": {
    "formatId": "matematika",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Matematika Seru",
    "cluster": "fakta",
    "factual": true,
@@ -1069,7 +1069,7 @@
   },
   "fisika": {
    "formatId": "fisika",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fisika Sehari-hari",
    "cluster": "fakta",
    "factual": true,
@@ -1117,7 +1117,7 @@
   },
   "kimia": {
    "formatId": "kimia",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kimia Seru",
    "cluster": "fakta",
    "factual": true,
@@ -1165,7 +1165,7 @@
   },
   "biologi": {
    "formatId": "biologi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Biologi & Tubuh",
    "cluster": "fakta",
    "factual": true,
@@ -1213,7 +1213,7 @@
   },
   "ekonomi": {
    "formatId": "ekonomi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Ekonomi Dasar",
    "cluster": "fakta",
    "factual": true,
@@ -1261,7 +1261,7 @@
   },
   "hukumdasar": {
    "formatId": "hukumdasar",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Hukum Dasar (Edukasi)",
    "cluster": "fakta",
    "factual": true,
@@ -1309,7 +1309,7 @@
   },
   "militer": {
    "formatId": "militer",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sejarah Militer",
    "cluster": "fakta",
    "factual": true,
@@ -1357,7 +1357,7 @@
   },
   "rekordunia": {
    "formatId": "rekordunia",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Rekor Dunia",
    "cluster": "fakta",
    "factual": true,
@@ -1405,7 +1405,7 @@
   },
   "statistik": {
    "formatId": "statistik",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Statistik Dunia",
    "cluster": "fakta",
    "factual": true,
@@ -1456,7 +1456,7 @@
   },
   "petanegara": {
    "formatId": "petanegara",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Peta & Negara",
    "cluster": "fakta",
    "factual": true,
@@ -1504,7 +1504,7 @@
   },
   "filsafat": {
    "formatId": "filsafat",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Filsafat Ringan",
    "cluster": "fakta",
    "factual": true,
@@ -1552,7 +1552,7 @@
   },
   "logika": {
    "formatId": "logika",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Logika & Teka-Teki",
    "cluster": "fakta",
    "factual": false,
@@ -1600,7 +1600,7 @@
   },
   "cuaca": {
    "formatId": "cuaca",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Cuaca & Iklim",
    "cluster": "fakta",
    "factual": true,
@@ -1648,7 +1648,7 @@
   },
   "laut": {
    "formatId": "laut",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Dunia Laut",
    "cluster": "fakta",
    "factual": true,
@@ -1696,7 +1696,7 @@
   },
   "tumbuhan": {
    "formatId": "tumbuhan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Dunia Tumbuhan",
    "cluster": "fakta",
    "factual": true,
@@ -1744,7 +1744,7 @@
   },
   "kesehatan": {
    "formatId": "kesehatan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kesehatan (Edukasi Umum)",
    "cluster": "kesehatan",
    "factual": true,
@@ -1794,7 +1794,7 @@
   },
   "nutrisi": {
    "formatId": "nutrisi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Nutrisi & Gizi",
    "cluster": "kesehatan",
    "factual": true,
@@ -1844,7 +1844,7 @@
   },
   "breakingnews": {
    "formatId": "breakingnews",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Breaking News",
    "cluster": "berita",
    "factual": true,
@@ -1894,7 +1894,7 @@
   },
   "cuacaharian": {
    "formatId": "cuacaharian",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Info Cuaca Harian",
    "cluster": "berita",
    "factual": true,
@@ -1942,7 +1942,7 @@
   },
   "cekfakta": {
    "formatId": "cekfakta",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Cek Fakta",
    "cluster": "berita",
    "factual": true,
@@ -1992,7 +1992,7 @@
   },
   "rangkumanartikel": {
    "formatId": "rangkumanartikel",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Rangkuman Artikel",
    "cluster": "berita",
    "factual": true,
@@ -2040,7 +2040,7 @@
   },
   "reportase": {
    "formatId": "reportase",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Reportase Lapangan",
    "cluster": "berita",
    "factual": true,
@@ -2088,7 +2088,7 @@
   },
   "profil": {
    "formatId": "profil",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Profil Tokoh/Usaha",
    "cluster": "berita",
    "factual": true,
@@ -2136,7 +2136,7 @@
   },
   "voxpop": {
    "formatId": "voxpop",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Vox Pop / Opini Publik",
    "cluster": "berita",
    "factual": false,
@@ -2184,7 +2184,7 @@
   },
   "pengumuman": {
    "formatId": "pengumuman",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Pengumuman Resmi",
    "cluster": "berita",
    "factual": false,
@@ -2232,7 +2232,7 @@
   },
   "jadwalacara": {
    "formatId": "jadwalacara",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Jadwal & Acara",
    "cluster": "berita",
    "factual": false,
@@ -2280,7 +2280,7 @@
   },
   "rangkumanmingguan": {
    "formatId": "rangkumanmingguan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Rangkuman Mingguan",
    "cluster": "berita",
    "factual": true,
@@ -2328,7 +2328,7 @@
   },
   "perbandingan": {
    "formatId": "perbandingan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Perbandingan Produk (VS)",
    "cluster": "jualan",
    "factual": true,
@@ -2378,7 +2378,7 @@
   },
   "topproduk": {
    "formatId": "topproduk",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Top 5 Produk",
    "cluster": "jualan",
    "factual": false,
@@ -2428,7 +2428,7 @@
   },
   "katalog": {
    "formatId": "katalog",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Katalog Produk",
    "cluster": "jualan",
    "factual": false,
@@ -2478,7 +2478,7 @@
   },
   "liveshopping": {
    "formatId": "liveshopping",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Live Shopping Script",
    "cluster": "jualan",
    "factual": false,
@@ -2528,7 +2528,7 @@
   },
   "flashsale": {
    "formatId": "flashsale",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Flash Sale",
    "cluster": "jualan",
    "factual": false,
@@ -2578,7 +2578,7 @@
   },
   "launching": {
    "formatId": "launching",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Launching Produk",
    "cluster": "jualan",
    "factual": false,
@@ -2626,7 +2626,7 @@
   },
   "tipsbisnis": {
    "formatId": "tipsbisnis",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tips Bisnis",
    "cluster": "bisnis",
    "factual": false,
@@ -2674,7 +2674,7 @@
   },
   "studikasus": {
    "formatId": "studikasus",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Studi Kasus Bisnis",
    "cluster": "bisnis",
    "factual": true,
@@ -2722,7 +2722,7 @@
   },
   "keuangan": {
    "formatId": "keuangan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Keuangan Dasar (Edukasi)",
    "cluster": "bisnis",
    "factual": true,
@@ -2772,7 +2772,7 @@
   },
   "karir": {
    "formatId": "karir",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Karir & Dunia Kerja",
    "cluster": "bisnis",
    "factual": false,
@@ -2820,7 +2820,7 @@
   },
   "branding": {
    "formatId": "branding",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Branding & Marketing",
    "cluster": "bisnis",
    "factual": false,
@@ -2868,7 +2868,7 @@
   },
   "testimonial": {
    "formatId": "testimonial",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Testimoni (Info Pengguna)",
    "cluster": "jualan",
    "factual": false,
@@ -2916,7 +2916,7 @@
   },
   "howto": {
    "formatId": "howto",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "How-To Praktis",
    "cluster": "tutorial",
    "factual": false,
@@ -2966,7 +2966,7 @@
   },
   "resep": {
    "formatId": "resep",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Resep Masak",
    "cluster": "kuliner",
    "factual": false,
@@ -3017,7 +3017,7 @@
   },
   "baking": {
    "formatId": "baking",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Baking & Kue",
    "cluster": "kuliner",
    "factual": false,
@@ -3068,7 +3068,7 @@
   },
   "makeup": {
    "formatId": "makeup",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tutorial Makeup",
    "cluster": "kesehatan",
    "factual": false,
@@ -3116,7 +3116,7 @@
   },
   "skincare": {
    "formatId": "skincare",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Skincare Edukasi",
    "cluster": "kesehatan",
    "factual": true,
@@ -3166,7 +3166,7 @@
   },
   "styling": {
    "formatId": "styling",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fashion Styling",
    "cluster": "kesehatan",
    "factual": false,
@@ -3214,7 +3214,7 @@
   },
   "fitness": {
    "formatId": "fitness",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fitness Tutorial",
    "cluster": "kesehatan",
    "factual": false,
@@ -3262,7 +3262,7 @@
   },
   "yoga": {
    "formatId": "yoga",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Yoga & Peregangan",
    "cluster": "kesehatan",
    "factual": false,
@@ -3310,7 +3310,7 @@
   },
   "meditasi": {
    "formatId": "meditasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Meditasi & Relaksasi",
    "cluster": "kesehatan",
    "factual": false,
@@ -3358,7 +3358,7 @@
   },
   "coding": {
    "formatId": "coding",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Belajar Coding",
    "cluster": "tutorial",
    "factual": false,
@@ -3408,7 +3408,7 @@
   },
   "desain": {
    "formatId": "desain",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Desain Grafis",
    "cluster": "tutorial",
    "factual": false,
@@ -3456,7 +3456,7 @@
   },
   "editingvideo": {
    "formatId": "editingvideo",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Editing Video",
    "cluster": "tutorial",
    "factual": false,
@@ -3506,7 +3506,7 @@
   },
   "menggambar": {
    "formatId": "menggambar",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tutorial Menggambar",
    "cluster": "tutorial",
    "factual": false,
@@ -3554,7 +3554,7 @@
   },
   "bedahbuku": {
    "formatId": "bedahbuku",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Bedah Buku",
    "cluster": "tutorial",
    "factual": true,
@@ -3602,7 +3602,7 @@
   },
   "bedahfilm": {
    "formatId": "bedahfilm",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Bedah Film",
    "cluster": "tutorial",
    "factual": true,
@@ -3650,7 +3650,7 @@
   },
   "analisislagu": {
    "formatId": "analisislagu",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Analisis Lagu",
    "cluster": "tutorial",
    "factual": true,
@@ -3698,7 +3698,7 @@
   },
   "whiteboard": {
    "formatId": "whiteboard",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Whiteboard Animation",
    "cluster": "fakta",
    "factual": false,
@@ -3746,7 +3746,7 @@
   },
   "explainer": {
    "formatId": "explainer",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Explainer",
    "cluster": "fakta",
    "factual": true,
@@ -3794,7 +3794,7 @@
   },
   "infografis": {
    "formatId": "infografis",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Infografis Bergerak",
    "cluster": "fakta",
    "factual": true,
@@ -3845,7 +3845,7 @@
   },
   "dayinlife": {
    "formatId": "dayinlife",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Day In My Life",
    "cluster": "lifestyle",
    "factual": false,
@@ -3893,7 +3893,7 @@
   },
   "morningroutine": {
    "formatId": "morningroutine",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Morning Routine",
    "cluster": "lifestyle",
    "factual": false,
@@ -3941,7 +3941,7 @@
   },
   "nightroutine": {
    "formatId": "nightroutine",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Night Routine",
    "cluster": "lifestyle",
    "factual": false,
@@ -3989,7 +3989,7 @@
   },
   "roomtour": {
    "formatId": "roomtour",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Room Tour",
    "cluster": "lifestyle",
    "factual": false,
@@ -4037,7 +4037,7 @@
   },
   "housetour": {
    "formatId": "housetour",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "House Tour",
    "cluster": "lifestyle",
    "factual": false,
@@ -4085,7 +4085,7 @@
   },
   "streetfood": {
    "formatId": "streetfood",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Street Food",
    "cluster": "kuliner",
    "factual": false,
@@ -4133,7 +4133,7 @@
   },
   "cafe": {
    "formatId": "cafe",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Cafe Hopping",
    "cluster": "kuliner",
    "factual": false,
@@ -4181,7 +4181,7 @@
   },
   "hemat": {
    "formatId": "hemat",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tips Hemat",
    "cluster": "bisnis",
    "factual": false,
@@ -4229,7 +4229,7 @@
   },
   "organizing": {
    "formatId": "organizing",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Organizing & Declutter",
    "cluster": "lifestyle",
    "factual": false,
@@ -4277,7 +4277,7 @@
   },
   "slowliving": {
    "formatId": "slowliving",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Slow Living",
    "cluster": "lifestyle",
    "factual": false,
@@ -4325,7 +4325,7 @@
   },
   "frugal": {
    "formatId": "frugal",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Frugal Living",
    "cluster": "bisnis",
    "factual": false,
@@ -4373,7 +4373,7 @@
   },
   "hubungan": {
    "formatId": "hubungan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Hubungan & Keluarga",
    "cluster": "lifestyle",
    "factual": false,
@@ -4421,7 +4421,7 @@
   },
   "afirmasi": {
    "formatId": "afirmasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Afirmasi Positif",
    "cluster": "lifestyle",
    "factual": false,
@@ -4469,7 +4469,7 @@
   },
   "katamutiara": {
    "formatId": "katamutiara",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kata Mutiara",
    "cluster": "lifestyle",
    "factual": false,
@@ -4517,7 +4517,7 @@
   },
   "refleksi": {
    "formatId": "refleksi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Refleksi & Jurnal",
    "cluster": "lifestyle",
    "factual": false,
@@ -4565,7 +4565,7 @@
   },
   "pov": {
    "formatId": "pov",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "POV",
    "cluster": "komedi",
    "factual": false,
@@ -4613,7 +4613,7 @@
   },
   "reaction": {
    "formatId": "reaction",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Reaction",
    "cluster": "kreator",
    "factual": false,
@@ -4661,7 +4661,7 @@
   },
   "behindthescenes": {
    "formatId": "behindthescenes",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Behind The Scenes",
    "cluster": "kreator",
    "factual": false,
@@ -4709,7 +4709,7 @@
   },
   "makingof": {
    "formatId": "makingof",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Making Of",
    "cluster": "kreator",
    "factual": false,
@@ -4757,7 +4757,7 @@
   },
   "timelapse": {
    "formatId": "timelapse",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Timelapse",
    "cluster": "kreator",
    "factual": false,
@@ -4805,7 +4805,7 @@
   },
   "speedpaint": {
    "formatId": "speedpaint",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Speedpaint",
    "cluster": "kreator",
    "factual": false,
@@ -4853,7 +4853,7 @@
   },
   "satisfying": {
    "formatId": "satisfying",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Satisfying Video",
    "cluster": "kreator",
    "factual": false,
@@ -4901,7 +4901,7 @@
   },
   "loopvideo": {
    "formatId": "loopvideo",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Loop Video",
    "cluster": "kreator",
    "factual": false,
@@ -4949,7 +4949,7 @@
   },
   "countdown": {
    "formatId": "countdown",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Countdown Top List",
    "cluster": "kreator",
    "factual": false,
@@ -4999,7 +4999,7 @@
   },
   "tierlist": {
    "formatId": "tierlist",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tier List",
    "cluster": "kreator",
    "factual": false,
@@ -5049,7 +5049,7 @@
   },
   "versus": {
    "formatId": "versus",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Versus / Battle",
    "cluster": "kreator",
    "factual": false,
@@ -5099,7 +5099,7 @@
   },
   "meme": {
    "formatId": "meme",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Meme Edukatif",
    "cluster": "komedi",
    "factual": false,
@@ -5147,7 +5147,7 @@
   },
   "trenaudio": {
    "formatId": "trenaudio",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tren Audio",
    "cluster": "kreator",
    "factual": false,
@@ -5195,7 +5195,7 @@
   },
   "horoskop": {
    "formatId": "horoskop",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Horoskop (Hiburan)",
    "cluster": "hiburanringan",
    "factual": false,
@@ -5245,7 +5245,7 @@
   },
   "zodiak": {
    "formatId": "zodiak",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Zodiak & Kepribadian",
    "cluster": "hiburanringan",
    "factual": false,
@@ -5295,7 +5295,7 @@
   },
   "teskepribadian": {
    "formatId": "teskepribadian",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tes Kepribadian (Hiburan)",
    "cluster": "hiburanringan",
    "factual": false,
@@ -5345,7 +5345,7 @@
   },
   "rant": {
    "formatId": "rant",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Opini Kreator",
    "cluster": "kreator",
    "factual": false,
@@ -5393,7 +5393,7 @@
   },
   "duetstitch": {
    "formatId": "duetstitch",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Duet / Stitch Script",
    "cluster": "kreator",
    "factual": false,
@@ -5441,7 +5441,7 @@
   },
   "laguanak": {
    "formatId": "laguanak",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Lagu Anak Original",
    "cluster": "anak",
    "factual": false,
@@ -5491,7 +5491,7 @@
   },
   "belajarhuruf": {
    "formatId": "belajarhuruf",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Belajar Huruf & Angka",
    "cluster": "anak",
    "factual": false,
@@ -5539,7 +5539,7 @@
   },
   "warnabentuk": {
    "formatId": "warnabentuk",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Warna & Bentuk",
    "cluster": "anak",
    "factual": false,
@@ -5587,7 +5587,7 @@
   },
   "ceritatidur": {
    "formatId": "ceritatidur",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Cerita Sebelum Tidur",
    "cluster": "cerita",
    "factual": false,
@@ -5635,7 +5635,7 @@
   },
   "aktivitasanak": {
    "formatId": "aktivitasanak",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Aktivitas Anak",
    "cluster": "anak",
    "factual": false,
@@ -5683,7 +5683,7 @@
   },
   "sainsanak": {
    "formatId": "sainsanak",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sains Anak Aman",
    "cluster": "anak",
    "factual": false,
@@ -5731,7 +5731,7 @@
   },
   "esports": {
    "formatId": "esports",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Esports",
    "cluster": "kreator",
    "factual": false,
@@ -5779,7 +5779,7 @@
   },
   "anime": {
    "formatId": "anime",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Ulasan Anime",
    "cluster": "kreator",
    "factual": false,
@@ -5827,7 +5827,7 @@
   },
   "manga": {
    "formatId": "manga",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Ulasan Manga",
    "cluster": "kreator",
    "factual": false,
@@ -5875,7 +5875,7 @@
   },
   "kpop": {
    "formatId": "kpop",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "K-Pop & Musik Korea",
    "cluster": "kreator",
    "factual": true,
@@ -5923,7 +5923,7 @@
   },
   "recapfilm": {
    "formatId": "recapfilm",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Recap Film Original",
    "cluster": "kreator",
    "factual": false,
@@ -5971,7 +5971,7 @@
   },
   "lirikvisual": {
    "formatId": "lirikvisual",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Lirik Visual",
    "cluster": "kreator",
    "factual": false,
@@ -6019,7 +6019,7 @@
   },
   "highlightolahraga": {
    "formatId": "highlightolahraga",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Highlight Olahraga",
    "cluster": "kreator",
    "factual": true,
@@ -6067,7 +6067,7 @@
   },
   "dietedukasi": {
    "formatId": "dietedukasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Diet (Edukasi Umum)",
    "cluster": "kesehatan",
    "factual": true,
@@ -6117,7 +6117,7 @@
   },
   "berkebun": {
    "formatId": "berkebun",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Berkebun",
    "cluster": "hobi",
    "factual": false,
@@ -6165,7 +6165,7 @@
   },
   "hewanpeliharaan": {
    "formatId": "hewanpeliharaan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Hewan Peliharaan",
    "cluster": "hobi",
    "factual": false,
@@ -6213,7 +6213,7 @@
   },
   "modifikasi": {
    "formatId": "modifikasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Modifikasi Kendaraan",
    "cluster": "hobi",
    "factual": false,
@@ -6261,7 +6261,7 @@
   },
   "arsitektur": {
    "formatId": "arsitektur",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Arsitektur",
    "cluster": "hobi",
    "factual": true,
@@ -6309,7 +6309,7 @@
   },
   "interior": {
    "formatId": "interior",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Interior Design",
    "cluster": "hobi",
    "factual": false,
@@ -6357,7 +6357,7 @@
   },
   "gadgetreview": {
    "formatId": "gadgetreview",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Review Gadget",
    "cluster": "jualan",
    "factual": true,
@@ -6407,7 +6407,7 @@
   },
   "aitools": {
    "formatId": "aitools",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tutorial AI Tools",
    "cluster": "tutorial",
    "factual": false,
@@ -6455,7 +6455,7 @@
   },
   "otomasi": {
    "formatId": "otomasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Otomasi & Workflow",
    "cluster": "tutorial",
    "factual": false,
@@ -6503,7 +6503,7 @@
   },
   "ucapan": {
    "formatId": "ucapan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kartu Ucapan",
    "cluster": "jualan",
    "factual": false,
@@ -6553,7 +6553,7 @@
   },
   "undangan": {
    "formatId": "undangan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Undangan Digital",
    "cluster": "jualan",
    "factual": false,
@@ -6603,7 +6603,7 @@
   },
   "companyprofile": {
    "formatId": "companyprofile",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Company Profile",
    "cluster": "jualan",
    "factual": false,
@@ -6653,7 +6653,7 @@
   },
   "rekrutmen": {
    "formatId": "rekrutmen",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Info Rekrutmen",
    "cluster": "jualan",
    "factual": false,
@@ -6703,7 +6703,7 @@
   },
   "materiguru": {
    "formatId": "materiguru",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Materi Guru & Kelas",
    "cluster": "tutorial",
    "factual": false,
@@ -6753,7 +6753,7 @@
   },
   "ceramah": {
    "formatId": "ceramah",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Ceramah & Kajian",
    "cluster": "religi",
    "factual": false,
@@ -6801,7 +6801,7 @@
   },
   "doa": {
    "formatId": "doa",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Doa & Dzikir",
    "cluster": "religi",
    "factual": false,
@@ -6849,7 +6849,7 @@
   },
   "motivasiislami": {
    "formatId": "motivasiislami",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Motivasi Islami",
    "cluster": "religi",
    "factual": false,
@@ -6897,7 +6897,7 @@
   },
   "sholawat": {
    "formatId": "sholawat",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sholawat Visual",
    "cluster": "religi",
    "factual": false,
@@ -6945,7 +6945,7 @@
   },
   "drama": {
    "formatId": "drama",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Drama / Cerita",
    "cluster": "cerita",
    "factual": false,
@@ -6993,7 +6993,7 @@
   },
   "ugc": {
    "formatId": "ugc",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "UGC",
    "cluster": "jualan",
    "factual": false,
@@ -7041,7 +7041,7 @@
   },
   "clipper": {
    "formatId": "clipper",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Clipper",
    "cluster": "kreator",
    "factual": false,
@@ -7089,7 +7089,7 @@
   },
   "affiliate": {
    "formatId": "affiliate",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Affiliate",
    "cluster": "jualan",
    "factual": false,
@@ -7137,7 +7137,7 @@
   },
   "remotion": {
    "formatId": "remotion",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Motion Graphics",
    "cluster": "fakta",
    "factual": true,
@@ -7185,7 +7185,7 @@
   },
   "review": {
    "formatId": "review",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Review Produk",
    "cluster": "jualan",
    "factual": true,
@@ -7235,7 +7235,7 @@
   },
   "iklan": {
    "formatId": "iklan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Iklan Produk",
    "cluster": "jualan",
    "factual": false,
@@ -7283,7 +7283,7 @@
   },
   "berita": {
    "formatId": "berita",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Berita Viral",
    "cluster": "berita",
    "factual": true,
@@ -7333,7 +7333,7 @@
   },
   "kilasberita": {
    "formatId": "kilasberita",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kilas Berita",
    "cluster": "berita",
    "factual": true,
@@ -7381,7 +7381,7 @@
   },
   "fakta": {
    "formatId": "fakta",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fakta Unik",
    "cluster": "fakta",
    "factual": true,
@@ -7429,7 +7429,7 @@
   },
   "belajar": {
    "formatId": "belajar",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Pembelajaran",
    "cluster": "tutorial",
    "factual": true,
@@ -7477,7 +7477,7 @@
   },
   "ecourse": {
    "formatId": "ecourse",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "E-Course",
    "cluster": "tutorial",
    "factual": true,
@@ -7525,7 +7525,7 @@
   },
   "presentasi": {
    "formatId": "presentasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Presentasi",
    "cluster": "tutorial",
    "factual": true,
@@ -7573,7 +7573,7 @@
   },
   "tutorial": {
    "formatId": "tutorial",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Tutorial",
    "cluster": "tutorial",
    "factual": true,
@@ -7623,7 +7623,7 @@
   },
   "podcast": {
    "formatId": "podcast",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Podcast Narasi",
    "cluster": "kreator",
    "factual": false,
@@ -7671,7 +7671,7 @@
   },
   "wawancara": {
    "formatId": "wawancara",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Wawancara",
    "cluster": "tutorial",
    "factual": true,
@@ -7719,7 +7719,7 @@
   },
   "dokumenter": {
    "formatId": "dokumenter",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Dokumenter",
    "cluster": "fakta",
    "factual": true,
@@ -7767,7 +7767,7 @@
   },
   "vlog": {
    "formatId": "vlog",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Vlog Harian",
    "cluster": "lifestyle",
    "factual": false,
@@ -7815,7 +7815,7 @@
   },
   "gaming": {
    "formatId": "gaming",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Gaming",
    "cluster": "kreator",
    "factual": false,
@@ -7863,7 +7863,7 @@
   },
   "olahraga": {
    "formatId": "olahraga",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Olahraga",
    "cluster": "kreator",
    "factual": true,
@@ -7911,7 +7911,7 @@
   },
   "kuliner": {
    "formatId": "kuliner",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Kuliner",
    "cluster": "kuliner",
    "factual": false,
@@ -7959,7 +7959,7 @@
   },
   "travel": {
    "formatId": "travel",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Travel",
    "cluster": "lifestyle",
    "factual": false,
@@ -8007,7 +8007,7 @@
   },
   "fashion": {
    "formatId": "fashion",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fashion",
    "cluster": "kesehatan",
    "factual": false,
@@ -8055,7 +8055,7 @@
   },
   "musik": {
    "formatId": "musik",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Musik",
    "cluster": "kreator",
    "factual": false,
@@ -8103,7 +8103,7 @@
   },
   "komedi": {
    "formatId": "komedi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Komedi / Sketsa",
    "cluster": "komedi",
    "factual": false,
@@ -8151,7 +8151,7 @@
   },
   "hororcerita": {
    "formatId": "hororcerita",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Cerita Horor",
    "cluster": "cerita",
    "factual": false,
@@ -8199,7 +8199,7 @@
   },
   "motivasi": {
    "formatId": "motivasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Motivasi",
    "cluster": "lifestyle",
    "factual": false,
@@ -8247,7 +8247,7 @@
   },
   "parenting": {
    "formatId": "parenting",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Parenting",
    "cluster": "lifestyle",
    "factual": false,
@@ -8295,7 +8295,7 @@
   },
   "teknologi": {
    "formatId": "teknologi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Teknologi",
    "cluster": "hobi",
    "factual": true,
@@ -8343,7 +8343,7 @@
   },
   "properti": {
    "formatId": "properti",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Properti",
    "cluster": "jualan",
    "factual": true,
@@ -8391,7 +8391,7 @@
   },
   "otomotif": {
    "formatId": "otomotif",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Otomotif",
    "cluster": "hobi",
    "factual": true,
@@ -8439,7 +8439,7 @@
   },
   "pertanian": {
    "formatId": "pertanian",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Pertanian",
    "cluster": "hobi",
    "factual": true,
@@ -8487,7 +8487,7 @@
   },
   "hewan": {
    "formatId": "hewan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Hewan",
    "cluster": "hobi",
    "factual": true,
@@ -8535,7 +8535,7 @@
   },
   "anak": {
    "formatId": "anak",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Konten Anak",
    "cluster": "anak",
    "factual": false,
@@ -8583,7 +8583,7 @@
   },
   "bahasa": {
    "formatId": "bahasa",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Bahasa",
    "cluster": "tutorial",
    "factual": false,
@@ -8631,7 +8631,7 @@
   },
   "sejarah": {
    "formatId": "sejarah",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sejarah",
    "cluster": "fakta",
    "factual": true,
@@ -8679,7 +8679,7 @@
   },
   "sains": {
    "formatId": "sains",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sains",
    "cluster": "fakta",
    "factual": true,
@@ -8727,7 +8727,7 @@
   },
   "luarang": {
    "formatId": "luarang",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Luar Angkasa",
    "cluster": "fakta",
    "factual": true,
@@ -8775,7 +8775,7 @@
   },
   "misteri": {
    "formatId": "misteri",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Misteri",
    "cluster": "fakta",
    "factual": true,
@@ -8823,7 +8823,7 @@
   },
   "truecrime": {
    "formatId": "truecrime",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "True Crime",
    "cluster": "fakta",
    "factual": true,
@@ -8871,7 +8871,7 @@
   },
   "biografi": {
    "formatId": "biografi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Biografi",
    "cluster": "fakta",
    "factual": true,
@@ -8919,7 +8919,7 @@
   },
   "budaya": {
    "formatId": "budaya",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Budaya",
    "cluster": "fakta",
    "factual": true,
@@ -8967,7 +8967,7 @@
   },
   "religi": {
    "formatId": "religi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Religi",
    "cluster": "religi",
    "factual": false,
@@ -9015,7 +9015,7 @@
   },
   "diy": {
    "formatId": "diy",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "DIY",
    "cluster": "hobi",
    "factual": false,
@@ -9063,7 +9063,7 @@
   },
   "fotografi": {
    "formatId": "fotografi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Fotografi",
    "cluster": "tutorial",
    "factual": false,
@@ -9111,7 +9111,7 @@
   },
   "film": {
    "formatId": "film",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Ulasan Film",
    "cluster": "kreator",
    "factual": true,
@@ -9159,7 +9159,7 @@
   },
   "buku": {
    "formatId": "buku",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Buku & Literasi",
    "cluster": "kreator",
    "factual": true,
@@ -9207,7 +9207,7 @@
   },
   "puisi": {
    "formatId": "puisi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Puisi & Sastra",
    "cluster": "kreator",
    "factual": false,
@@ -9255,7 +9255,7 @@
   },
   "asmr": {
    "formatId": "asmr",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "ASMR",
    "cluster": "kreator",
    "factual": false,
@@ -9303,7 +9303,7 @@
   },
   "mukbang": {
    "formatId": "mukbang",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Mukbang",
    "cluster": "kuliner",
    "factual": false,
@@ -9351,7 +9351,7 @@
   },
   "unboxing": {
    "formatId": "unboxing",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Unboxing",
    "cluster": "jualan",
    "factual": false,
@@ -9399,7 +9399,7 @@
   },
   "haul": {
    "formatId": "haul",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Haul Belanja",
    "cluster": "jualan",
    "factual": false,
@@ -9447,7 +9447,7 @@
   },
   "qna": {
    "formatId": "qna",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Q&A",
    "cluster": "kreator",
    "factual": false,
@@ -9497,7 +9497,7 @@
   },
   "challenge": {
    "formatId": "challenge",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Challenge Aman",
    "cluster": "kreator",
    "factual": false,
@@ -9545,7 +9545,7 @@
   },
   "eksperimen": {
    "formatId": "eksperimen",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Eksperimen",
    "cluster": "hobi",
    "factual": true,
@@ -9593,7 +9593,7 @@
   },
   "lifehack": {
    "formatId": "lifehack",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Life Hack",
    "cluster": "hobi",
    "factual": false,
@@ -9641,7 +9641,7 @@
   },
   "produktivitas": {
    "formatId": "produktivitas",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Produktivitas",
    "cluster": "bisnis",
    "factual": false,
@@ -9689,7 +9689,7 @@
   },
   "selfimprovement": {
    "formatId": "selfimprovement",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Self Improvement",
    "cluster": "bisnis",
    "factual": false,
@@ -9737,7 +9737,7 @@
   },
   "filmhollywood": {
    "formatId": "filmhollywood",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Action Hollywood",
    "cluster": "film",
    "factual": false,
@@ -9786,7 +9786,7 @@
   },
   "filmkungfu": {
    "formatId": "filmkungfu",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Kungfu / Wuxia Cina",
    "cluster": "film",
    "factual": false,
@@ -9835,7 +9835,7 @@
   },
   "filmkerajaan": {
    "formatId": "filmkerajaan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Kerajaan / Istana",
    "cluster": "film",
    "factual": false,
@@ -9884,7 +9884,7 @@
   },
   "filmsamurai": {
    "formatId": "filmsamurai",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Samurai Jepang",
    "cluster": "film",
    "factual": false,
@@ -9933,7 +9933,7 @@
   },
   "filmbollywood": {
    "formatId": "filmbollywood",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Bollywood",
    "cluster": "film",
    "factual": false,
@@ -9982,7 +9982,7 @@
   },
   "filmsuperhero": {
    "formatId": "filmsuperhero",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Superhero",
    "cluster": "film",
    "factual": false,
@@ -10031,7 +10031,7 @@
   },
   "filmperang": {
    "formatId": "filmperang",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Perang",
    "cluster": "film",
    "factual": false,
@@ -10080,7 +10080,7 @@
   },
   "filmwestern": {
    "formatId": "filmwestern",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Western / Koboi",
    "cluster": "film",
    "factual": false,
@@ -10129,7 +10129,7 @@
   },
   "filmkriminal": {
    "formatId": "filmkriminal",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Kriminal / Mafia",
    "cluster": "film",
    "factual": false,
@@ -10178,7 +10178,7 @@
   },
   "filmscifi": {
    "formatId": "filmscifi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Sci-Fi / Luar Angkasa",
    "cluster": "film",
    "factual": false,
@@ -10227,7 +10227,7 @@
   },
   "filmfantasi": {
    "formatId": "filmfantasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Fantasi / Sihir",
    "cluster": "film",
    "factual": false,
@@ -10276,7 +10276,7 @@
   },
   "filmhororfilm": {
    "formatId": "filmhororfilm",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Horor Bioskop",
    "cluster": "film",
    "factual": false,
@@ -10325,7 +10325,7 @@
   },
   "filmanime": {
    "formatId": "filmanime",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Anime",
    "cluster": "film",
    "factual": false,
@@ -10374,7 +10374,7 @@
   },
   "filmdrakor": {
    "formatId": "filmdrakor",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Drama Korea (Drakor) Film",
    "cluster": "film",
    "factual": false,
@@ -10423,7 +10423,7 @@
   },
   "filmkomedifilm": {
    "formatId": "filmkomedifilm",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Komedi",
    "cluster": "film",
    "factual": false,
@@ -10472,7 +10472,7 @@
   },
   "filmthrillerfilm": {
    "formatId": "filmthrillerfilm",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Thriller",
    "cluster": "film",
    "factual": false,
@@ -10521,7 +10521,7 @@
   },
   "filmbalap": {
    "formatId": "filmbalap",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Balap / Kejar-kejaran",
    "cluster": "film",
    "factual": false,
@@ -10570,7 +10570,7 @@
   },
   "filmpetualangan": {
    "formatId": "filmpetualangan",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Petualangan / Harta Karun",
    "cluster": "film",
    "factual": false,
@@ -10619,7 +10619,7 @@
   },
   "filmzombie": {
    "formatId": "filmzombie",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Zombie / Apokalips",
    "cluster": "film",
    "factual": false,
@@ -10668,7 +10668,7 @@
   },
   "filmbeladiri": {
    "formatId": "filmbeladiri",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Bela Diri Indonesia",
    "cluster": "film",
    "factual": false,
@@ -10717,7 +10717,7 @@
   },
   "filmmusikal": {
    "formatId": "filmmusikal",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Musikal",
    "cluster": "film",
    "factual": false,
@@ -10766,7 +10766,7 @@
   },
   "filmdetektif": {
    "formatId": "filmdetektif",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Detektif / Misteri",
    "cluster": "film",
    "factual": false,
@@ -10815,7 +10815,7 @@
   },
   "filmanimasi": {
    "formatId": "filmanimasi",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Animasi Keluarga",
    "cluster": "film",
    "factual": false,
@@ -10864,7 +10864,7 @@
   },
   "filmsejarahfilm": {
    "formatId": "filmsejarahfilm",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Film Sejarah / Biopik",
    "cluster": "film",
    "factual": false,
@@ -10913,7 +10913,7 @@
   },
   "sinemaindonesia": {
    "formatId": "sinemaindonesia",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Indonesia",
    "cluster": "film",
    "factual": false,
@@ -10962,7 +10962,7 @@
   },
   "sinemakorea": {
    "formatId": "sinemakorea",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Korea",
    "cluster": "film",
    "factual": false,
@@ -11011,7 +11011,7 @@
   },
   "sinemajepang": {
    "formatId": "sinemajepang",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Jepang",
    "cluster": "film",
    "factual": false,
@@ -11060,7 +11060,7 @@
   },
   "sinemacina": {
    "formatId": "sinemacina",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Cina",
    "cluster": "film",
    "factual": false,
@@ -11109,7 +11109,7 @@
   },
   "sinemahongkong": {
    "formatId": "sinemahongkong",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Hong Kong Action",
    "cluster": "film",
    "factual": false,
@@ -11158,7 +11158,7 @@
   },
   "sinemaindia": {
    "formatId": "sinemaindia",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema India",
    "cluster": "film",
    "factual": false,
@@ -11207,7 +11207,7 @@
   },
   "sinemathailand": {
    "formatId": "sinemathailand",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Thailand",
    "cluster": "film",
    "factual": false,
@@ -11256,7 +11256,7 @@
   },
   "sinematurki": {
    "formatId": "sinematurki",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Turki",
    "cluster": "film",
    "factual": false,
@@ -11305,7 +11305,7 @@
   },
   "sinemahollywood": {
    "formatId": "sinemahollywood",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Hollywood",
    "cluster": "film",
    "factual": false,
@@ -11354,7 +11354,7 @@
   },
   "sinemaeropa": {
    "formatId": "sinemaeropa",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Eropa",
    "cluster": "film",
    "factual": false,
@@ -11403,7 +11403,7 @@
   },
   "sinemabrasil": {
    "formatId": "sinemabrasil",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Brasil & Telenovela",
    "cluster": "film",
    "factual": false,
@@ -11452,7 +11452,7 @@
   },
   "sinemanigeria": {
    "formatId": "sinemanigeria",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Nigeria Nollywood",
    "cluster": "film",
    "factual": false,
@@ -11501,7 +11501,7 @@
   },
   "sinemafilipina": {
    "formatId": "sinemafilipina",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Filipina",
    "cluster": "film",
    "factual": false,
@@ -11550,7 +11550,7 @@
   },
   "sinemaarab": {
    "formatId": "sinemaarab",
-   "version": "2026.12.16.5",
+   "version": "2026.12.16.10",
    "label": "Sinema Arab & Mesir",
    "cluster": "film",
    "factual": false,
@@ -11595,6 +11595,253 @@
      "gurun|kehormatan|dialog"
     ],
     "fix": "tambah scene dialog/SFX/musik/koreografi sesuai standar profesional"
+   }
+  },
+  "legendabeladiri": {
+   "formatId": "legendabeladiri",
+   "version": "2026.12.16.10",
+   "label": "Legenda Bela Diri (Edit Tribute)",
+   "cluster": "film",
+   "factual": false,
+   "modeBrief": "edit tribute legenda bela diri fiksi original 25-60 detik: potongan laga tercepat, momen ikonik, speed ramp, freeze pose legendaris, teks hook besar, CTA follow — pola ATM dari edit tribute film bela diri klasik dunia",
+   "structure": "hook pose ikonik 0-2 dtk → rentetan jurus tercepat (pukulan, tendangan, tangkisan) potongan cepat → slow-motion jurus penentu → freeze pose legendaris + teks nama legenda → CTA follow Part berikutnya",
+   "hookFormulas": [
+    "LEGENDA: satu pendekar melawan semua.",
+    "KECEPATAN: jurus secepat kilat.",
+    "SATU JURUS: duel ditentukan satu gerakan."
+   ],
+   "narration": {
+    "tempo": "sangat cepat, narator epik singkat atau tanpa narator (musik + SFX dominan); dialog pendek ikonik maksimal 2 kalimat",
+    "sentence": "maks 10 kata per kalimat narator",
+    "pov": "orang ketiga epik",
+    "triggers": "legenda, tercepat, satu jurus, tak terkalahkan"
+   },
+   "visual": {
+    "style": "edit tribute sinematik: potongan cepat 0,5-1,5 detik per jurus, speed ramp (cepat→slow-motion→cepat), freeze frame pose ikonik, teks hook besar di detik 0, kontras tinggi, tokoh legenda fiksi original terkunci lembar karakter | STANDAR PROFESIONAL DUNIA WAJIB: lembar karakter, blocking logis, kontinuitas, multi-angle, dialog sesuai adegan, gerak mulut saat berdialog",
+    "angles": "close-up jurus, low angle heroik, wide duel, slow-motion tendangan penentu",
+    "composition": "tokoh legenda di tengah frame, lawan mengelilingi, pose ikonik memenuhi layar",
+    "forbidden": "memakai wajah/nama/footage tokoh nyata atau film berhak cipta; potongan lambat membosankan; karakter berubah"
+   },
+   "cta": {
+    "awal": "teks hook legenda di detik 0",
+    "tengah": "teks 'tunggu jurus terakhir' di tengah",
+    "akhir": "CTA follow + Part berikutnya"
+   },
+   "safety": "Tokoh legenda FIKSI original (mis. Raka sang pendekar), bukan tokoh nyata/film berhak cipta. Label AI aktif. SFX: pukulan/tendangan/whoosh beruntun, dentang, sorak. Musik: [MUSIK: epik] drum perang original. Tanpa klaim sejarah palsu.",
+   "mistakes": [
+    "meniru wajah tokoh nyata",
+    "edit lambat tanpa speed ramp",
+    "tanpa freeze pose ikonik",
+    "karakter berubah antar potongan"
+   ],
+   "example": {
+    "narration": "NARATOR: Satu pendekar. Sepuluh lawan. Satu jurus penentu! [SFX: tendangan] [MUSIK: epik]",
+    "imagePrompt": "Vertical cinematic tribute edit: fictional silat legend hero red headband mid spinning kick, speed ramp slow motion, market arena crowd, same character as all scenes"
+   },
+   "checks": {
+    "label": "Legenda Bela Diri (Edit Tribute)",
+    "minScenes": 5,
+    "need": [
+     "jurus|legenda|SFX"
+    ],
+    "fix": "percepat potongan, tambah speed ramp + freeze pose + teks hook"
+   }
+  },
+  "hitmanagenrahasia": {
+   "formatId": "hitmanagenrahasia",
+   "version": "2026.12.16.10",
+   "label": "Hitman — Agen Rahasia",
+   "cluster": "film",
+   "factual": false,
+   "modeBrief": "film action thriller agen rahasia/hitman fiksi original: operative elite berduka atas kehilangan orang tercinta, misi organisasi bayangan, pengkhianatan, duel terakhir — pola ATM film hitman dunia",
+   "structure": "misi pembuka dingin → duka masa lalu (flashback orang tercinta) → misi baru dari organisasi → target ternyata terhubung masa lalu → pengkhianatan organisasi → duel terakhir → pilihan: balas dendam atau bebas",
+   "hookFormulas": [
+    "SATU MISI TERAKHIR: misi yang mengubah segalanya.",
+    "DUKA & PELURU: kehilangan yang tak pernah sembuh.",
+    "ORGANISASI BAYANGAN: tak ada jalan keluar hidup-hidup."
+   ],
+   "narration": {
+    "tempo": "dingin tegang, dialog singkat berbisik, narator minim; dialog multi-suara: agen, handler organisasi, target",
+    "sentence": "maks 14 kata per giliran dialog",
+    "pov": "orang ketiga thriller + flashback",
+    "triggers": "misi terakhir, ternyata, pengkhianatan, satu peluru"
+   },
+   "visual": {
+    "style": "thriller agen rahasia sinematik: kota malam neon Tokyo/Jakarta, jas hitam, senjata senyap, flashback hangat kontras dingin, gerakan kamera tenang lalu meledak saat aksi | STANDAR PROFESIONAL DUNIA WAJIB: lembar karakter, blocking logis, kontinuitas, multi-angle, dialog sesuai adegan, gerak mulut saat berdialog",
+    "angles": "close-up mata di balik bidikan, tracking lorong neon, low angle duel, slow-motion tembakan penentu",
+    "composition": "agen kecil di kota neon besar; flashback hangat di tengah dingin",
+    "forbidden": "meniru tokoh/film nyata; kekerasan gore; karakter berubah"
+   },
+   "cta": {
+    "awal": "hook misi 3 detik pertama",
+    "tengah": "pertanyaan: siapa pengkhianatnya?",
+    "akhir": "CTA subscribe + Part berikutnya"
+   },
+   "safety": "Tokoh & organisasi FIKSI original; label AI; kekerasan tanpa gore; tanpa instruksi kejahatan nyata. SFX: tembakan senyap, whoosh, langkah, hujan kota. Musik: [MUSIK: tegang] elektronik gelap original, [MUSIK: sedih] flashback.",
+   "mistakes": [
+    "agen tanpa duka/motif pribadi",
+    "misi tanpa pengkhianatan",
+    "aksi tanpa ketegangan hening",
+    "karakter berubah"
+   ],
+   "example": {
+    "narration": "HANDLER: Satu misi terakhir, Kenji. Setelah ini kau bebas. [SFX: langkah] [MUSIK: tegang]",
+    "imagePrompt": "Vertical cinematic thriller: fictional Japanese secret agent in black suit in neon Tokyo alley at night, silenced pistol lowered, rain, same character as all scenes"
+   },
+   "checks": {
+    "label": "Hitman — Agen Rahasia",
+    "minScenes": 6,
+    "need": [
+     "misi|agen|dialog|SFX"
+    ],
+    "fix": "tambah flashback duka + pengkhianatan + duel terakhir"
+   }
+  },
+  "musuhjadisekutu": {
+   "formatId": "musuhjadisekutu",
+   "version": "2026.12.16.10",
+   "label": "Musuh Jadi Sekutu (Kriminal)",
+   "cluster": "film",
+   "factual": false,
+   "modeBrief": "film aksi kriminal modern fiksi original: dua petarung rival yang saling bermusuhan ternyata korban orang yang sama, bersatu melawan bos tersembunyi di balik kekuasaan — pola ATM film kriminal Asia",
+   "structure": "pengkhianatan & formula rahasia → perburuan dua kubu → rival bertarung → sadar sama-sama korban → bersatu → klimaks gudang → bos tersembunyi terungkap",
+   "hookFormulas": [
+    "MUSUH JADI SEKUTU: kemarin bertarung, hari ini bersatu.",
+    "BOS TERSEMBUNYI: dalangnya orang berkuasa.",
+    "SATU FORMULA: semua memburu satu rahasia."
+   ],
+   "narration": {
+    "tempo": "tegang cepat, dialog multi-suara: dua rival, kapten polisi, bos tersembunyi",
+    "sentence": "maks 14 kata per giliran",
+    "pov": "orang ketiga kriminal",
+    "triggers": "ternyata, dalangnya, bersatu, pengkhianatan"
+   },
+   "visual": {
+    "style": "kriminal modern gritty: kota malam, gudang, mobil cover, tembakan + bela diri tangan kosong | STANDAR PROFESIONAL DUNIA WAJIB: lembar karakter, blocking logis, kontinuitas, multi-angle, dialog sesuai adegan, gerak mulut saat berdialog",
+    "angles": "wide tembak-menembak, close-up duel rival, low angle bos terungkap",
+    "composition": "dua rival berhadapan lalu berdampingan melawan musuh sama",
+    "forbidden": "meniru film/tokoh nyata; gore; karakter berubah"
+   },
+   "cta": {
+    "awal": "hook dua rival bertarung",
+    "tengah": "pertanyaan siapa dalangnya",
+    "akhir": "CTA subscribe Part berikutnya"
+   },
+   "safety": "Tokoh & organisasi fiksi original; label AI; tanpa gore. SFX: tembakan, pukulan, sirene. Musik: [MUSIK: tegang] original.",
+   "mistakes": [
+    "rival bersatu tanpa alasan korban sama",
+    "bos tersembunyi tanpa petunjuk",
+    "aksi tanpa ketegangan"
+   ],
+   "example": {
+    "narration": "RIVAL A: Kita berdua dibohongi orang yang sama! [SFX: tembakan] [MUSIK: tegang]",
+    "imagePrompt": "Vertical cinematic crime action: two rival fighters back to back in warehouse shootout, same characters as all scenes"
+   },
+   "checks": {
+    "label": "Musuh Jadi Sekutu (Kriminal)",
+    "minScenes": 6,
+    "need": [
+     "rival|dalang|dialog|SFX"
+    ],
+    "fix": "tambah momen sadar korban sama + pengungkapan bos"
+   }
+  },
+  "kolosalkerajaan": {
+   "formatId": "kolosalkerajaan",
+   "version": "2026.12.16.10",
+   "label": "Kolosal Kerajaan (Legenda Indonesia)",
+   "cluster": "film",
+   "factual": false,
+   "modeBrief": "drama kolosal legenda kerajaan Indonesia fiksi original: intrik istana, silat kolosal tari-laga, kidung cinta sang patih, pertemuan di hutan — pola ATM sinetron kolosal Indonesia",
+   "structure": "pembuka silat kolosal → istana & intrik → kidung cinta patih → pertemuan hutan → sayembara/ujian → cinta & kesetiaan menang",
+   "hookFormulas": [
+    "KIDUNG CINTA: patih jatuh cinta pada pandangan pertama.",
+    "INTIK ISTANA: takhta diperebutkan diam-diam.",
+    "SILAT KOLOSAL: pendekar wanita membuka cerita."
+   ],
+   "narration": {
+    "tempo": "anggun berwibawa, dialog bahasa istana halus, narator legenda",
+    "sentence": "maks 16 kata per giliran",
+    "pov": "orang ketiga legenda",
+    "triggers": "baginda, patih, kidung, sayembara"
+   },
+   "visual": {
+    "style": "kolosal Indonesia: istana Jawa megah, kostum & mahkota ornamen, hutan, silat tari-laga anggun | STANDAR PROFESIONAL DUNIA WAJIB: lembar karakter, blocking logis, kontinuitas, multi-angle, dialog sesuai adegan, gerak mulut saat berdialog",
+    "angles": "wide istana, close-up kidung, medium silat tari",
+    "composition": "patih di tengah istana; hutan romantis untuk pertemuan",
+    "forbidden": "meniru tokoh/serial nyata; kostum modern; karakter berubah"
+   },
+   "cta": {
+    "awal": "hook silat kolosal pembuka",
+    "tengah": "kidung cinta menggantung",
+    "akhir": "CTA subscribe episode berikutnya"
+   },
+   "safety": "Kerajaan & tokoh fiksi original (bukan Angling Dharma/tokoh nyata); label AI; hormati budaya. SFX: gamelan lembut, pedang, kuda. Musik: [MUSIK: hangat] gamelan original.",
+   "mistakes": [
+    "istana tanpa intrik",
+    "silat tanpa keanggunan kolosal",
+    "romansa tanpa kidung/pertemuan"
+   ],
+   "example": {
+    "narration": "PATIH: Kidungmu menenangkan hatiku, Nimas. [SFX: gamelan] [MUSIK: hangat]",
+    "imagePrompt": "Vertical Indonesian kolosal drama: fictional Javanese patih in ornate royal costume in palace hall, same character as all scenes"
+   },
+   "checks": {
+    "label": "Kolosal Kerajaan (Legenda Indonesia)",
+    "minScenes": 6,
+    "need": [
+     "patih|istana|kidung|silat"
+    ],
+    "fix": "tambah intrik istana + kidung + silat kolosal"
+   }
+  },
+  "dracinceo": {
+   "formatId": "dracinceo",
+   "version": "2026.12.16.10",
+   "label": "Dracin CEO (Nikah Paksa)",
+   "cluster": "film",
+   "factual": false,
+   "modeBrief": "drama vertikal dracin fiksi original: CEO dingin dipaksa nikah uji coba 100 hari, istri diremehkan ternyata beridentitas rahasia berlapis (tabib legendaris, dokter, ahli), pembalikan memalukan di tiap babak — pola ATM drama vertikal Cina",
+   "structure": "penyelamatan bertemu → nikah paksa 100 hari → diremehkan keluarga → jebakan → identitas rahasia terungkap → penjahat dihukum → CEO luluh → cinta sejati",
+   "hookFormulas": [
+    "DIKIRA GADIS DESA: ternyata tabib legendaris.",
+    "100 HARI: nikah uji coba berujung cinta.",
+    "DIREMEHKAN: satu per satu dibalas bukti."
+   ],
+   "narration": {
+    "tempo": "cepat emosional, dialog multi-suara: CEO dingin, istri tenang, antagonis keluarga",
+    "sentence": "maks 14 kata per giliran",
+    "pov": "orang ketiga dracin",
+    "triggers": "ternyata, identitas, 100 hari, bukti"
+   },
+   "visual": {
+    "style": "dracin vertikal glossy: mansion, gala, rumah sakit, gaun mewah vs pakaian sederhana kontras, close-up reaksi | STANDAR PROFESIONAL DUNIA WAJIB: lembar karakter, blocking logis, kontinuitas, multi-angle, dialog sesuai adegan, gerak mulut saat berdialog",
+    "angles": "close-up reaksi tamparan verbal, wide gala, medium pengungkapan identitas",
+    "composition": "istri sederhana di tengah kemewahan; CEO melindunginya",
+    "forbidden": "meniru drama/tokoh nyata; kekerasan fisik berlebihan; karakter berubah"
+   },
+   "cta": {
+    "awal": "hook identitas rahasia 3 detik",
+    "tengah": "satu pembalikan per babak",
+    "akhir": "CTA subscribe Part berikutnya"
+   },
+   "safety": "Tokoh fiksi original; label AI; tanpa kekerasan fisik berlebihan (pembalikan lewat bukti). SFX: tamparan verbal, tepuk tangan gala. Musik: [MUSIK: sedih] piano, [MUSIK: hangat] penutup.",
+   "mistakes": [
+    "istri tanpa identitas rahasia berlapis",
+    "jebakan tanpa pembalikan bukti",
+    "CEO luluh tanpa momen pengorbanan"
+   ],
+   "example": {
+    "narration": "CEO: Mulai hari ini, tidak ada yang boleh meremehkan istriku. [SFX: tepuk tangan] [MUSIK: hangat]",
+    "imagePrompt": "Vertical glossy dracin: fictional cold CEO in suit protecting his plainly-dressed wife at glamorous gala, same characters as all scenes"
+   },
+   "checks": {
+    "label": "Dracin CEO (Nikah Paksa)",
+    "minScenes": 6,
+    "need": [
+     "ternyata|identitas|dialog"
+    ],
+    "fix": "tambah jebakan + pembalikan bukti per babak"
    }
   }
  }
