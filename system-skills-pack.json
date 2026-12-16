@@ -1,5 +1,5 @@
 {
- "packVersion": "2026.12.16.3",
+ "packVersion": "2026.12.16.4",
  "catatanJujur": "Tidak ada jaminan trending, viral, atau angka views. Modul-modul ini mengoptimalkan faktor yang bisa dikendalikan kreator (hook, retensi, judul, thumbnail, jadwal, evaluasi) untuk meningkatkan peluang video naik. Hasil akhir bergantung pada kualitas konten, konsistensi upload, dan respons penonton.",
  "modules": {
   "seo": {
@@ -535,7 +535,8 @@
     "Setiap aksi punya suaranya: pukulan, tendangan, dentang pedang, desing panah, letusan, whoosh ayunan, sorak penonton — ditandai [SFX: ...] tepat pada momennya.",
     "Koreografi ditulis spesifik: gerakan + senjata + sudut kamera + slow-motion momen puncak; satu scene satu rangkaian 5-10 detik.",
     "Tokoh, wajah, rambut, pakaian, dan senjata terkunci sama di cover dan semua scene.",
-    "Standar ini berlaku untuk semua format, bukan hanya film: drama memakai dialog tokoh, affiliate/UGC/unboxing memakai presenter bicara natural + SFX produk nyata, tutorial memakai SFX tiap langkah, berita memakai ambience lokasi + suara narasumber."
+    "Standar ini berlaku untuk semua format, bukan hanya film: drama memakai dialog tokoh, affiliate/UGC/unboxing memakai presenter bicara natural + SFX produk nyata, tutorial memakai SFX tiap langkah, berita memakai ambience lokasi + suara narasumber.",
+    "Musik adalah nyawa adegan: tiap scene musiknya sesuai emosi (tegang, duel, kejar, kemenangan, sedih, romantis, ceria, horor, epik), ditandai [MUSIK: ...], volume di bawah dialog, berubah mengikuti suasana."
    ],
    "aturan": [
     "Scene film wajib memakai sumber VIDEO bergerak bila tersedia; prompt visual ditulis sebagai gerakan (subjek + aksi + kamera), bukan pose diam.",
@@ -543,7 +544,8 @@
     "Tandai [SFX: ...] di naskah pada detik aksinya; render mencampur dialog+SFX+narator dalam satu trek audio scene.",
     "Senjata sesuai genre: pedang/katana (dentang), tongkat (whoosh+dentang kayu), panah (desing), pistol (letusan tunggal), tangan kosong (pukulan/tendangan).",
     "Genre dunia dipilih dari Master Skill film: Hollywood, kungfu/wuxia, kerajaan, samurai, Bollywood, superhero, perang, western, kriminal, sci-fi, fantasi, horor, anime, drakor, komedi, thriller, balap, petualangan, zombie, silat Indonesia, musikal, detektif, animasi keluarga, sejarah.",
-    "Semua karakter & dunia original; tanpa meniru film/aktor berhak cipta; label AI aktif; kekerasan fiksi tanpa gore."
+    "Semua karakter & dunia original; tanpa meniru film/aktor berhak cipta; label AI aktif; kekerasan fiksi tanpa gore.",
+    "Tandai [MUSIK: suasana] di awal tiap scene; render mencampur musik + dialog + SFX + narator dalam satu trek audio scene dengan musik paling rendah volumenya."
    ],
    "checklist": [
     "Scene bergerak (video) bukan gambar diam",
@@ -551,7 +553,8 @@
     "SFX terdengar tepat pada pukulan/tendangan/dentang/letusan",
     "Koreografi + sudut kamera tertulis per scene",
     "Tokoh & senjata konsisten antar scene",
-    "Durasi >60 detik, cover hook detik 0, subtitle sinkron dialog"
+    "Durasi >60 detik, cover hook detik 0, subtitle sinkron dialog",
+    "Musik terdengar sesuai suasana tiap adegan dan berubah saat emosi berubah"
    ],
    "kesalahan": [
     "Film hanya narasi satu suara tanpa dialog tokoh",

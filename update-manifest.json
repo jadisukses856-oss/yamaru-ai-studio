@@ -2,14 +2,14 @@
  "version": "11.9.8",
  "minVersion": "11.0.0",
  "zipUrl": "https://lynk.id/yamaru678",
- "notes": "Upgrade Master Skill menyeluruh v2026.12.16.3: SELURUH 225 Master Skill Format (film dunia, drama, affiliate, UGC, unboxing, promosi, tutorial, berita, edukasi, hiburan, dan lainnya) kini berstandar sinematik — gambar bergerak, dialog multi-suara bergantian narator-tokoh/presenter, efek suara per momen [SFX], koreografi & gerakan kamera, tokoh/produk terkunci konsisten. 24 genre Film Dunia baru tampil di menu pada rilis aplikasi berikutnya; semua skill yang sudah ada langsung terupgrade otomatis via paket ini.",
+ "notes": "Upgrade Master Skill v2026.12.16.4: seluruh 225 format kini wajib musik per adegan [MUSIK: suasana] mengikuti emosi scene (tegang, duel, kejar, kemenangan, sedih, romantis, ceria, horor, epik) di bawah dialog, ditambah standar sinematik v2026.12.16.3 (gambar bergerak, dialog multi-suara, SFX per momen, koreografi kamera).",
  "skillPack": {
-  "version": "2026.12.16.3",
+  "version": "2026.12.16.4",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
   "notes": "225 Master Skill Format berstandar sinematik penuh (dialog multi-suara, SFX per momen, gerakan kamera)."
  },
  "systemSkillPack": {
-  "version": "2026.12.16.3",
+  "version": "2026.12.16.4",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json",
   "notes": "17 modul sistem termasuk Master Film Dunia & Standar Sinematik Semua Format."
  }
