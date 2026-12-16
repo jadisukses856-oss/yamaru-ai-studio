@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "paket-gadis-empang-v2",
@@ -59,12 +59,13 @@
       "ukuran": 6101182
     },
     {
-      "id": "paket-diy-pot-botol-v2",
-      "judul": "DIY Pot Botol Bekas — Tutorial",
+      "id": "paket-diy-pot-botol-v3",
+      "judul": "DIY Pot Botol Bekas — Tutorial (Perbaikan)",
       "jenis": "paket",
       "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-diy-pot-botol-v2.zip",
-      "dibuat": "2026-12-15",
-      "ukuran": 38703649
+      "dibuat": "2026-12-16",
+      "ukuran": 1447542,
+      "versi": "2026-12-16-fix1"
     },
     {
       "id": "paket-tutorial-yamaru-v1197",
