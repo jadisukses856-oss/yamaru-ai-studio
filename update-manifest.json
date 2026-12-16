@@ -2,14 +2,14 @@
  "version": "11.9.8",
  "minVersion": "11.0.0",
  "zipUrl": "https://lynk.id/yamaru678",
- "notes": "Upgrade v2026.12.16.6 — MASTER SKILL FILM DUNIA TERPADU: satu sistem produksi film profesional hasil ATM sinema 14 negara (struktur 3 babak, lembar karakter, blocking & aturan 180 derajat, QC dialog sesuai adegan, liputan multi-angle, SFX+musik per momen, ciri khas tiap negara, alur produksi satu pintu) di atas 239 Master Skill Format v2026.12.16.5.",
+ "notes": "Upgrade v2026.12.16.7: standar gerak mulut & lip-sync wajib di Master Skill Film Dunia Terpadu (arahan berbicara di prompt dialog, QC gerak mulut, teknik off-screen/reaction shot) di atas v2026.12.16.6.",
  "skillPack": {
   "version": "2026.12.16.5",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
   "notes": "239 Master Skill Format: standar sinematik + ATM sinema 14 negara + standar profesional dunia."
  },
  "systemSkillPack": {
-  "version": "2026.12.16.6",
+  "version": "2026.12.16.7",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json",
   "notes": "17 modul sistem termasuk Master Film Dunia & Standar Sinematik Semua Format."
  }

@@ -1,5 +1,5 @@
 {
- "packVersion": "2026.12.16.6",
+ "packVersion": "2026.12.16.7",
  "catatanJujur": "Tidak ada jaminan trending, viral, atau angka views. Modul-modul ini mengoptimalkan faktor yang bisa dikendalikan kreator (hook, retensi, judul, thumbnail, jadwal, evaluasi) untuk meningkatkan peluang video naik. Hasil akhir bergantung pada kualitas konten, konsistensi upload, dan respons penonton.",
  "modules": {
   "seo": {
@@ -589,14 +589,16 @@
     "LIPUTAN MULTI-ANGLE: adegan penting diliput minimal 3 angle — master shot (gerakan penuh), close-up (tangkisan/ekspresi), low angle (heroik), slow-motion (momen penentu), wide (skala). Pertarungan: blok → counter → tukar serangan → jurus penentu, dipotong bergantian mengikuti emosi.",
     "SUARA FILM LENGKAP: dialog multi-suara bergantian narator-tokoh sesuai momen + SFX tiap aksi (pukulan, tendangan, pedang, whoosh, sorak, ambience) + MUSIK PER ADEGAN [MUSIK: suasana] mengikuti emosi, volume di bawah dialog, fade antar scene. Semua audio original/bebas hak cipta.",
     "CIRI KHAS NEGARA (pilih sesuai format, tiru polanya buat karya original): Indonesia = silat/jawara, horor nusantara, rakyat pasar & kampung, moral gotong royong; Korea = romansa takdir, thriller dingin, twist kelas; Jepang = bushido, satu tebasan, hening tegang, J-horror; Cina = wuxia jurus rahasia, dracin twist cepat, istana; Hong Kong = action kungfu cepat lorong neon; India = emosi besar, lagu & perayaan, keluarga; Thailand = muay thai siku-lutut, horor arwah; Turki = Ottoman megah, intrik takhta; Hollywood = blockbuster skala besar, one-liner, heroik; Eropa = puitis, pilihan sulit, kota bersejarah; Brasil = telenovela rahasia kelahiran, cliffhanger; Nigeria = moral & keserakahan berakibat; Filipina = pengorbanan OFW & reuni keluarga; Arab = kehormatan & epos gurun.",
-    "ALUR PRODUKSI SATU PINTU: 1) pilih negara/genre → 2) lembar karakter → 3) struktur 3 babak per scene → 4) storyboard & blocking tiap scene (siapa di mana, bergerak ke mana) → 5) dialog per momen + SFX + musik → 6) render scene bergerak → 7) QC: karakter sama? blocking benar? dialog sesuai adegan? kontinuitas aman? → 8) rakit + subtitle per giliran dialog + cover hook. Scene gagal QC dibuat ulang, bukan diteruskan."
+    "ALUR PRODUKSI SATU PINTU: 1) pilih negara/genre → 2) lembar karakter → 3) struktur 3 babak per scene → 4) storyboard & blocking tiap scene (siapa di mana, bergerak ke mana) → 5) dialog per momen + SFX + musik → 6) render scene bergerak → 7) QC: karakter sama? blocking benar? dialog sesuai adegan? kontinuitas aman? → 8) rakit + subtitle per giliran dialog + cover hook. Scene gagal QC dibuat ulang, bukan diteruskan.",
+    "GERAK MULUT & LIP-SYNC WAJIB: tokoh yang berdialog mulutnya WAJIB bergerak berbicara mengikuti kalimatnya. Prompt scene dialog selalu memuat arahan berbicara: 'speaking naturally, mouth moving in sync with dialog, expressive face'. QC: periksa gerak mulut di tiap dialog; bila lip-sync belum sempurna, pakai teknik profesional — dialog off-screen di atas reaction shot lawan bicara, shot dari belakang/samping, atau close-up tangan/properti — jangan biarkan wajah diam menatap kamera saat suara berbicara."
    ],
    "aturan": [
     "Tulis blocking tiap scene sebelum prompt visual: posisi tokoh, arah gerak, siapa mengejar siapa, kamera di mana.",
     "Dialog ditulis per momen aksi: tantangan → aksi → reaksi; jangan menaruh kalimat panjang di tengah pukulan.",
     "Setiap scene wajib: visual bergerak + dialog/narator sesuai adegan + SFX momen + [MUSIK: suasana].",
     "Pertarungan minimal 3 angle; kejar-kejaran: yang dikejar selalu terlihat di depan pengejar.",
-    "QC dialog-adegan: putar hasil, cocokkan tiap kalimat dengan yang terlihat di layar; yang tidak sesuai diperbaiki timing-nya atau diganti kalimatnya."
+    "QC dialog-adegan: putar hasil, cocokkan tiap kalimat dengan yang terlihat di layar; yang tidak sesuai diperbaiki timing-nya atau diganti kalimatnya.",
+    "Scene dialog: tulis arahan berbicara di prompt visual (siapa berbicara, mulut bergerak, ekspresi sesuai kalimat). Dialog panjang dipecah antar shot: pembicara → reaction lawan → pembicara."
    ],
    "checklist": [
     "Lembar karakter dipakai di semua scene, karakter tidak berubah",
@@ -605,7 +607,8 @@
     "Pertarungan multi-angle (master, close-up, low angle/slow-motion)",
     "SFX tiap aksi + musik sesuai suasana tiap adegan",
     "Kontinuitas pakaian/properti/waktu terjaga",
-    "Struktur 3 babak terasa: pemicu, perjuangan, klimaks, penyelesaian"
+    "Struktur 3 babak terasa: pemicu, perjuangan, klimaks, penyelesaian",
+    "Mulut tokoh bergerak saat berdialog (lip-sync), atau dialog memakai teknik off-screen/reaction shot"
    ],
    "kesalahan": [
     "Kejar-kejaran terbalik (yang dikejar di belakang)",
@@ -613,7 +616,8 @@
     "Dialog tidak sesuai momen (bicara saat seharusnya beraksi, atau adegan laga tanpa dialog)",
     "Satu angle untuk seluruh pertarungan",
     "Musik sama di semua adegan",
-    "Scene gagal QC tetap diteruskan"
+    "Scene gagal QC tetap diteruskan",
+    "Wajah diam tanpa gerak mulut saat suara dialog terdengar"
    ],
    "contoh": "Scene kejar profesional: BLOCKING — Preman berlari di depan (kanan frame, menjauh), Raka 3 meter di belakangnya mengejar searah; kamera tracking samping. DIALOG — NARATOR: 'Preman itu kabur!' (saat preman mulai lari), RAKA: 'Jangan lari! Hadapi aku!' (saat mengejar). SFX whoosh saat Raka melompati lapak. [MUSIK: kejar cepat]."
   }
