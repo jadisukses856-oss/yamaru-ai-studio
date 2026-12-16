@@ -1,5 +1,5 @@
 {
- "packVersion": "2026.12.15.2",
+ "packVersion": "2026.12.16.3",
  "catatanJujur": "Tidak ada jaminan trending, viral, atau angka views. Modul-modul ini mengoptimalkan faktor yang bisa dikendalikan kreator (hook, retensi, judul, thumbnail, jadwal, evaluasi) untuk meningkatkan peluang video naik. Hasil akhir bergantung pada kualitas konten, konsistensi upload, dan respons penonton.",
  "modules": {
   "seo": {
@@ -524,6 +524,43 @@
    "contoh": {
     "jadwal": "Senin: riset 7 ide. Selasa-Kamis: produksi 2 video/hari (batch seri). Jumat: evaluasi 48 jam + eksperimen. Upload terjadwal 19.30 WIB tiap hari."
    }
+  },
+  "filmdunia": {
+   "label": "Master Film Dunia & Standar Sinematik Semua Format",
+   "ringkasan": "Standar sinematik untuk SEMUA format video: gambar bergerak, dialog multi-suara bergantian narator-tokoh/presenter, efek suara per momen, koreografi & gerakan kamera — berlaku untuk film dunia, drama, affiliate, UGC, unboxing, promosi, tutorial, berita, dan seluruh 225 format.",
+   "prinsip": [
+    "Film beneran = gambar BERGERAK + dialog tokoh + efek suara + narator bergantian sesuai momen; gambar diam hanya cadangan bila sumber video tidak tersedia.",
+    "Struktur 3 babak: babak 1 tokoh & dunia & hook, babak 2 konflik naik & kekalahan pertama, babak 3 klimaks & resolusi + CTA.",
+    "Tiap tokoh satu suara berbeda dan konsisten; narator menjembatani, tokoh menghidupkan adegan.",
+    "Setiap aksi punya suaranya: pukulan, tendangan, dentang pedang, desing panah, letusan, whoosh ayunan, sorak penonton — ditandai [SFX: ...] tepat pada momennya.",
+    "Koreografi ditulis spesifik: gerakan + senjata + sudut kamera + slow-motion momen puncak; satu scene satu rangkaian 5-10 detik.",
+    "Tokoh, wajah, rambut, pakaian, dan senjata terkunci sama di cover dan semua scene.",
+    "Standar ini berlaku untuk semua format, bukan hanya film: drama memakai dialog tokoh, affiliate/UGC/unboxing memakai presenter bicara natural + SFX produk nyata, tutorial memakai SFX tiap langkah, berita memakai ambience lokasi + suara narasumber."
+   ],
+   "aturan": [
+    "Scene film wajib memakai sumber VIDEO bergerak bila tersedia; prompt visual ditulis sebagai gerakan (subjek + aksi + kamera), bukan pose diam.",
+    "Dialog ditulis berlabel tokoh (NAMA: \"...\") maks 2 kalimat per giliran; subtitle mengikuti giliran bicara.",
+    "Tandai [SFX: ...] di naskah pada detik aksinya; render mencampur dialog+SFX+narator dalam satu trek audio scene.",
+    "Senjata sesuai genre: pedang/katana (dentang), tongkat (whoosh+dentang kayu), panah (desing), pistol (letusan tunggal), tangan kosong (pukulan/tendangan).",
+    "Genre dunia dipilih dari Master Skill film: Hollywood, kungfu/wuxia, kerajaan, samurai, Bollywood, superhero, perang, western, kriminal, sci-fi, fantasi, horor, anime, drakor, komedi, thriller, balap, petualangan, zombie, silat Indonesia, musikal, detektif, animasi keluarga, sejarah.",
+    "Semua karakter & dunia original; tanpa meniru film/aktor berhak cipta; label AI aktif; kekerasan fiksi tanpa gore."
+   ],
+   "checklist": [
+    "Scene bergerak (video) bukan gambar diam",
+    "Dialog tokoh bergantian dengan narator, suara tiap tokoh berbeda",
+    "SFX terdengar tepat pada pukulan/tendangan/dentang/letusan",
+    "Koreografi + sudut kamera tertulis per scene",
+    "Tokoh & senjata konsisten antar scene",
+    "Durasi >60 detik, cover hook detik 0, subtitle sinkron dialog"
+   ],
+   "kesalahan": [
+    "Film hanya narasi satu suara tanpa dialog tokoh",
+    "Adegan laga tanpa efek suara",
+    "Gambar diam disebut film",
+    "Tokoh berubah wajah/pakaian di tengah film",
+    "Senjata berubah bentuk antar scene"
+   ],
+   "contoh": "RAKA: \"Berhenti! Lawan aku kalau berani!\" [SFX: whoosh ayunan] [SFX: pukulan] — narator: \"Satu tangkisan! Satu pukulan balasan!\""
   }
  }
 }

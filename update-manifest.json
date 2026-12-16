@@ -1,1 +1,16 @@
-{"minVersion":"11.0.0","notes":"v11.9.8 Aktivasi Online: lisensi kini diverifikasi ke registry online saat aktivasi dan tiap panel dibuka (bila online) — kunci tidak terdaftar, kunci produk lain, dan lisensi dicabut/ditangguhkan langsung tertolak dengan pesan jelas. Sesudah terverifikasi, aplikasi tetap jalan offline sampai 7 hari sejak verifikasi terakhir. Status verifikasi + tombol Verifikasi Ulang ada di kartu Lisensi. Aktivasi pertama butuh internet. Semua fitur v11.9.7 (menu Tutorial, desain simetris, Skor Cepat, Rantai Cadangan Suara, Kotak Masuk Otomatis) tetap utuh.","skillPack":{"notes":"Paket Master Skill v2026.12.15.1: 201 format lengkap dengan struktur, formula hook, gaya narasi, arahan visual, CTA, keamanan, dan contoh acuan per format.","url":"https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json","version":"2026.12.15.1"},"systemSkillPack":{"notes":"Paket Master Skill Sistem v2026.12.15.2: 16 modul berkelompok (Konten: Hook, Retensi & Storytelling, Thumbnail, SEO, Riset Ide; Distribusi: Algoritma, Manajemen, Lokalisasi Global, CTA & Konversi; Kualitas: Audio & Musik Aman, Subtitle & Aksesibilitas, Seri & Loyalitas; Bisnis: Analitik & Eksperimen, Monetisasi, Keamanan Akun, Produksi Cepat) dengan prinsip, aturan terapan, checklist, kesalahan dihindari, dan contoh per modul.","url":"https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json","version":"2026.12.15.2"},"version":"11.9.8","zipUrl":"https://lynk.id/yamaru678"}
+{
+ "version": "11.9.8",
+ "minVersion": "11.0.0",
+ "zipUrl": "https://lynk.id/yamaru678",
+ "notes": "Upgrade Master Skill menyeluruh v2026.12.16.3: SELURUH 225 Master Skill Format (film dunia, drama, affiliate, UGC, unboxing, promosi, tutorial, berita, edukasi, hiburan, dan lainnya) kini berstandar sinematik — gambar bergerak, dialog multi-suara bergantian narator-tokoh/presenter, efek suara per momen [SFX], koreografi & gerakan kamera, tokoh/produk terkunci konsisten. 24 genre Film Dunia baru tampil di menu pada rilis aplikasi berikutnya; semua skill yang sudah ada langsung terupgrade otomatis via paket ini.",
+ "skillPack": {
+  "version": "2026.12.16.3",
+  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
+  "notes": "225 Master Skill Format berstandar sinematik penuh (dialog multi-suara, SFX per momen, gerakan kamera)."
+ },
+ "systemSkillPack": {
+  "version": "2026.12.16.3",
+  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json",
+  "notes": "17 modul sistem termasuk Master Film Dunia & Standar Sinematik Semua Format."
+ }
+}
