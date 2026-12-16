@@ -1,5 +1,5 @@
 {
- "packVersion": "2026.12.16.4",
+ "packVersion": "2026.12.16.6",
  "catatanJujur": "Tidak ada jaminan trending, viral, atau angka views. Modul-modul ini mengoptimalkan faktor yang bisa dikendalikan kreator (hook, retensi, judul, thumbnail, jadwal, evaluasi) untuk meningkatkan peluang video naik. Hasil akhir bergantung pada kualitas konten, konsistensi upload, dan respons penonton.",
  "modules": {
   "seo": {
@@ -536,7 +536,12 @@
     "Koreografi ditulis spesifik: gerakan + senjata + sudut kamera + slow-motion momen puncak; satu scene satu rangkaian 5-10 detik.",
     "Tokoh, wajah, rambut, pakaian, dan senjata terkunci sama di cover dan semua scene.",
     "Standar ini berlaku untuk semua format, bukan hanya film: drama memakai dialog tokoh, affiliate/UGC/unboxing memakai presenter bicara natural + SFX produk nyata, tutorial memakai SFX tiap langkah, berita memakai ambience lokasi + suara narasumber.",
-    "Musik adalah nyawa adegan: tiap scene musiknya sesuai emosi (tegang, duel, kejar, kemenangan, sedih, romantis, ceria, horor, epik), ditandai [MUSIK: ...], volume di bawah dialog, berubah mengikuti suasana."
+    "Musik adalah nyawa adegan: tiap scene musiknya sesuai emosi (tegang, duel, kejar, kemenangan, sedih, romantis, ceria, horor, epik), ditandai [MUSIK: ...], volume di bawah dialog, berubah mengikuti suasana.",
+    "LEMBAR KARAKTER WAJIB: sebelum scene pertama, tetapkan referensi tiap tokoh (wajah, rambut, pakaian, ciri khas) dan pakai referensi itu di semua scene; karakter berubah = cacat produksi.",
+    "BLOCKING LOGIS: yang dikejar selalu di depan dan pengejar di belakang; arah gerak konsisten satu arah layar (aturan 180 derajat); tatapan tokoh menyambung antar potongan (eyeline match).",
+    "KONTINUITAS: pakaian, properti, posisi benda, dan keadaan tokoh tidak berubah tanpa sebab yang terlihat penonton.",
+    "LIPUTAN MULTI-ANGLE: adegan penting (pertarungan, klimaks, pengungkapan) diliput minimal 3 angle — master shot, close-up, low angle/slow-motion — dipotong bergantian mengikuti emosi.",
+    "ATM SINEMA NEGARA: tiap negara punya bahasa filmnya (Indonesia silat & horor nusantara, Korea drakor, Jepang samurai, Cina wuxia/dracin, Hong Kong action, India Bollywood, Thailand muay thai, Turki Ottoman, Hollywood blockbuster, Eropa arthouse, Brasil telenovela, Nigeria Nollywood, Filipina OFW, Arab epos gurun) — tiru polanya, buat karya original."
    ],
    "aturan": [
     "Scene film wajib memakai sumber VIDEO bergerak bila tersedia; prompt visual ditulis sebagai gerakan (subjek + aksi + kamera), bukan pose diam.",
@@ -545,7 +550,10 @@
     "Senjata sesuai genre: pedang/katana (dentang), tongkat (whoosh+dentang kayu), panah (desing), pistol (letusan tunggal), tangan kosong (pukulan/tendangan).",
     "Genre dunia dipilih dari Master Skill film: Hollywood, kungfu/wuxia, kerajaan, samurai, Bollywood, superhero, perang, western, kriminal, sci-fi, fantasi, horor, anime, drakor, komedi, thriller, balap, petualangan, zombie, silat Indonesia, musikal, detektif, animasi keluarga, sejarah.",
     "Semua karakter & dunia original; tanpa meniru film/aktor berhak cipta; label AI aktif; kekerasan fiksi tanpa gore.",
-    "Tandai [MUSIK: suasana] di awal tiap scene; render mencampur musik + dialog + SFX + narator dalam satu trek audio scene dengan musik paling rendah volumenya."
+    "Tandai [MUSIK: suasana] di awal tiap scene; render mencampur musik + dialog + SFX + narator dalam satu trek audio scene dengan musik paling rendah volumenya.",
+    "Periksa tiap scene sebelum render: siapa di depan siapa di belakang pada kejar-kejaran? arah gerak sama dengan scene sebelumnya? wajah & pakaian tokoh sama dengan lembar karakter?",
+    "Pertarungan: tulis koreografi per angle (master: gerakan penuh; close-up: tangkisan/ekspresi; low angle: tendangan heroik; slow-motion: momen penentu) dan potong bergantian.",
+    "Scene yang melanggar blocking/kontinuitas wajib dibuat ulang, bukan diteruskan."
    ],
    "checklist": [
     "Scene bergerak (video) bukan gambar diam",
@@ -554,7 +562,11 @@
     "Koreografi + sudut kamera tertulis per scene",
     "Tokoh & senjata konsisten antar scene",
     "Durasi >60 detik, cover hook detik 0, subtitle sinkron dialog",
-    "Musik terdengar sesuai suasana tiap adegan dan berubah saat emosi berubah"
+    "Musik terdengar sesuai suasana tiap adegan dan berubah saat emosi berubah",
+    "Yang dikejar di depan, pengejar di belakang, arah layar konsisten",
+    "Karakter sama persis dengan lembar karakter di semua scene",
+    "Pertarungan punya minimal 3 angle berbeda",
+    "Kontinuitas pakaian/properti terjaga"
    ],
    "kesalahan": [
     "Film hanya narasi satu suara tanpa dialog tokoh",
@@ -564,6 +576,46 @@
     "Senjata berubah bentuk antar scene"
    ],
    "contoh": "RAKA: \"Berhenti! Lawan aku kalau berani!\" [SFX: whoosh ayunan] [SFX: pukulan] — narator: \"Satu tangkisan! Satu pukulan balasan!\""
+  },
+  "masterfilmdunia": {
+   "label": "MASTER SKILL FILM DUNIA TERPADU — Satu Sistem Produksi Film Profesional",
+   "ringkasan": "Satu Master Skill induk hasil ATM sinema seluruh dunia (Indonesia, Korea, Jepang, Cina, Hong Kong, India, Thailand, Turki, Hollywood, Eropa, Brasil, Nigeria, Filipina, Arab): menyatukan struktur cerita universal, bahasa visual tiap negara, dan standar produksi profesional menjadi satu alur kerja film yang konsisten — karakter terkunci, blocking logis, dialog sesuai adegan, SFX & musik per momen, liputan multi-angle.",
+   "prinsip": [
+    "STRUKTUR UNIVERSAL 3 BABAK (semua negara memakai tulang ini): Babak 1 dunia tokoh & pemicu masalah; Babak 2 perjuangan naik-turun dengan titik terendah; Babak 3 klimaks & penyelesaian + pesan. Hook konflik/laga di 3 detik pertama.",
+    "LEMBAR KARAKTER: sebelum scene pertama, kunci referensi tiap tokoh (wajah, rambut, pakaian, ciri khas, suara). Referensi dipakai di SEMUA scene; karakter berubah = cacat, scene dibuat ulang.",
+    "BLOCKING LOGIS & ATURAN 180 DERAJAT: posisi tokoh masuk akal — yang dikejar DI DEPAN, pengejar di belakang; arah gerak konsisten satu arah layar antar potongan; tatapan menyambung (eyeline match); sebab-akibat tiap aksi terlihat.",
+    "KONTINUITAS: pakaian, properti, luka, posisi benda, dan waktu (siang/malam) tidak berubah tanpa sebab yang terlihat penonton.",
+    "DIALOG SESUAI ADEGAN (QC WAJIB): setiap kalimat diucapkan tokoh yang tepat, pada momen yang tepat — tantangan sebelum pukulan, teriakan saat aksi, reaksi setelah akibat. Tidak ada dialog kosong di adegan penting dan tidak ada dialog yang bertabrakan dengan aksi. Periksa kesesuaian dialog-adegan sebelum render final.",
+    "LIPUTAN MULTI-ANGLE: adegan penting diliput minimal 3 angle — master shot (gerakan penuh), close-up (tangkisan/ekspresi), low angle (heroik), slow-motion (momen penentu), wide (skala). Pertarungan: blok → counter → tukar serangan → jurus penentu, dipotong bergantian mengikuti emosi.",
+    "SUARA FILM LENGKAP: dialog multi-suara bergantian narator-tokoh sesuai momen + SFX tiap aksi (pukulan, tendangan, pedang, whoosh, sorak, ambience) + MUSIK PER ADEGAN [MUSIK: suasana] mengikuti emosi, volume di bawah dialog, fade antar scene. Semua audio original/bebas hak cipta.",
+    "CIRI KHAS NEGARA (pilih sesuai format, tiru polanya buat karya original): Indonesia = silat/jawara, horor nusantara, rakyat pasar & kampung, moral gotong royong; Korea = romansa takdir, thriller dingin, twist kelas; Jepang = bushido, satu tebasan, hening tegang, J-horror; Cina = wuxia jurus rahasia, dracin twist cepat, istana; Hong Kong = action kungfu cepat lorong neon; India = emosi besar, lagu & perayaan, keluarga; Thailand = muay thai siku-lutut, horor arwah; Turki = Ottoman megah, intrik takhta; Hollywood = blockbuster skala besar, one-liner, heroik; Eropa = puitis, pilihan sulit, kota bersejarah; Brasil = telenovela rahasia kelahiran, cliffhanger; Nigeria = moral & keserakahan berakibat; Filipina = pengorbanan OFW & reuni keluarga; Arab = kehormatan & epos gurun.",
+    "ALUR PRODUKSI SATU PINTU: 1) pilih negara/genre → 2) lembar karakter → 3) struktur 3 babak per scene → 4) storyboard & blocking tiap scene (siapa di mana, bergerak ke mana) → 5) dialog per momen + SFX + musik → 6) render scene bergerak → 7) QC: karakter sama? blocking benar? dialog sesuai adegan? kontinuitas aman? → 8) rakit + subtitle per giliran dialog + cover hook. Scene gagal QC dibuat ulang, bukan diteruskan."
+   ],
+   "aturan": [
+    "Tulis blocking tiap scene sebelum prompt visual: posisi tokoh, arah gerak, siapa mengejar siapa, kamera di mana.",
+    "Dialog ditulis per momen aksi: tantangan → aksi → reaksi; jangan menaruh kalimat panjang di tengah pukulan.",
+    "Setiap scene wajib: visual bergerak + dialog/narator sesuai adegan + SFX momen + [MUSIK: suasana].",
+    "Pertarungan minimal 3 angle; kejar-kejaran: yang dikejar selalu terlihat di depan pengejar.",
+    "QC dialog-adegan: putar hasil, cocokkan tiap kalimat dengan yang terlihat di layar; yang tidak sesuai diperbaiki timing-nya atau diganti kalimatnya."
+   ],
+   "checklist": [
+    "Lembar karakter dipakai di semua scene, karakter tidak berubah",
+    "Blocking benar: yang dikejar di depan, arah layar konsisten",
+    "Dialog sesuai adegan: tokoh tepat, momen tepat, tidak ada adegan penting tanpa dialog",
+    "Pertarungan multi-angle (master, close-up, low angle/slow-motion)",
+    "SFX tiap aksi + musik sesuai suasana tiap adegan",
+    "Kontinuitas pakaian/properti/waktu terjaga",
+    "Struktur 3 babak terasa: pemicu, perjuangan, klimaks, penyelesaian"
+   ],
+   "kesalahan": [
+    "Kejar-kejaran terbalik (yang dikejar di belakang)",
+    "Karakter berubah wajah/pakaian antar scene",
+    "Dialog tidak sesuai momen (bicara saat seharusnya beraksi, atau adegan laga tanpa dialog)",
+    "Satu angle untuk seluruh pertarungan",
+    "Musik sama di semua adegan",
+    "Scene gagal QC tetap diteruskan"
+   ],
+   "contoh": "Scene kejar profesional: BLOCKING — Preman berlari di depan (kanan frame, menjauh), Raka 3 meter di belakangnya mengejar searah; kamera tracking samping. DIALOG — NARATOR: 'Preman itu kabur!' (saat preman mulai lari), RAKA: 'Jangan lari! Hadapi aku!' (saat mengejar). SFX whoosh saat Raka melompati lapak. [MUSIK: kejar cepat]."
   }
  }
 }
