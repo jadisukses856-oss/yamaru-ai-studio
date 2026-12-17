@@ -1,12 +1,12 @@
 {
- "packVersion": "2026.12.17.3",
+ "packVersion": "2026.12.17.4",
  "app": "YAMARU AI STUDIO",
- "count": 266,
+ "count": 267,
  "skillLock": {
   "formatId": "cariskill",
-  "version": "2026.12.17.3",
+  "version": "2026.12.17.4",
   "lockedAt": "2026-12-17",
-  "source": "Pack Yamaru v2026.12.17.3",
+  "source": "Pack Yamaru v2026.12.17.4",
   "perProject": [],
   "rule": "Setiap proyek mengunci versi skill yang terpasang (formatId + version + lockedAt + source) setelah persetujuan pengguna; kunci per proyek ditambahkan ke perProject saat pemasangan STEP 6 cariskill. Pack naik versi tidak mengubah proyek terkunci sampai pengguna menyetujui upgrade."
  },
@@ -35,7 +35,7 @@
  "skills": {
   "dracin": {
    "formatId": "dracin",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Drama Cina (Dracin)",
    "cluster": "cerita",
    "factual": false,
@@ -130,7 +130,7 @@
   },
   "dongeng": {
    "formatId": "dongeng",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Dongeng Anak",
    "cluster": "cerita",
    "factual": false,
@@ -219,7 +219,7 @@
   },
   "ceritarakyat": {
    "formatId": "ceritarakyat",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Cerita Rakyat",
    "cluster": "cerita",
    "factual": false,
@@ -308,7 +308,7 @@
   },
   "fabel": {
    "formatId": "fabel",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fabel Hewan",
    "cluster": "cerita",
    "factual": false,
@@ -397,7 +397,7 @@
   },
   "legenda": {
    "formatId": "legenda",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Legenda & Mitos",
    "cluster": "cerita",
    "factual": false,
@@ -486,7 +486,7 @@
   },
   "mitologi": {
    "formatId": "mitologi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Mitologi Dunia",
    "cluster": "cerita",
    "factual": true,
@@ -579,7 +579,7 @@
   },
   "thriller": {
    "formatId": "thriller",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Thriller",
    "cluster": "cerita",
    "factual": false,
@@ -668,7 +668,7 @@
   },
   "romansa": {
    "formatId": "romansa",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Romansa",
    "cluster": "cerita",
    "factual": false,
@@ -757,7 +757,7 @@
   },
   "sinetronmini": {
    "formatId": "sinetronmini",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinetron Mini",
    "cluster": "cerita",
    "factual": false,
@@ -846,7 +846,7 @@
   },
   "motioncomic": {
    "formatId": "motioncomic",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Komik Bergerak",
    "cluster": "cerita",
    "factual": false,
@@ -935,7 +935,7 @@
   },
   "audiobook": {
    "formatId": "audiobook",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Audiobook Visual",
    "cluster": "cerita",
    "factual": false,
@@ -1024,7 +1024,7 @@
   },
   "pantun": {
    "formatId": "pantun",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Pantun",
    "cluster": "komedi",
    "factual": false,
@@ -1113,7 +1113,7 @@
   },
   "tebak": {
    "formatId": "tebak",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tebak-Tebakan",
    "cluster": "komedi",
    "factual": false,
@@ -1203,7 +1203,7 @@
   },
   "kuis": {
    "formatId": "kuis",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kuis Interaktif",
    "cluster": "kreator",
    "factual": true,
@@ -1297,7 +1297,7 @@
   },
   "parodi": {
    "formatId": "parodi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Parodi",
    "cluster": "komedi",
    "factual": false,
@@ -1386,7 +1386,7 @@
   },
   "standup": {
    "formatId": "standup",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Stand-Up Komedi",
    "cluster": "komedi",
    "factual": false,
@@ -1475,7 +1475,7 @@
   },
   "storytelling": {
    "formatId": "storytelling",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Storytelling Personal",
    "cluster": "cerita",
    "factual": false,
@@ -1570,7 +1570,7 @@
   },
   "geografi": {
    "formatId": "geografi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Geografi Dunia",
    "cluster": "fakta",
    "factual": true,
@@ -1663,7 +1663,7 @@
   },
   "arkeologi": {
    "formatId": "arkeologi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Arkeologi",
    "cluster": "fakta",
    "factual": true,
@@ -1756,7 +1756,7 @@
   },
   "penemuan": {
    "formatId": "penemuan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Penemuan & Inventor",
    "cluster": "fakta",
    "factual": true,
@@ -1849,7 +1849,7 @@
   },
   "psikologi": {
    "formatId": "psikologi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Psikologi Umum",
    "cluster": "fakta",
    "factual": true,
@@ -1942,7 +1942,7 @@
   },
   "matematika": {
    "formatId": "matematika",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Matematika Seru",
    "cluster": "fakta",
    "factual": true,
@@ -2035,7 +2035,7 @@
   },
   "fisika": {
    "formatId": "fisika",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fisika Sehari-hari",
    "cluster": "fakta",
    "factual": true,
@@ -2128,7 +2128,7 @@
   },
   "kimia": {
    "formatId": "kimia",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kimia Seru",
    "cluster": "fakta",
    "factual": true,
@@ -2221,7 +2221,7 @@
   },
   "biologi": {
    "formatId": "biologi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Biologi & Tubuh",
    "cluster": "fakta",
    "factual": true,
@@ -2314,7 +2314,7 @@
   },
   "ekonomi": {
    "formatId": "ekonomi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Ekonomi Dasar",
    "cluster": "fakta",
    "factual": true,
@@ -2407,7 +2407,7 @@
   },
   "hukumdasar": {
    "formatId": "hukumdasar",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Hukum Dasar (Edukasi)",
    "cluster": "fakta",
    "factual": true,
@@ -2500,7 +2500,7 @@
   },
   "militer": {
    "formatId": "militer",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sejarah Militer",
    "cluster": "fakta",
    "factual": true,
@@ -2593,7 +2593,7 @@
   },
   "rekordunia": {
    "formatId": "rekordunia",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Rekor Dunia",
    "cluster": "fakta",
    "factual": true,
@@ -2686,7 +2686,7 @@
   },
   "statistik": {
    "formatId": "statistik",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Statistik Dunia",
    "cluster": "fakta",
    "factual": true,
@@ -2780,7 +2780,7 @@
   },
   "petanegara": {
    "formatId": "petanegara",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Peta & Negara",
    "cluster": "fakta",
    "factual": true,
@@ -2873,7 +2873,7 @@
   },
   "filsafat": {
    "formatId": "filsafat",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Filsafat Ringan",
    "cluster": "fakta",
    "factual": true,
@@ -2966,7 +2966,7 @@
   },
   "logika": {
    "formatId": "logika",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Logika & Teka-Teki",
    "cluster": "fakta",
    "factual": false,
@@ -3055,7 +3055,7 @@
   },
   "cuaca": {
    "formatId": "cuaca",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Cuaca & Iklim",
    "cluster": "fakta",
    "factual": true,
@@ -3148,7 +3148,7 @@
   },
   "laut": {
    "formatId": "laut",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Dunia Laut",
    "cluster": "fakta",
    "factual": true,
@@ -3241,7 +3241,7 @@
   },
   "tumbuhan": {
    "formatId": "tumbuhan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Dunia Tumbuhan",
    "cluster": "fakta",
    "factual": true,
@@ -3334,7 +3334,7 @@
   },
   "kesehatan": {
    "formatId": "kesehatan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kesehatan (Edukasi Umum)",
    "cluster": "kesehatan",
    "factual": true,
@@ -3427,7 +3427,7 @@
   },
   "nutrisi": {
    "formatId": "nutrisi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Nutrisi & Gizi",
    "cluster": "kesehatan",
    "factual": true,
@@ -3520,7 +3520,7 @@
   },
   "breakingnews": {
    "formatId": "breakingnews",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Breaking News",
    "cluster": "berita",
    "factual": true,
@@ -3613,7 +3613,7 @@
   },
   "cuacaharian": {
    "formatId": "cuacaharian",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Info Cuaca Harian",
    "cluster": "berita",
    "factual": true,
@@ -3706,7 +3706,7 @@
   },
   "cekfakta": {
    "formatId": "cekfakta",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Cek Fakta",
    "cluster": "berita",
    "factual": true,
@@ -3799,7 +3799,7 @@
   },
   "rangkumanartikel": {
    "formatId": "rangkumanartikel",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Rangkuman Artikel",
    "cluster": "berita",
    "factual": true,
@@ -3892,7 +3892,7 @@
   },
   "reportase": {
    "formatId": "reportase",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Reportase Lapangan",
    "cluster": "berita",
    "factual": true,
@@ -3985,7 +3985,7 @@
   },
   "profil": {
    "formatId": "profil",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Profil Tokoh/Usaha",
    "cluster": "berita",
    "factual": true,
@@ -4078,7 +4078,7 @@
   },
   "voxpop": {
    "formatId": "voxpop",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Vox Pop / Opini Publik",
    "cluster": "berita",
    "factual": false,
@@ -4167,7 +4167,7 @@
   },
   "pengumuman": {
    "formatId": "pengumuman",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Pengumuman Resmi",
    "cluster": "berita",
    "factual": false,
@@ -4256,7 +4256,7 @@
   },
   "jadwalacara": {
    "formatId": "jadwalacara",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Jadwal & Acara",
    "cluster": "berita",
    "factual": false,
@@ -4345,7 +4345,7 @@
   },
   "rangkumanmingguan": {
    "formatId": "rangkumanmingguan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Rangkuman Mingguan",
    "cluster": "berita",
    "factual": true,
@@ -4438,7 +4438,7 @@
   },
   "perbandingan": {
    "formatId": "perbandingan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Perbandingan Produk (VS)",
    "cluster": "jualan",
    "factual": true,
@@ -4531,7 +4531,7 @@
   },
   "topproduk": {
    "formatId": "topproduk",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Top 5 Produk",
    "cluster": "jualan",
    "factual": false,
@@ -4620,7 +4620,7 @@
   },
   "katalog": {
    "formatId": "katalog",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Katalog Produk",
    "cluster": "jualan",
    "factual": false,
@@ -4709,7 +4709,7 @@
   },
   "liveshopping": {
    "formatId": "liveshopping",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Live Shopping Script",
    "cluster": "jualan",
    "factual": false,
@@ -4798,7 +4798,7 @@
   },
   "flashsale": {
    "formatId": "flashsale",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Flash Sale",
    "cluster": "jualan",
    "factual": false,
@@ -4887,7 +4887,7 @@
   },
   "launching": {
    "formatId": "launching",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Launching Produk",
    "cluster": "jualan",
    "factual": false,
@@ -4976,7 +4976,7 @@
   },
   "tipsbisnis": {
    "formatId": "tipsbisnis",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tips Bisnis",
    "cluster": "bisnis",
    "factual": false,
@@ -5065,7 +5065,7 @@
   },
   "studikasus": {
    "formatId": "studikasus",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studi Kasus Bisnis",
    "cluster": "bisnis",
    "factual": true,
@@ -5158,7 +5158,7 @@
   },
   "keuangan": {
    "formatId": "keuangan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Keuangan Dasar (Edukasi)",
    "cluster": "bisnis",
    "factual": true,
@@ -5251,7 +5251,7 @@
   },
   "karir": {
    "formatId": "karir",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Karir & Dunia Kerja",
    "cluster": "bisnis",
    "factual": false,
@@ -5340,7 +5340,7 @@
   },
   "branding": {
    "formatId": "branding",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Branding & Marketing",
    "cluster": "bisnis",
    "factual": false,
@@ -5429,7 +5429,7 @@
   },
   "testimonial": {
    "formatId": "testimonial",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Testimoni (Info Pengguna)",
    "cluster": "jualan",
    "factual": false,
@@ -5518,7 +5518,7 @@
   },
   "howto": {
    "formatId": "howto",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "How-To Praktis",
    "cluster": "tutorial",
    "factual": false,
@@ -5607,7 +5607,7 @@
   },
   "resep": {
    "formatId": "resep",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Resep Masak",
    "cluster": "kuliner",
    "factual": false,
@@ -5697,7 +5697,7 @@
   },
   "baking": {
    "formatId": "baking",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Baking & Kue",
    "cluster": "kuliner",
    "factual": false,
@@ -5787,7 +5787,7 @@
   },
   "makeup": {
    "formatId": "makeup",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tutorial Makeup",
    "cluster": "kesehatan",
    "factual": false,
@@ -5876,7 +5876,7 @@
   },
   "skincare": {
    "formatId": "skincare",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Skincare Edukasi",
    "cluster": "kesehatan",
    "factual": true,
@@ -5969,7 +5969,7 @@
   },
   "styling": {
    "formatId": "styling",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fashion Styling",
    "cluster": "kesehatan",
    "factual": false,
@@ -6058,7 +6058,7 @@
   },
   "fitness": {
    "formatId": "fitness",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fitness Tutorial",
    "cluster": "kesehatan",
    "factual": false,
@@ -6147,7 +6147,7 @@
   },
   "yoga": {
    "formatId": "yoga",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Yoga & Peregangan",
    "cluster": "kesehatan",
    "factual": false,
@@ -6236,7 +6236,7 @@
   },
   "meditasi": {
    "formatId": "meditasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Meditasi & Relaksasi",
    "cluster": "kesehatan",
    "factual": false,
@@ -6325,7 +6325,7 @@
   },
   "coding": {
    "formatId": "coding",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Belajar Coding",
    "cluster": "tutorial",
    "factual": false,
@@ -6414,7 +6414,7 @@
   },
   "desain": {
    "formatId": "desain",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Desain Grafis",
    "cluster": "tutorial",
    "factual": false,
@@ -6503,7 +6503,7 @@
   },
   "editingvideo": {
    "formatId": "editingvideo",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Editing Video",
    "cluster": "tutorial",
    "factual": false,
@@ -6592,7 +6592,7 @@
   },
   "menggambar": {
    "formatId": "menggambar",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tutorial Menggambar",
    "cluster": "tutorial",
    "factual": false,
@@ -6681,7 +6681,7 @@
   },
   "bedahbuku": {
    "formatId": "bedahbuku",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Bedah Buku",
    "cluster": "tutorial",
    "factual": true,
@@ -6774,7 +6774,7 @@
   },
   "bedahfilm": {
    "formatId": "bedahfilm",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Bedah Film",
    "cluster": "tutorial",
    "factual": true,
@@ -6867,7 +6867,7 @@
   },
   "analisislagu": {
    "formatId": "analisislagu",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Analisis Lagu",
    "cluster": "tutorial",
    "factual": true,
@@ -6960,7 +6960,7 @@
   },
   "whiteboard": {
    "formatId": "whiteboard",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Whiteboard Animation",
    "cluster": "fakta",
    "factual": false,
@@ -7049,7 +7049,7 @@
   },
   "explainer": {
    "formatId": "explainer",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Explainer",
    "cluster": "fakta",
    "factual": true,
@@ -7142,7 +7142,7 @@
   },
   "infografis": {
    "formatId": "infografis",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Infografis Bergerak",
    "cluster": "fakta",
    "factual": true,
@@ -7236,7 +7236,7 @@
   },
   "dayinlife": {
    "formatId": "dayinlife",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Day In My Life",
    "cluster": "lifestyle",
    "factual": false,
@@ -7325,7 +7325,7 @@
   },
   "morningroutine": {
    "formatId": "morningroutine",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Morning Routine",
    "cluster": "lifestyle",
    "factual": false,
@@ -7414,7 +7414,7 @@
   },
   "nightroutine": {
    "formatId": "nightroutine",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Night Routine",
    "cluster": "lifestyle",
    "factual": false,
@@ -7503,7 +7503,7 @@
   },
   "roomtour": {
    "formatId": "roomtour",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Room Tour",
    "cluster": "lifestyle",
    "factual": false,
@@ -7592,7 +7592,7 @@
   },
   "housetour": {
    "formatId": "housetour",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "House Tour",
    "cluster": "lifestyle",
    "factual": false,
@@ -7681,7 +7681,7 @@
   },
   "streetfood": {
    "formatId": "streetfood",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Street Food",
    "cluster": "kuliner",
    "factual": false,
@@ -7770,7 +7770,7 @@
   },
   "cafe": {
    "formatId": "cafe",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Cafe Hopping",
    "cluster": "kuliner",
    "factual": false,
@@ -7859,7 +7859,7 @@
   },
   "hemat": {
    "formatId": "hemat",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tips Hemat",
    "cluster": "bisnis",
    "factual": false,
@@ -7948,7 +7948,7 @@
   },
   "organizing": {
    "formatId": "organizing",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Organizing & Declutter",
    "cluster": "lifestyle",
    "factual": false,
@@ -8037,7 +8037,7 @@
   },
   "slowliving": {
    "formatId": "slowliving",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Slow Living",
    "cluster": "lifestyle",
    "factual": false,
@@ -8126,7 +8126,7 @@
   },
   "frugal": {
    "formatId": "frugal",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Frugal Living",
    "cluster": "bisnis",
    "factual": false,
@@ -8215,7 +8215,7 @@
   },
   "hubungan": {
    "formatId": "hubungan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Hubungan & Keluarga",
    "cluster": "lifestyle",
    "factual": false,
@@ -8304,7 +8304,7 @@
   },
   "afirmasi": {
    "formatId": "afirmasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Afirmasi Positif",
    "cluster": "lifestyle",
    "factual": false,
@@ -8393,7 +8393,7 @@
   },
   "katamutiara": {
    "formatId": "katamutiara",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kata Mutiara",
    "cluster": "lifestyle",
    "factual": false,
@@ -8482,7 +8482,7 @@
   },
   "refleksi": {
    "formatId": "refleksi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Refleksi & Jurnal",
    "cluster": "lifestyle",
    "factual": false,
@@ -8571,7 +8571,7 @@
   },
   "pov": {
    "formatId": "pov",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "POV",
    "cluster": "komedi",
    "factual": false,
@@ -8660,7 +8660,7 @@
   },
   "reaction": {
    "formatId": "reaction",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Reaction",
    "cluster": "kreator",
    "factual": false,
@@ -8749,7 +8749,7 @@
   },
   "behindthescenes": {
    "formatId": "behindthescenes",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Behind The Scenes",
    "cluster": "kreator",
    "factual": false,
@@ -8838,7 +8838,7 @@
   },
   "makingof": {
    "formatId": "makingof",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Making Of",
    "cluster": "kreator",
    "factual": false,
@@ -8927,7 +8927,7 @@
   },
   "timelapse": {
    "formatId": "timelapse",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Timelapse",
    "cluster": "kreator",
    "factual": false,
@@ -9016,7 +9016,7 @@
   },
   "speedpaint": {
    "formatId": "speedpaint",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Speedpaint",
    "cluster": "kreator",
    "factual": false,
@@ -9105,7 +9105,7 @@
   },
   "satisfying": {
    "formatId": "satisfying",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Satisfying Video",
    "cluster": "kreator",
    "factual": false,
@@ -9194,7 +9194,7 @@
   },
   "loopvideo": {
    "formatId": "loopvideo",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Loop Video",
    "cluster": "kreator",
    "factual": false,
@@ -9283,7 +9283,7 @@
   },
   "countdown": {
    "formatId": "countdown",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Countdown Top List",
    "cluster": "kreator",
    "factual": false,
@@ -9372,7 +9372,7 @@
   },
   "tierlist": {
    "formatId": "tierlist",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tier List",
    "cluster": "kreator",
    "factual": false,
@@ -9461,7 +9461,7 @@
   },
   "versus": {
    "formatId": "versus",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Versus / Battle",
    "cluster": "kreator",
    "factual": false,
@@ -9550,7 +9550,7 @@
   },
   "meme": {
    "formatId": "meme",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Meme Edukatif",
    "cluster": "komedi",
    "factual": false,
@@ -9639,7 +9639,7 @@
   },
   "trenaudio": {
    "formatId": "trenaudio",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tren Audio",
    "cluster": "kreator",
    "factual": false,
@@ -9728,7 +9728,7 @@
   },
   "horoskop": {
    "formatId": "horoskop",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Horoskop (Hiburan)",
    "cluster": "hiburanringan",
    "factual": false,
@@ -9817,7 +9817,7 @@
   },
   "zodiak": {
    "formatId": "zodiak",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Zodiak & Kepribadian",
    "cluster": "hiburanringan",
    "factual": false,
@@ -9906,7 +9906,7 @@
   },
   "teskepribadian": {
    "formatId": "teskepribadian",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tes Kepribadian (Hiburan)",
    "cluster": "hiburanringan",
    "factual": false,
@@ -9995,7 +9995,7 @@
   },
   "rant": {
    "formatId": "rant",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Opini Kreator",
    "cluster": "kreator",
    "factual": false,
@@ -10084,7 +10084,7 @@
   },
   "duetstitch": {
    "formatId": "duetstitch",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Duet / Stitch Script",
    "cluster": "kreator",
    "factual": false,
@@ -10173,7 +10173,7 @@
   },
   "laguanak": {
    "formatId": "laguanak",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Lagu Anak Original",
    "cluster": "anak",
    "factual": false,
@@ -10262,7 +10262,7 @@
   },
   "belajarhuruf": {
    "formatId": "belajarhuruf",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Belajar Huruf & Angka",
    "cluster": "anak",
    "factual": false,
@@ -10351,7 +10351,7 @@
   },
   "warnabentuk": {
    "formatId": "warnabentuk",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Warna & Bentuk",
    "cluster": "anak",
    "factual": false,
@@ -10440,7 +10440,7 @@
   },
   "ceritatidur": {
    "formatId": "ceritatidur",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Cerita Sebelum Tidur",
    "cluster": "cerita",
    "factual": false,
@@ -10529,7 +10529,7 @@
   },
   "aktivitasanak": {
    "formatId": "aktivitasanak",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Aktivitas Anak",
    "cluster": "anak",
    "factual": false,
@@ -10618,7 +10618,7 @@
   },
   "sainsanak": {
    "formatId": "sainsanak",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sains Anak Aman",
    "cluster": "anak",
    "factual": false,
@@ -10707,7 +10707,7 @@
   },
   "esports": {
    "formatId": "esports",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Esports",
    "cluster": "kreator",
    "factual": false,
@@ -10796,7 +10796,7 @@
   },
   "anime": {
    "formatId": "anime",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Ulasan Anime",
    "cluster": "kreator",
    "factual": false,
@@ -10885,7 +10885,7 @@
   },
   "manga": {
    "formatId": "manga",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Ulasan Manga",
    "cluster": "kreator",
    "factual": false,
@@ -10974,7 +10974,7 @@
   },
   "kpop": {
    "formatId": "kpop",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "K-Pop & Musik Korea",
    "cluster": "kreator",
    "factual": true,
@@ -11067,7 +11067,7 @@
   },
   "recapfilm": {
    "formatId": "recapfilm",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Recap Film Original",
    "cluster": "kreator",
    "factual": false,
@@ -11156,7 +11156,7 @@
   },
   "lirikvisual": {
    "formatId": "lirikvisual",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Lirik Visual",
    "cluster": "kreator",
    "factual": false,
@@ -11245,7 +11245,7 @@
   },
   "highlightolahraga": {
    "formatId": "highlightolahraga",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Highlight Olahraga",
    "cluster": "kreator",
    "factual": true,
@@ -11338,7 +11338,7 @@
   },
   "dietedukasi": {
    "formatId": "dietedukasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Diet (Edukasi Umum)",
    "cluster": "kesehatan",
    "factual": true,
@@ -11431,7 +11431,7 @@
   },
   "berkebun": {
    "formatId": "berkebun",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Berkebun",
    "cluster": "hobi",
    "factual": false,
@@ -11520,7 +11520,7 @@
   },
   "hewanpeliharaan": {
    "formatId": "hewanpeliharaan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Hewan Peliharaan",
    "cluster": "hobi",
    "factual": false,
@@ -11609,7 +11609,7 @@
   },
   "modifikasi": {
    "formatId": "modifikasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Modifikasi Kendaraan",
    "cluster": "hobi",
    "factual": false,
@@ -11698,7 +11698,7 @@
   },
   "arsitektur": {
    "formatId": "arsitektur",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Arsitektur",
    "cluster": "hobi",
    "factual": true,
@@ -11791,7 +11791,7 @@
   },
   "interior": {
    "formatId": "interior",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Interior Design",
    "cluster": "hobi",
    "factual": false,
@@ -11880,7 +11880,7 @@
   },
   "gadgetreview": {
    "formatId": "gadgetreview",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Review Gadget",
    "cluster": "jualan",
    "factual": true,
@@ -11973,7 +11973,7 @@
   },
   "aitools": {
    "formatId": "aitools",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tutorial AI Tools",
    "cluster": "tutorial",
    "factual": false,
@@ -12062,7 +12062,7 @@
   },
   "otomasi": {
    "formatId": "otomasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Otomasi & Workflow",
    "cluster": "tutorial",
    "factual": false,
@@ -12151,7 +12151,7 @@
   },
   "ucapan": {
    "formatId": "ucapan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kartu Ucapan",
    "cluster": "jualan",
    "factual": false,
@@ -12240,7 +12240,7 @@
   },
   "undangan": {
    "formatId": "undangan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Undangan Digital",
    "cluster": "jualan",
    "factual": false,
@@ -12329,7 +12329,7 @@
   },
   "companyprofile": {
    "formatId": "companyprofile",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Company Profile",
    "cluster": "jualan",
    "factual": false,
@@ -12418,7 +12418,7 @@
   },
   "rekrutmen": {
    "formatId": "rekrutmen",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Info Rekrutmen",
    "cluster": "jualan",
    "factual": false,
@@ -12507,7 +12507,7 @@
   },
   "materiguru": {
    "formatId": "materiguru",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Materi Guru & Kelas",
    "cluster": "tutorial",
    "factual": false,
@@ -12596,7 +12596,7 @@
   },
   "ceramah": {
    "formatId": "ceramah",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Ceramah & Kajian",
    "cluster": "religi",
    "factual": false,
@@ -12685,7 +12685,7 @@
   },
   "doa": {
    "formatId": "doa",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Doa & Dzikir",
    "cluster": "religi",
    "factual": false,
@@ -12774,7 +12774,7 @@
   },
   "motivasiislami": {
    "formatId": "motivasiislami",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Motivasi Islami",
    "cluster": "religi",
    "factual": false,
@@ -12863,7 +12863,7 @@
   },
   "sholawat": {
    "formatId": "sholawat",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sholawat Visual",
    "cluster": "religi",
    "factual": false,
@@ -12952,7 +12952,7 @@
   },
   "drama": {
    "formatId": "drama",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Drama / Cerita",
    "cluster": "cerita",
    "factual": false,
@@ -13041,7 +13041,7 @@
   },
   "ugc": {
    "formatId": "ugc",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "UGC",
    "cluster": "jualan",
    "factual": false,
@@ -13103,7 +13103,7 @@
      "CTA satu perintah jelas (klik link bio)"
     ]
    },
-   "ilmuNiche": "jualan-affiliate | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera.",
+   "ilmuNiche": "jualan-affiliate | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. | POLA SHORTS MONETISASI (ATM bliyanz tutorial, v2026.12.17.4): versi Shorts UGC memakai Radar Sound Viral berskor kecocokan ≥70 (jalur resmi), frame termancing berteks terkuat, SEO ATM hashtag 4+1, upload 2 tahap privat→Studio, tanpa janji views/penjualan. Detail penuh di skill shortsmonet.",
    "multiAngle": "Presenter close-up berbicara, close-up produk/demo, wide pemakaian nyata, insert harga.",
    "lipSync": "Generate close-up berbicara dengan prompt 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame (mulut tertutup→terbuka→tertutup), pasang dialog TTS persis di jendela itu; tokoh pendengar mulut diam/reaksi. Standar lolos: mulut bergerak saat suaranya terdengar (bukan fonem per kata — catat jujur). Potong kepala clip bila ada lembar referensi bocor di detik awal. Presenter berbicara ke kamera = kepercayaan; mulut bergerak wajib.",
    "dialogRules": "Presenter natural seperti UGC; dialog keberatan dijawab bukti demo; dilarang janji penghasilan/views.",
@@ -13125,7 +13125,8 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Bukti = demo/contoh nyata berlabel, bukan testimoni karangan",
     "Harga awal vs normal jujur & konsisten",
-    "CTA satu perintah jelas (klik link bio)"
+    "CTA satu perintah jelas (klik link bio)",
+    "Versi Shorts: hashtag 4+1 dan upload 2 tahap privat→Studio bila diunggah sebagai Shorts"
    ],
    "kualitas": {
     "qcScore": 89,
@@ -13136,7 +13137,7 @@
   },
   "clipper": {
    "formatId": "clipper",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Clipper",
    "cluster": "kreator",
    "factual": false,
@@ -13198,7 +13199,7 @@
      "CTA satu perintah jelas (klik link bio)"
     ]
    },
-   "ilmuNiche": "jualan-affiliate",
+   "ilmuNiche": "jualan-affiliate | POLA SHORTS MONETISASI (ATM bliyanz tutorial, v2026.12.17.4): klip Shorts wajib original bernilai (bukan potongan reupload), Radar Sound Viral berskor kecocokan ≥70 dari jalur resmi (Remix audio/audio library), frame pertama aksi+teks mancing ≤6 kata, SEO ATM hashtag 4 dari niche + 1 sendiri = 5, upload 2 tahap privat→Studio, analisa retensi 48 jam. Detail penuh di skill shortsmonet.",
    "multiAngle": "Presenter close-up berbicara, close-up produk/demo, wide pemakaian nyata, insert harga.",
    "lipSync": "Generate close-up berbicara dengan prompt 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame (mulut tertutup→terbuka→tertutup), pasang dialog TTS persis di jendela itu; tokoh pendengar mulut diam/reaksi. Standar lolos: mulut bergerak saat suaranya terdengar (bukan fonem per kata — catat jujur). Potong kepala clip bila ada lembar referensi bocor di detik awal. Presenter berbicara ke kamera = kepercayaan; mulut bergerak wajib.",
    "dialogRules": "Presenter natural seperti UGC; dialog keberatan dijawab bukti demo; dilarang janji penghasilan/views.",
@@ -13220,12 +13221,14 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Bukti = demo/contoh nyata berlabel, bukan testimoni karangan",
     "Harga awal vs normal jujur & konsisten",
-    "CTA satu perintah jelas (klik link bio)"
+    "CTA satu perintah jelas (klik link bio)",
+    "Radar Sound: skor kecocokan sound-konten ≥70 tercatat, sound dari jalur resmi (Remix/audio library)",
+    "SEO ATM: hashtag 4 niche + 1 sendiri = 5, deskripsi mirip-tidak-identik, upload 2 tahap privat→Studio"
    ]
   },
   "affiliate": {
    "formatId": "affiliate",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Affiliate",
    "cluster": "jualan",
    "factual": false,
@@ -13320,7 +13323,7 @@
   },
   "remotion": {
    "formatId": "remotion",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Motion Graphics",
    "cluster": "fakta",
    "factual": true,
@@ -13413,7 +13416,7 @@
   },
   "review": {
    "formatId": "review",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Review Produk",
    "cluster": "jualan",
    "factual": true,
@@ -13512,7 +13515,7 @@
   },
   "iklan": {
    "formatId": "iklan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Iklan Produk",
    "cluster": "jualan",
    "factual": false,
@@ -13601,7 +13604,7 @@
   },
   "berita": {
    "formatId": "berita",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Berita Viral",
    "cluster": "berita",
    "factual": true,
@@ -13700,7 +13703,7 @@
   },
   "kilasberita": {
    "formatId": "kilasberita",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kilas Berita",
    "cluster": "berita",
    "factual": true,
@@ -13793,7 +13796,7 @@
   },
   "fakta": {
    "formatId": "fakta",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fakta Unik",
    "cluster": "fakta",
    "factual": true,
@@ -13892,7 +13895,7 @@
   },
   "belajar": {
    "formatId": "belajar",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Pembelajaran",
    "cluster": "tutorial",
    "factual": true,
@@ -13985,7 +13988,7 @@
   },
   "ecourse": {
    "formatId": "ecourse",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "E-Course",
    "cluster": "tutorial",
    "factual": true,
@@ -14078,7 +14081,7 @@
   },
   "presentasi": {
    "formatId": "presentasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Presentasi",
    "cluster": "tutorial",
    "factual": true,
@@ -14171,7 +14174,7 @@
   },
   "tutorial": {
    "formatId": "tutorial",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Tutorial",
    "cluster": "tutorial",
    "factual": true,
@@ -14270,7 +14273,7 @@
   },
   "podcast": {
    "formatId": "podcast",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Podcast Narasi",
    "cluster": "kreator",
    "factual": false,
@@ -14359,7 +14362,7 @@
   },
   "wawancara": {
    "formatId": "wawancara",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Wawancara",
    "cluster": "tutorial",
    "factual": true,
@@ -14452,7 +14455,7 @@
   },
   "dokumenter": {
    "formatId": "dokumenter",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Dokumenter",
    "cluster": "fakta",
    "factual": true,
@@ -14545,7 +14548,7 @@
   },
   "vlog": {
    "formatId": "vlog",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Vlog Harian",
    "cluster": "lifestyle",
    "factual": false,
@@ -14634,7 +14637,7 @@
   },
   "gaming": {
    "formatId": "gaming",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Gaming",
    "cluster": "kreator",
    "factual": false,
@@ -14723,7 +14726,7 @@
   },
   "olahraga": {
    "formatId": "olahraga",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Olahraga",
    "cluster": "kreator",
    "factual": true,
@@ -14816,7 +14819,7 @@
   },
   "kuliner": {
    "formatId": "kuliner",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kuliner",
    "cluster": "kuliner",
    "factual": false,
@@ -14911,7 +14914,7 @@
   },
   "travel": {
    "formatId": "travel",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Travel",
    "cluster": "lifestyle",
    "factual": false,
@@ -15000,7 +15003,7 @@
   },
   "fashion": {
    "formatId": "fashion",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fashion",
    "cluster": "kesehatan",
    "factual": false,
@@ -15089,7 +15092,7 @@
   },
   "musik": {
    "formatId": "musik",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Musik",
    "cluster": "kreator",
    "factual": false,
@@ -15178,7 +15181,7 @@
   },
   "komedi": {
    "formatId": "komedi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Komedi / Sketsa",
    "cluster": "komedi",
    "factual": false,
@@ -15273,7 +15276,7 @@
   },
   "hororcerita": {
    "formatId": "hororcerita",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Cerita Horor",
    "cluster": "cerita",
    "factual": false,
@@ -15368,7 +15371,7 @@
   },
   "motivasi": {
    "formatId": "motivasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Motivasi",
    "cluster": "lifestyle",
    "factual": false,
@@ -15457,7 +15460,7 @@
   },
   "parenting": {
    "formatId": "parenting",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Parenting",
    "cluster": "lifestyle",
    "factual": false,
@@ -15546,7 +15549,7 @@
   },
   "teknologi": {
    "formatId": "teknologi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Teknologi",
    "cluster": "hobi",
    "factual": true,
@@ -15639,7 +15642,7 @@
   },
   "properti": {
    "formatId": "properti",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Properti",
    "cluster": "jualan",
    "factual": true,
@@ -15732,7 +15735,7 @@
   },
   "otomotif": {
    "formatId": "otomotif",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Otomotif",
    "cluster": "hobi",
    "factual": true,
@@ -15825,7 +15828,7 @@
   },
   "pertanian": {
    "formatId": "pertanian",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Pertanian",
    "cluster": "hobi",
    "factual": true,
@@ -15918,7 +15921,7 @@
   },
   "hewan": {
    "formatId": "hewan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Hewan",
    "cluster": "hobi",
    "factual": true,
@@ -16011,7 +16014,7 @@
   },
   "anak": {
    "formatId": "anak",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Konten Anak",
    "cluster": "anak",
    "factual": false,
@@ -16100,7 +16103,7 @@
   },
   "bahasa": {
    "formatId": "bahasa",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Bahasa",
    "cluster": "tutorial",
    "factual": false,
@@ -16189,7 +16192,7 @@
   },
   "sejarah": {
    "formatId": "sejarah",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sejarah",
    "cluster": "fakta",
    "factual": true,
@@ -16282,7 +16285,7 @@
   },
   "sains": {
    "formatId": "sains",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sains",
    "cluster": "fakta",
    "factual": true,
@@ -16375,7 +16378,7 @@
   },
   "luarang": {
    "formatId": "luarang",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Luar Angkasa",
    "cluster": "fakta",
    "factual": true,
@@ -16468,7 +16471,7 @@
   },
   "misteri": {
    "formatId": "misteri",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Misteri",
    "cluster": "fakta",
    "factual": true,
@@ -16561,7 +16564,7 @@
   },
   "truecrime": {
    "formatId": "truecrime",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "True Crime",
    "cluster": "fakta",
    "factual": true,
@@ -16654,7 +16657,7 @@
   },
   "biografi": {
    "formatId": "biografi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Biografi",
    "cluster": "fakta",
    "factual": true,
@@ -16747,7 +16750,7 @@
   },
   "budaya": {
    "formatId": "budaya",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Budaya",
    "cluster": "fakta",
    "factual": true,
@@ -16840,7 +16843,7 @@
   },
   "religi": {
    "formatId": "religi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Religi",
    "cluster": "religi",
    "factual": false,
@@ -16929,7 +16932,7 @@
   },
   "diy": {
    "formatId": "diy",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "DIY",
    "cluster": "hobi",
    "factual": false,
@@ -17018,7 +17021,7 @@
   },
   "fotografi": {
    "formatId": "fotografi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Fotografi",
    "cluster": "tutorial",
    "factual": false,
@@ -17107,7 +17110,7 @@
   },
   "film": {
    "formatId": "film",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Ulasan Film",
    "cluster": "kreator",
    "factual": true,
@@ -17200,7 +17203,7 @@
   },
   "buku": {
    "formatId": "buku",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Buku & Literasi",
    "cluster": "kreator",
    "factual": true,
@@ -17293,7 +17296,7 @@
   },
   "puisi": {
    "formatId": "puisi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Puisi & Sastra",
    "cluster": "kreator",
    "factual": false,
@@ -17382,7 +17385,7 @@
   },
   "asmr": {
    "formatId": "asmr",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "ASMR",
    "cluster": "kreator",
    "factual": false,
@@ -17471,7 +17474,7 @@
   },
   "mukbang": {
    "formatId": "mukbang",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Mukbang",
    "cluster": "kuliner",
    "factual": false,
@@ -17560,7 +17563,7 @@
   },
   "unboxing": {
    "formatId": "unboxing",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Unboxing",
    "cluster": "jualan",
    "factual": false,
@@ -17655,7 +17658,7 @@
   },
   "haul": {
    "formatId": "haul",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Haul Belanja",
    "cluster": "jualan",
    "factual": false,
@@ -17744,7 +17747,7 @@
   },
   "qna": {
    "formatId": "qna",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Q&A",
    "cluster": "kreator",
    "factual": false,
@@ -17833,7 +17836,7 @@
   },
   "challenge": {
    "formatId": "challenge",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Challenge Aman",
    "cluster": "kreator",
    "factual": false,
@@ -17922,7 +17925,7 @@
   },
   "eksperimen": {
    "formatId": "eksperimen",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Eksperimen",
    "cluster": "hobi",
    "factual": true,
@@ -18015,7 +18018,7 @@
   },
   "lifehack": {
    "formatId": "lifehack",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Life Hack",
    "cluster": "hobi",
    "factual": false,
@@ -18104,7 +18107,7 @@
   },
   "produktivitas": {
    "formatId": "produktivitas",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Produktivitas",
    "cluster": "bisnis",
    "factual": false,
@@ -18193,7 +18196,7 @@
   },
   "selfimprovement": {
    "formatId": "selfimprovement",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Self Improvement",
    "cluster": "bisnis",
    "factual": false,
@@ -18282,7 +18285,7 @@
   },
   "filmhollywood": {
    "formatId": "filmhollywood",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Action Hollywood",
    "cluster": "film",
    "factual": false,
@@ -18370,7 +18373,7 @@
   },
   "filmkungfu": {
    "formatId": "filmkungfu",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Kungfu / Wuxia Cina",
    "cluster": "film",
    "factual": false,
@@ -18458,7 +18461,7 @@
   },
   "filmkerajaan": {
    "formatId": "filmkerajaan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Kerajaan / Istana",
    "cluster": "film",
    "factual": false,
@@ -18546,7 +18549,7 @@
   },
   "filmsamurai": {
    "formatId": "filmsamurai",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Samurai Jepang",
    "cluster": "film",
    "factual": false,
@@ -18634,7 +18637,7 @@
   },
   "filmbollywood": {
    "formatId": "filmbollywood",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Bollywood",
    "cluster": "film",
    "factual": false,
@@ -18722,7 +18725,7 @@
   },
   "filmsuperhero": {
    "formatId": "filmsuperhero",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Superhero",
    "cluster": "film",
    "factual": false,
@@ -18810,7 +18813,7 @@
   },
   "filmperang": {
    "formatId": "filmperang",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Perang",
    "cluster": "film",
    "factual": false,
@@ -18898,7 +18901,7 @@
   },
   "filmwestern": {
    "formatId": "filmwestern",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Western / Koboi",
    "cluster": "film",
    "factual": false,
@@ -18986,7 +18989,7 @@
   },
   "filmkriminal": {
    "formatId": "filmkriminal",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Kriminal / Mafia",
    "cluster": "film",
    "factual": false,
@@ -19074,7 +19077,7 @@
   },
   "filmscifi": {
    "formatId": "filmscifi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Sci-Fi / Luar Angkasa",
    "cluster": "film",
    "factual": false,
@@ -19162,7 +19165,7 @@
   },
   "filmfantasi": {
    "formatId": "filmfantasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Fantasi / Sihir",
    "cluster": "film",
    "factual": false,
@@ -19250,7 +19253,7 @@
   },
   "filmhororfilm": {
    "formatId": "filmhororfilm",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Horor Bioskop",
    "cluster": "film",
    "factual": false,
@@ -19338,7 +19341,7 @@
   },
   "filmanime": {
    "formatId": "filmanime",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Anime",
    "cluster": "film",
    "factual": false,
@@ -19426,7 +19429,7 @@
   },
   "filmdrakor": {
    "formatId": "filmdrakor",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Drama Korea (Drakor) Film",
    "cluster": "film",
    "factual": false,
@@ -19514,7 +19517,7 @@
   },
   "filmkomedifilm": {
    "formatId": "filmkomedifilm",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Komedi",
    "cluster": "film",
    "factual": false,
@@ -19602,7 +19605,7 @@
   },
   "filmthrillerfilm": {
    "formatId": "filmthrillerfilm",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Thriller",
    "cluster": "film",
    "factual": false,
@@ -19690,7 +19693,7 @@
   },
   "filmbalap": {
    "formatId": "filmbalap",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Balap / Kejar-kejaran",
    "cluster": "film",
    "factual": false,
@@ -19778,7 +19781,7 @@
   },
   "filmpetualangan": {
    "formatId": "filmpetualangan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Petualangan / Harta Karun",
    "cluster": "film",
    "factual": false,
@@ -19866,7 +19869,7 @@
   },
   "filmzombie": {
    "formatId": "filmzombie",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Zombie / Apokalips",
    "cluster": "film",
    "factual": false,
@@ -19954,7 +19957,7 @@
   },
   "filmbeladiri": {
    "formatId": "filmbeladiri",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Bela Diri Indonesia",
    "cluster": "film",
    "factual": false,
@@ -20042,7 +20045,7 @@
   },
   "filmmusikal": {
    "formatId": "filmmusikal",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Musikal",
    "cluster": "film",
    "factual": false,
@@ -20130,7 +20133,7 @@
   },
   "filmdetektif": {
    "formatId": "filmdetektif",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Detektif / Misteri",
    "cluster": "film",
    "factual": false,
@@ -20218,7 +20221,7 @@
   },
   "filmanimasi": {
    "formatId": "filmanimasi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Animasi Keluarga",
    "cluster": "film",
    "factual": false,
@@ -20306,7 +20309,7 @@
   },
   "filmsejarahfilm": {
    "formatId": "filmsejarahfilm",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Film Sejarah / Biopik",
    "cluster": "film",
    "factual": false,
@@ -20394,7 +20397,7 @@
   },
   "sinemaindonesia": {
    "formatId": "sinemaindonesia",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Indonesia",
    "cluster": "film",
    "factual": false,
@@ -20482,7 +20485,7 @@
   },
   "sinemakorea": {
    "formatId": "sinemakorea",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Korea",
    "cluster": "film",
    "factual": false,
@@ -20570,7 +20573,7 @@
   },
   "sinemajepang": {
    "formatId": "sinemajepang",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Jepang",
    "cluster": "film",
    "factual": false,
@@ -20658,7 +20661,7 @@
   },
   "sinemacina": {
    "formatId": "sinemacina",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Cina",
    "cluster": "film",
    "factual": false,
@@ -20746,7 +20749,7 @@
   },
   "sinemahongkong": {
    "formatId": "sinemahongkong",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Hong Kong Action",
    "cluster": "film",
    "factual": false,
@@ -20834,7 +20837,7 @@
   },
   "sinemaindia": {
    "formatId": "sinemaindia",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema India",
    "cluster": "film",
    "factual": false,
@@ -20922,7 +20925,7 @@
   },
   "sinemathailand": {
    "formatId": "sinemathailand",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Thailand",
    "cluster": "film",
    "factual": false,
@@ -21010,7 +21013,7 @@
   },
   "sinematurki": {
    "formatId": "sinematurki",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Turki",
    "cluster": "film",
    "factual": false,
@@ -21098,7 +21101,7 @@
   },
   "sinemahollywood": {
    "formatId": "sinemahollywood",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Hollywood",
    "cluster": "film",
    "factual": false,
@@ -21186,7 +21189,7 @@
   },
   "sinemaeropa": {
    "formatId": "sinemaeropa",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Eropa",
    "cluster": "film",
    "factual": false,
@@ -21274,7 +21277,7 @@
   },
   "sinemabrasil": {
    "formatId": "sinemabrasil",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Brasil & Telenovela",
    "cluster": "film",
    "factual": false,
@@ -21362,7 +21365,7 @@
   },
   "sinemanigeria": {
    "formatId": "sinemanigeria",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Nigeria Nollywood",
    "cluster": "film",
    "factual": false,
@@ -21450,7 +21453,7 @@
   },
   "sinemafilipina": {
    "formatId": "sinemafilipina",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Filipina",
    "cluster": "film",
    "factual": false,
@@ -21538,7 +21541,7 @@
   },
   "sinemaarab": {
    "formatId": "sinemaarab",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Sinema Arab & Mesir",
    "cluster": "film",
    "factual": false,
@@ -21626,7 +21629,7 @@
   },
   "legendabeladiri": {
    "formatId": "legendabeladiri",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Legenda Bela Diri (Edit Tribute)",
    "cluster": "film",
    "factual": false,
@@ -21721,7 +21724,7 @@
   },
   "hitmanagenrahasia": {
    "formatId": "hitmanagenrahasia",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Hitman — Agen Rahasia",
    "cluster": "film",
    "factual": false,
@@ -21816,7 +21819,7 @@
   },
   "musuhjadisekutu": {
    "formatId": "musuhjadisekutu",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Musuh Jadi Sekutu (Kriminal)",
    "cluster": "film",
    "factual": false,
@@ -21904,7 +21907,7 @@
   },
   "kolosalkerajaan": {
    "formatId": "kolosalkerajaan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Kolosal Kerajaan (Legenda Indonesia)",
    "cluster": "film",
    "factual": false,
@@ -21998,7 +22001,7 @@
   },
   "dracinceo": {
    "formatId": "dracinceo",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Dracin CEO (Nikah Paksa)",
    "cluster": "film",
    "factual": false,
@@ -22092,7 +22095,7 @@
   },
   "studiofakta": {
    "formatId": "studiofakta",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Fakta Menarik (Animasi)",
    "cluster": "fakta",
    "factual": true,
@@ -22252,7 +22255,7 @@
   },
   "studiocinematic": {
    "formatId": "studiocinematic",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Cinematic (Wajah Sendiri)",
    "cluster": "film",
    "factual": false,
@@ -22408,7 +22411,7 @@
   },
   "studioiklan": {
    "formatId": "studioiklan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Iklan Storyboard",
    "cluster": "jualan",
    "factual": false,
@@ -22564,7 +22567,7 @@
   },
   "studioppdb": {
    "formatId": "studioppdb",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio PPDB Sekolah",
    "cluster": "bisnis",
    "factual": true,
@@ -22724,7 +22727,7 @@
   },
   "studiodracin": {
    "formatId": "studiodracin",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Dracin",
    "cluster": "cerita",
    "factual": false,
@@ -22886,7 +22889,7 @@
   },
   "studioblockbuster": {
    "formatId": "studioblockbuster",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Film Blockbuster",
    "cluster": "film",
    "factual": false,
@@ -23042,7 +23045,7 @@
   },
   "studiopodcast": {
    "formatId": "studiopodcast",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Podcast",
    "cluster": "kreator",
    "factual": false,
@@ -23198,7 +23201,7 @@
   },
   "studioceritarakyat": {
    "formatId": "studioceritarakyat",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Cerita Rakyat",
    "cluster": "cerita",
    "factual": false,
@@ -23354,7 +23357,7 @@
   },
   "studioobjekbicara": {
    "formatId": "studioobjekbicara",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Objek Berbicara",
    "cluster": "komedi",
    "factual": false,
@@ -23510,7 +23513,7 @@
   },
   "studiosatisfying": {
    "formatId": "studiosatisfying",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Satisfying",
    "cluster": "kreator",
    "factual": false,
@@ -23666,7 +23669,7 @@
   },
   "studiohoror": {
    "formatId": "studiohoror",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Horor Viral",
    "cluster": "cerita",
    "factual": false,
@@ -23828,7 +23831,7 @@
   },
   "studioaffiliateugc": {
    "formatId": "studioaffiliateugc",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Affiliate UGC",
    "cluster": "jualan",
    "factual": false,
@@ -23889,7 +23892,7 @@
      "Satu kekurangan ringan jujur direncanakan agar review dipercaya"
     ]
    },
-   "ilmuNiche": "studio-affiliate-ugc: foto produk jelas, hook detik awal, dan rasa jujur adalah tiga kunci yang membedakan UGC dipercaya dari iklan dilewati. | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera.",
+   "ilmuNiche": "studio-affiliate-ugc: foto produk jelas, hook detik awal, dan rasa jujur adalah tiga kunci yang membedakan UGC dipercaya dari iklan dilewati. | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. | POLA SHORTS MONETISASI (ATM bliyanz tutorial, v2026.12.17.4): Shorts affiliate memakai Radar Sound Viral berskor kecocokan ≥70 (jalur resmi), frame pertama hook detik-pertama + teks mancing, SEO ATM hashtag 4+1, upload 2 tahap privat→Studio, analisa retensi 48 jam. Detail penuh di skill shortsmonet.",
    "multiAngle": "Selfie presenter hook → close-up produk → medium demo → close-up hasil → selfie penutup ajakan.",
    "lipSync": "Presenter berbicara ke kamera natural dengan mulut bergerak sinkron; demo memakai suara presenter menjembatani.",
    "dialogRules": "Maks 18 kata/giliran; bahasa teman: \"jujur ya\", \"menurutku\", hindari bahasa brosur.",
@@ -23910,7 +23913,8 @@
     "Produk sama persis foto asli semua scene",
     "Rasa jujur terasa: ada bukti demo, bukan hanya klaim",
     "Hook bekerja di 3 detik pertama",
-    "CTA keranjang jelas tanpa janji berlebihan"
+    "CTA keranjang jelas tanpa janji berlebihan",
+    "Versi Shorts: Radar Sound skor ≥70 + hashtag 4+1 + upload 2 tahap privat→Studio"
    ],
    "stepMenu": [
     {
@@ -23990,7 +23994,7 @@
   },
   "studioftv": {
    "formatId": "studioftv",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio FTV / Sinetron",
    "cluster": "cerita",
    "factual": false,
@@ -24146,7 +24150,7 @@
   },
   "studiomusik": {
    "formatId": "studiomusik",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Musik & Visual",
    "cluster": "kreator",
    "factual": false,
@@ -24302,7 +24306,7 @@
   },
   "studiohewan": {
    "formatId": "studiohewan",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Hewan & Peliharaan",
    "cluster": "hobi",
    "factual": false,
@@ -24458,7 +24462,7 @@
   },
   "studiomikrodrama": {
    "formatId": "studiomikrodrama",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Mikrodrama Series",
    "cluster": "cerita",
    "factual": false,
@@ -24620,7 +24624,7 @@
   },
   "studioinfluencer": {
    "formatId": "studioinfluencer",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Virtual Influencer",
    "cluster": "kreator",
    "factual": false,
@@ -24776,7 +24780,7 @@
   },
   "studiodance": {
    "formatId": "studiodance",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Dance",
    "cluster": "kreator",
    "factual": false,
@@ -24932,7 +24936,7 @@
   },
   "studiodokumenter": {
    "formatId": "studiodokumenter",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Dokumenter Sejarah",
    "cluster": "fakta",
    "factual": true,
@@ -25092,7 +25096,7 @@
   },
   "studiomeme": {
    "formatId": "studiomeme",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Meme Brainrot",
    "cluster": "komedi",
    "factual": false,
@@ -25248,7 +25252,7 @@
   },
   "studiotransisi": {
    "formatId": "studiotransisi",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Studio Transisi Video",
    "cluster": "kreator",
    "factual": false,
@@ -25404,7 +25408,7 @@
   },
   "cariskill": {
    "formatId": "cariskill",
-   "version": "2026.12.17.3",
+   "version": "2026.12.17.4",
    "label": "Agen Pencari Skill Yamaru",
    "cluster": "sistem",
    "factual": false,
@@ -25560,8 +25564,171 @@
    "kualitas": {
     "qcScore": null,
     "sumber": "Pack Yamaru",
-    "pemakaian": "Agen sistem untuk semua domain: membantu pengguna menemukan skill yang tepat dari 266 skill pack sebelum produksi dimulai.",
+    "pemakaian": "Agen sistem untuk semua domain: membantu pengguna menemukan skill yang tepat dari 267 skill pack sebelum produksi dimulai.",
     "catatan": "belum teruji render — skill sistem baru v2026.12.17.3, QC hasil pertamanya menunggu pemakaian nyata di proyek pengguna"
+   }
+  },
+  "shortsmonet": {
+   "formatId": "shortsmonet",
+   "version": "2026.12.17.4",
+   "label": "Shorts Monetisasi Cepat",
+   "cluster": "kreator",
+   "factual": false,
+   "modeBrief": "Shorts YouTube original ±30 detik berstory dengan kekuatan khas channel, dipasangkan sound viral yang sedang naik lewat Radar Sound, frame thumbnail termancing, SEO ATM hashtag 4+1, upload 2 tahap privat→Studio, dan target wilayah/bahasa dipilih sadar — semua dengan framing peluang jujur tanpa janji views/penghasilan",
+   "structure": "kekuatan khas + story original 30 detik → Radar Sound Viral (skor kecocokan + jendela kecepatan) → frame thumbnail termancing → SEO ATM 4+1 → upload 2 tahap → QC retensi + analisa 48 jam",
+   "hookFormulas": [
+    "PROSES DARI NOL: buka di tengah proses paling menegangkan (\"pesawat ini kubuat dari kardus bekas — lihat terbang atau jatuh\"), hasil ditahan sampai detik akhir.",
+    "TRANSFORMASI: frame pertama before paling jelek + teks mancing, after muncul bertahap, loop kembali ke before.",
+    "TANTANGAN SATU TARIKAN: satu tantangan jelas dalam 30 detik (\"bisakah kubuat ini tanpa alat?\") — penonton bertahan menunggu bukti.",
+    "SOUND MEMBAWA CERITA: sound viral dipilih karena lirik/beat-nya menaikkan momen puncak story, bukan ditempel asal tren."
+   ],
+   "narration": {
+    "tempo": "tempo Shorts padat: 30 detik tanpa jeda mati — kalimat pendek, satu ide per 3-5 detik, momen puncak di 70-85% durasi lalu loop mulus ke frame pertama. Narator dan dialog bergantian sesuai momen; teks layar besar adalah narator kedua (banyak penonton menonton tanpa suara).",
+    "sentence": "maks 12 kata per kalimat; teks layar maks 6 kata per frame, huruf besar terbaca di layar HP",
+    "pov": "sudut pandang pelaku/pembuat (orang pertama) untuk proses & tantangan; pencerita dekat untuk mini story",
+    "triggers": "kata pemicu: lihat sampai akhir, ternyata, detik terakhir, dari nol, tanpa alat; kata kunci struktur format ini: kekuatan khas, story original, sound viral, frame mancing, hashtag 4+1"
+   },
+   "visual": {
+    "style": "vertikal 9:16 full frame, subjek dominan 60-70% frame, gerakan subjek + gerakan kamera tertulis di tiap scene (bukan pose diam), teks hook besar di frame pertama sesuai isi (frame termancing = frame berteks terkuat, dipilih sadar saat upload), tokoh/produk/properti terkunci sama di semua scene, akhir video menyambung visual ke awal (loop).",
+    "angles": "close-up tangan/proses untuk momen kunci, wide untuk bukti hasil, reaksi wajah untuk momen puncak; adegan kunci wajib 3 angle",
+    "composition": "subjek di tengah-atas (zona aman Shorts: hindari teks di 20% bawah tempat judul/tombol), teks hook di sepertiga atas, momen tengah aksi",
+    "forbidden": "dilarang: reupload/klip orang lain, reaction tanpa nilai tambah original, frame pertama polos tanpa teks/aksi, gaya gambar berubah di tengah video, teks tertutup UI Shorts"
+   },
+   "cta": {
+    "awal": "tanpa CTA lisan di awal — hook proses + teks mancing saja (3 detik pertama menentukan swipe atau bertahan)",
+    "tengah": "sisipkan penanda kemajuan (\"tinggal satu langkah lagi\") agar penonton menunggu hasil",
+    "akhir": "hasil ditunjukkan + loop ke awal; ajakan ringan: \"besok kubuat versi lebih besar — follow biar tidak ketinggalan\"; CTA produk/affiliate hanya bila relevan dengan story, tanpa janji hasil"
+   },
+   "safety": "ATURAN PLATFORM WAJIB (ditulis eksplisit, tidak bisa ditawar): (1) Konten harus ORIGINAL dan bernilai tambah — YouTube menolak monetisasi konten massal/repetitif dan konten pinjaman tanpa nilai original (reupload, kompilasi klip orang lain, reaction kosong). Skill ini hanya untuk karya original pengguna. (2) Label AI wajib diaktifkan (YouTube: altered content = Yes) untuk visual/suara AI — label tidak mengurangi penghasilan, menyembunyikan AI yang berbahaya. (3) DILARANG saran VPN untuk memalsukan wilayah, dilarang reupload, dilarang meniru metadata channel lain secara identik (mirip pola boleh, identik tidak). (4) Sound viral hanya lewat jalur resmi platform (Remix → use this audio dari Shorts trending / audio library YouTube) agar hak pakainya jelas; jangan mengunduh lagu komersial dari luar lalu mengunggahnya — risiko klaim Content ID dan video tidak bisa dimonetisasi di sebagian wilayah. (5) KEJUJURAN EKONOMI: angka views/RPM/penghasilan dari video sumber ATM adalah klaim channel yang tidak terverifikasi — dilarang menjanjikan views, subscriber, atau penghasilan kepada pengguna/pembeli. Skill ini menaikkan PELUANG lewat retensi + sound + SEO; hasil akhir diuji dari analitik channel pengguna sendiri (retensi, swipe-away rate, views 48 jam). (6) Syarat YPP Shorts (1.000 subscriber + 10 juta views Shorts valid 90 hari) adalah fakta program YouTube — sebut sebagai syarat, bukan janji tercapai. Konten tetap wajib lolos Penjaga Konten (SARA/UU ITE).",
+   "mistakes": [
+    "Reupload atau reaction klip orang lain berharap sound viral menyelamatkan — ditolak monetisasi sebagai konten tidak original",
+    "Menempel sound viral yang tidak nyambung dengan story (skor kecocokan rendah) — penonton swipe karena audio dan visual bertabrakan",
+    "Memakai sound viral terlambat, setelah jutaan video memakainya — jendela kecepatan sudah tutup, daya dorong tren habis",
+    "Frame pertama polos tanpa teks/aksi — thumbnail Shorts lemah, swipe-away tinggi di 2 detik pertama",
+    "Menyalin judul/deskripsi/hashtag channel besar secara identik — terlihat menjiplak dan tidak membangun identitas channel sendiri",
+    "Upload publik langsung tanpa tahap privat — metadata belum lengkap saat algoritma menilai video pertama kali",
+    "Menarget luar negeri dengan bahasa yang tidak dikuasai / memakai VPN — penonton tidak nyambung, retensi jatuh, risiko pelanggaran",
+    "Menjanjikan 'pasti jutaan views' ke diri sendiri atau pembeli — hasil Shorts diuji dari data, bukan dijanjikan"
+   ],
+   "example": {
+    "narration": "Kardus bekas ini akan jadi pesawat yang benar-benar terbang. Potong, lem, pasang baling-baling… detik terakhir menentukan: terbang atau jatuh? Terbang! Besok kubuat yang lebih besar.",
+    "imagePrompt": "Vertical 9:16 close-up of hands building a small RC airplane from cardboard on a workbench, bold Indonesian text overlay at top 'DARI KARDUS BEKAS!', bright workshop light, mid-action moment, clean composition with safe margins"
+   },
+   "checks": {
+    "label": "Shorts Monetisasi Cepat",
+    "minScenes": 5,
+    "need": [
+     "kekuatan khas channel disebut satu kalimat",
+     "story original 30 detik (proses/transformasi/tantangan)"
+    ],
+    "fix": "revisi mengikuti qcChecklist shortsmonet + gerbang STEP 5 (upload 2 tahap)",
+    "items": [
+     "STEP 1 selesai: kekuatan khas + story original dipilih (proses/transformasi/tantangan) — bukan reupload/reaction",
+     "Hook frame pertama: aksi + teks mancing terbaca <2 detik dan sesuai isi video",
+     "Durasi 25-58 detik padat tanpa jeda mati; momen puncak di 70-85% durasi",
+     "STEP 2 selesai: Radar Sound mencatat sound terpilih + skor kecocokan sound-konten ≥70 + tanggal sound mulai naik (jendela kecepatan)",
+     "Sound diambil lewat jalur resmi (Remix audio / audio library) — bukan unduhan lagu komersial dari luar",
+     "STEP 3 selesai: frame thumbnail termancing dipilih sadar (frame berteks terkuat) dan tidak tertutup UI Shorts",
+     "STEP 4 selesai: judul menarik + deskripsi mirip-tidak-identik dari channel besar se-niche + hashtag 4 dari niche + 1 sendiri = 5 + tags terisi",
+     "STEP 5 selesai: upload tahap 1 privat → metadata dilengkapi di YouTube Studio → baru publik",
+     "Target wilayah/bahasa dipilih sadar sesuai bahasa konten (tanpa VPN, tanpa janji RPM)",
+     "Label AI aktif (altered content = Yes) untuk visual/suara AI",
+     "Akhir video loop mulus ke frame pertama; CTA follow ringan tanpa janji hasil",
+     "Analisa 48 jam terjadwal: retensi, swipe-away, views dicatat untuk iterasi berikutnya",
+     "Tidak ada janji views/subscriber/penghasilan di judul, deskripsi, maupun naskah"
+    ]
+   },
+   "ilmuNiche": "shorts-monetisasi-cepat | POLA YAMARU (ATM teori 4 langkah video tutorial Shorts bliyanz tutorial 435K views, ditonton penuh 0:00-13:51 — teks & susunan ditulis sendiri, angka ekonomi channel = klaim tak terverifikasi): (1) ORIGINAL BERSTORY + KEKUATAN KHAS: Shorts yang meledak punya cerita mini dan ciri yang hanya channel itu punya (contoh channel: proses membuat pesawat RC); reupload/reaction tidak membangun aset channel dan berisiko ditolak monetisasi. Turunkan jadi 30 detik: satu proses/transformasi/tantangan, hasil ditahan ke akhir. (2) RADAR SOUND VIRAL: sound adalah kendaraan distribusi Shorts — metode channel: YouTube Home → Trending → tab Shorts → pilih Short trending yang cocok dengan konten → Remix → use this audio → tempel video sendiri. Bukti kasus channel (klaim): dua video bersound sama mencapai 5,3jt & 3,8jt views, video bersound beda tidak meledak. Yamaru menambahkan SKOR KECOCOKAN SOUND-KONTEN (0-100: kesesuaian beat dengan momen puncak 30, kesesuaian suasana/lirik dengan story 25, kesesuaian niche penonton sound 25, kesegaran sound 20) — di bawah 70 ganti sound. JENDELA KECEPATAN: catat tanggal sound mulai naik; makin awal dipakai saat tren naik, makin besar peluang didorong — sound yang sudah dipakai jutaan video daya dorongnya menurun. (3) FRAME THUMBNAIL TERMANCING: Shorts tidak punya thumbnail unggahan terpisah seperti video panjang — yang dipilih adalah frame dari video (ikon pensil saat upload). Pilih frame berteks layar terkuat + aksi paling menegangkan; frame pertama video juga harus mancing karena feed Shorts memutar otomatis. (4) SEO ATM: judul menarik memuat kata kunci niche; deskripsi + keyword meniru POLA channel besar se-niche tetapi ditulis ulang dengan kata sendiri (mirip, tidak identik); hashtag 4 dari channel besar se-niche + 1 hashtag khas sendiri = 5; tags diisi kata kunci turunan. UPLOAD 2 TAHAP: unggah sebagai privat dulu, lengkapi judul/deskripsi/hashtag/tags/frame di YouTube Studio dengan tenang, baru ubah publik — metadata lengkap sejak menit pertama publik. TARGET WILAYAH/BAHASA (framing jujur): RPM berbeda antar wilayah (klaim channel: target luar negeri membayar jauh lebih tinggi; 10jt views target Indonesia ±Rp764rb — tidak terverifikasi, jangan dijadikan janji). Pilih bahasa yang benar-benar dikuasai dan penontonnya nyambung dengan story; wilayah mengikuti bahasa & niche, bukan dipalsukan. MONETISASI BERLAPIS: YPP Shorts butuh 1.000 subs + 10jt views valid 90 hari (fakta program) — views awal adalah investasi syarat; setelah lolos, lapis tambahan: Super Thanks, membership channel (tier konsultasi, tier share Komunitas), affiliate/produk relevan. QC RETENSI: yang menentukan bukan views hari pertama saja — catat retensi rata-rata, swipe-away di 2 detik pertama, dan loop rate; iterasi hook/sound dari data itu. Hook detik-awal tidak dirumuskan channel sumber (diserahkan ke sound + frame) — Yamaru melengkapinya: frame pertama wajib aksi + teks mancing ≤6 kata.",
+   "multiAngle": "Adegan kunci (momen puncak proses/hasil) wajib 3 angle: wide bukti hasil, close-up detail penentu, reaksi wajah. Angle pembuka = close-up aksi (bukan wide kosong) agar 2 detik pertama langsung bergerak. Loop: angle akhir meniru angle awal (posisi subjek sama) supaya putaran ulang terasa mulus.",
+   "lipSync": "Bila presenter berbicara ke kamera: generate close-up berbicara 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame, pasang dialog TTS persis di jendela itu; standar lolos mulut bergerak saat suara terdengar (bukan fonem per kata — catat jujur). Shorts proses tanpa wajah boleh tanpa lip-sync, ganti teks layar sinkron beat sound.",
+   "dialogRules": "Dialog/narasi maks 12 kata per giliran; pola tetap: hook proses (kalimat penasaran) → penanda kemajuan tengah → hasil + loop. Teks layar adalah dialog kedua: maks 6 kata, muncul sinkron momen, tidak menutupi subjek. Dilarang kalimat janji hasil ('pasti viral', 'dijamin cuan').",
+   "musicCues": "[MUSIK: sound viral terpilih] sepanjang video bila skor kecocokan ≥70 — beat sound menandai momen puncak; [SFX: whoosh] transisi proses, [SFX: ding] hasil terungkap. Bila sound viral tidak cocok, pakai musik tren dari audio library resmi YouTube (bebas klaim) — catat pilihan + tanggal tren di proyek. Hak cipta: sound hanya via Remix audio resmi / audio library; lagu komersial unduhan luar dilarang.",
+   "qcChecklist": [
+    "Kekuatan khas channel tertulis satu kalimat dan terlihat di video (bukan konten generik siapa pun bisa)",
+    "Story original 30 detik: proses/transformasi/tantangan utuh, hasil ditahan sampai 70-85% durasi",
+    "Frame pertama: aksi bergerak + teks mancing ≤6 kata terbaca <2 detik, sesuai isi",
+    "Durasi 25-58 detik, tanpa jeda mati >1 detik, akhir loop mulus ke awal",
+    "Radar Sound: skor kecocokan sound-konten ≥70 tercatat + tanggal sound mulai naik (jendela kecepatan)",
+    "Sound dari jalur resmi (Remix audio / audio library YouTube) — bebas risiko klaim unduhan luar",
+    "Frame thumbnail termancing dipilih sadar via ikon pensil, teks tidak tertutup UI Shorts",
+    "SEO ATM lengkap: judul kata kunci niche, deskripsi mirip-tidak-identik, hashtag 4+1=5, tags terisi",
+    "Upload 2 tahap dijalankan: privat → lengkapi metadata di Studio → publik",
+    "Target wilayah/bahasa sesuai bahasa konten; tidak ada VPN, tidak ada janji RPM/views",
+    "Label AI aktif (altered content Yes); konten original bernilai, bukan massal/repetitif",
+    "Tokoh/produk/properti terkunci konsisten; subtitle/teks layar sinkron beat",
+    "Analisa 48 jam dicatat: retensi, swipe-away 2 detik pertama, views — jadi bahan iterasi hook/sound berikutnya",
+    "Tidak ada kata janji penghasilan/views/subscriber di naskah, judul, deskripsi"
+   ],
+   "stepMenu": [
+    {
+     "step": 1,
+     "title": "Kekuatan Khas + Story Original",
+     "instruction": "Tentukan dulu kekuatan khas channelmu dalam satu kalimat — hal yang hanya kamu yang punya (proses, skill, transformasi). Lalu kunci story original ±30 detik: satu proses/transformasi/tantangan, hasil ditahan sampai akhir. Dilarang reupload/reaction: Shorts monetisasi butuh karya original bernilai.",
+     "options": [
+      "Proses membuat dari nol",
+      "Transformasi before-after",
+      "Tantangan / eksperimen",
+      "Skill langka / keahlian khas",
+      "Mini story original"
+     ]
+    },
+    {
+     "step": 2,
+     "title": "Radar Sound Viral",
+     "instruction": "Cari sound yang sedang naik: YouTube Home → Trending → tab Shorts → pilih Short trending yang cocok dengan story-mu → Remix → use this audio. Nilai skor kecocokan sound-konten (beat-momen puncak, suasana-lirik, niche penonton, kesegaran). Di bawah 70 ganti sound. Catat tanggal sound mulai naik — makin awal di jendela tren, makin besar peluangnya. Sound hanya dari jalur resmi agar bebas klaim.",
+     "options": [
+      "Sound trending cocok (skor ≥70)",
+      "Sound niche se-genre",
+      "Musik audio library resmi",
+      "Suara sendiri tanpa sound viral"
+     ]
+    },
+    {
+     "step": 3,
+     "title": "Frame Thumbnail Termancing",
+     "instruction": "Pilih frame paling mancing: frame berteks layar terkuat + aksi paling menegangkan. Frame pertama video wajib aksi + teks ≤6 kata terbaca <2 detik. Saat upload, frame ini dipilih via ikon pensil. Pastikan teks tidak tertutup judul/tombol Shorts di bagian bawah.",
+     "options": [
+      "Frame hasil akhir + teks penasaran",
+      "Frame tengah proses paling tegang",
+      "Frame before (transformasi)"
+     ]
+    },
+    {
+     "step": 4,
+     "title": "SEO ATM 4+1",
+     "instruction": "Judul menarik memuat kata kunci niche. Deskripsi + keyword meniru pola channel besar se-niche tetapi ditulis ulang kata sendiri (mirip, tidak identik). Hashtag: 4 dari channel besar se-niche + 1 khas channelmu = 5. Tags diisi kata kunci turunan. Dilarang menyalin metadata secara identik dan dilarang janji views/penghasilan di judul/deskripsi.",
+     "options": [
+      "SEO niche Indonesia",
+      "SEO niche global (bahasa Inggris)",
+      "SEO dwibahasa"
+     ]
+    },
+    {
+     "step": 5,
+     "title": "Upload 2 Tahap + Target Wilayah",
+     "instruction": "Tahap 1: unggah sebagai PRIVAT. Tahap 2: lengkapi judul, deskripsi, hashtag, tags, dan frame thumbnail di YouTube Studio, aktifkan label AI, baru ubah ke publik. Target wilayah mengikuti bahasa kontenmu (pilih bahasa yang kamu kuasai dan penontonnya nyambung) — tanpa VPN, tanpa janji RPM. Syarat YPP Shorts: 1.000 subs + 10jt views valid 90 hari.",
+     "options": [
+      "Target Indonesia (Bahasa Indonesia)",
+      "Target global (Bahasa Inggris)",
+      "Target regional (bahasa daerah/Inggris)"
+     ]
+    },
+    {
+     "step": 6,
+     "title": "QC Retensi + Analisa 48 Jam",
+     "instruction": "Setelah publik, catat 48 jam: retensi rata-rata, swipe-away di 2 detik pertama, views, dan loop. Swipe-away tinggi → perkuat frame pertama/teks mancing. Retensi jatuh di tengah → pindahkan momen puncak lebih awal atau ganti sound. Iterasi dari data channelmu sendiri — bukan dari janji siapa pun. Setelah YPP lolos, lapis monetisasi tambahan: Super Thanks, membership, affiliate relevan.",
+     "options": [
+      "Analisa & iterasi hook",
+      "Analisa & ganti sound",
+      "Lanjut seri berikutnya (kekuatan khas sama)"
+     ]
+    }
+   ],
+   "kualitas": {
+    "qcScore": null,
+    "sumber": "Pack Yamaru",
+    "pemakaian": "Shorts YouTube original ±30 detik: kekuatan khas + story, Radar Sound Viral berskor kecocokan, frame termancing, SEO ATM 4+1, upload 2 tahap, analisa retensi 48 jam.",
+    "catatan": "belum teruji render — skill baru ATM video Shorts bliyanz tutorial v2026.12.17.4; angka ekonomi video sumber adalah klaim channel tak terverifikasi dan tidak dijadikan janji; QC hasil pertama menunggu render + data analitik channel nyata"
    }
   }
  }
