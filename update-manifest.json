@@ -1,14 +1,14 @@
 {
  "appVersion": "11.9.8",
  "skillPack": {
-  "version": "2026.12.17.1",
+  "version": "2026.12.17.2",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
-  "notes": "244 Master Skill Format v11: checks eksplisit terisi semua + ilmu niche ATM (multiAngle, lipSync, dialogRules, musicCues, qcChecklist ≥12 butir) dari metode Dracin CEO & Duel Pasar Malam lip-sync. Bagian Notion Masterclass menyusul v2026.12.17.2."
+  "notes": "265 Master Skill: 244 format v11 + 21 Studio baru ATM pola Notion Masterclass (implementasi original Yamaru: menu STEP bernomor pilih angka, contoh-hasil-dulu, gerbang persetujuan naskah, master prompt Input+Aturan+Larangan, penanganan error). Skill lama terkait diperkaya pola studio yang sama. Izin tetap pemilik 2026-12-17: upgrade profesional lolos QC langsung jalan."
  },
  "systemSkillPack": {
   "version": "2026.12.16.7",
   "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json"
  },
  "zipUrl": "https://lynk.id/yamaru678",
- "notes": "Upgrade v2026.12.17.1: ilmu niche ATM tertanam ke 244 agen format (izin tetap pemilik 2026-12-17: upgrade profesional langsung jalan)."
+ "notes": "Upgrade v2026.12.17.2: 21 Studio ATM Notion tertanam (izin tetap pemilik 2026-12-17: upgrade profesional langsung jalan)."
 }
