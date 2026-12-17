@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "paket-gadis-empang-v2",
@@ -123,6 +123,17 @@
       "dibuat": "2026-12-16",
       "ukuran": 20352931
     },
-    {"id":"paket-duel-pasar-malam-lipsync-v8","judul":"Duel Pasar Malam — Film Action Lip-Sync (Mulut Bergerak)","format":"Film Action","zipUrl":"https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-duel-pasar-malam-lipsync-v8.zip","ukuran":37360235,"versi":"v8-lipsync","catatan":"Film action lip-sync: mulut tokoh bergerak saat dialog, blocking kejar benar, 5 angle laga, SFX + musik 6 adegan. Render aplikasi menghasilkan film yang sama."}
-  ]
+    {
+      "id": "paket-duel-pasar-malam-lipsync-v8",
+      "judul": "Duel Pasar Malam — Film Action Lip-Sync (Mulut Bergerak)",
+      "jenis": "paket",
+      "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-duel-pasar-malam-lipsync-v8.zip",
+      "zipUrl": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-duel-pasar-malam-lipsync-v8.zip",
+      "dibuat": "2026-12-17",
+      "ukuran": 37360235,
+      "versi": "v8-lipsync",
+      "format": "Film Action",
+      "catatan": "Film action lip-sync: mulut tokoh bergerak saat dialog, blocking kejar benar, 5 angle laga, SFX + musik 6 adegan. Render aplikasi menghasilkan film yang sama."
     }
+  ]
+}

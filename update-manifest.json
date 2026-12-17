@@ -1,14 +1,8 @@
 {
  "appVersion": "11.9.8",
  "skillPack": {
-  "version": "2026.12.17.2",
-  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/master-skills-pack.json",
-  "notes": "265 Master Skill: 244 format v11 + 21 Studio baru ATM pola Notion Masterclass (implementasi original Yamaru: menu STEP bernomor pilih angka, contoh-hasil-dulu, gerbang persetujuan naskah, master prompt Input+Aturan+Larangan, penanganan error). Skill lama terkait diperkaya pola studio yang sama. Izin tetap pemilik 2026-12-17: upgrade profesional lolos QC langsung jalan."
+  "version": "2026.12.17.3",
+  "notes": "266 Master Skill: 265 skill v2026.12.17.2 + 1 skill sistem baru cariskill (Agen Pencari Skill Yamaru) ATM pola skills.sh find-skills, implementasi original Yamaru (analisa domain+tugas, leaderboard internal, pencarian kata kunci, saringan kualitas 3 lapis, rekomendasi 3 teratas, pasang setelah persetujuan, kunci versi skills-lock per proyek, QC hasil). Ditambah field skillLock + leaderboard 20 terpopuler dan field kualitas (qcScore hanya dari bukti QC nyata; tanpa bukti = null + catatan belum teruji render; tanpa angka installs karangan). Izin tetap pemilik 2026-12-17: upgrade profesional lolos QC langsung jalan."
  },
- "systemSkillPack": {
-  "version": "2026.12.16.7",
-  "url": "https://raw.githubusercontent.com/jadisukses856-oss/yamaru-ai-studio/main/system-skills-pack.json"
- },
- "zipUrl": "https://lynk.id/yamaru678",
- "notes": "Upgrade v2026.12.17.2: 21 Studio ATM Notion tertanam (izin tetap pemilik 2026-12-17: upgrade profesional langsung jalan)."
+ "notes": "Upgrade v2026.12.17.3: Agen Pencari Skill Yamaru (cariskill) ATM skills.sh tertanam (izin tetap pemilik 2026-12-17: upgrade profesional langsung jalan). App tetap 11.9.8."
 }
