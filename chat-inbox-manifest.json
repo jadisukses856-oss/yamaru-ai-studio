@@ -145,6 +145,17 @@
       "versi": "v1",
       "format": "DIY & Kerajinan",
       "catatan": "Video DIY dari naskah prompt aplikasi: kardus bekas jadi rak sepatu mini dua tingkat, QC 86/100. Render aplikasi menghasilkan video yang sama."
+    },
+    {
+      "id": "paket-sejarah-borobudur-v1",
+      "judul": "Sejarah — Asal Usul Candi Borobudur",
+      "jenis": "paket",
+      "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-sejarah-borobudur.zip",
+      "dibuat": "2026-12-19",
+      "ukuran": 30872138,
+      "versi": "v1",
+      "format": "Sejarah",
+      "catatan": "Video sejarah dari riset + naskah prompt aplikasi: hanya fakta UNESCO 592 + Britannica (778-850, 72 stupa, 2.520 m2, Raffles 1814, restorasi 1973-1983, UNESCO 1991), QC 87/100. Kesamaan render aplikasi dibuktikan tes B2 di tab pemilik."
     }
   ]
 }
