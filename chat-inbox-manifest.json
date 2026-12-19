@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "paket-gadis-empang-v2",
@@ -134,6 +134,17 @@
       "versi": "v8-lipsync",
       "format": "Film Action",
       "catatan": "Film action lip-sync: mulut tokoh bergerak saat dialog, blocking kejar benar, 5 angle laga, SFX + musik 6 adegan. Render aplikasi menghasilkan film yang sama."
+    },
+    {
+      "id": "paket-diy-kardus-bekas-v1",
+      "judul": "DIY Kardus Bekas — Rak Sepatu Mini Dua Tingkat",
+      "jenis": "paket",
+      "url": "https://github.com/jadisukses856-oss/yamaru-ai-studio/releases/download/paket-videos-v1/paket-scene-diy-kardus-bekas.zip",
+      "dibuat": "2026-12-19",
+      "ukuran": 24229700,
+      "versi": "v1",
+      "format": "DIY & Kerajinan",
+      "catatan": "Video DIY dari naskah prompt aplikasi: kardus bekas jadi rak sepatu mini dua tingkat, QC 86/100. Render aplikasi menghasilkan video yang sama."
     }
   ]
 }
