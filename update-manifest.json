@@ -1,8 +1,8 @@
 {
  "appVersion": "11.9.8",
  "skillPack": {
-  "version": "2026.12.20.5",
-  "notes": "272 Master Skill: 267 skill v2026.12.17.4 + coverthumbnail (Agen Cover & Thumbnail) + thumbnailviral (Thumbnail Hook Viral ATM contoh Claude) + lagureligi (ATM Suno Jaenudin Kreatif) + sholawatmerdu (ATM TopMediai Belakang Kelas) + musikmaster (Master Skill Musik induk 5 sub-mode: Lagu Religi, Sholawat Merdu, Cover Style-Swap, Foto Bernyanyi, MV Otomatis; ATM TopMediai MV Ridwan Tamami, foto bernyanyi adi candra007, style mining Tutorial Specialist — semua ditonton penuh). Implementasi original Yamaru, lolos QC uji nyata. Keputusan jadi 2026-12-20: commit Pack sekarang."
+  "version": "2026.12.22.1",
+  "notes": "273 Master Skill: 272 skill v2026.12.20.5 + longformstory (Master Skill Longform Story Factory: cerita longform 30-90 menit, intake, thumbnail dulu, story bible, matriks 9 episode cliffhanger, 3 paket prompt + manifest deterministik, character sheet, batch gambar batas platform, VO per episode, host AI tetap, edit-spec rasio 65/35, QC manifest/konsistensi/durasi; ATM pola video Nalarka Antigravity horor 1 jam ditonton penuh 2026-12-22, implementasi original Yamaru, uji contoh QC lolos). appVersion tetap 11.9.8."
  },
  "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
 }

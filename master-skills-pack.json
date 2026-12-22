@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.20.5",
+ "packVersion": "2026.12.22.1",
  "app": "YAMARU AI STUDIO",
- "count": 272,
+ "count": 273,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -26160,6 +26160,88 @@
     "STEP 7 Lip-sync Potongan 55 Detik: bagi lagu jadi potongan 55 detik berpasangan video/audio; lip-sync per potongan (mulut mengikuti vokal suku kata, diam saat jeda); sambung potongan jadi MV durasi bebas; MV minimal = gambar statis + lirik tampil + overlay bila jalur penuh belum siap.",
     "STEP 8 QC + Ekspor MP3/MP4/Subtitle: QC makna lirik, A/B terukur, kunci karakter, gerak mulut per potongan, karaoke sinkron, loudnorm -16 LUFS; ekspor MP3 dengar + MP4 MV + subtitle karaoke; label AI saat upload; catat metrik 48 jam."
    ]
+  },
+  "longformstory": {
+   "checks": {
+    "durasi": "Total durasi VO terukur ±10% dari target; cliffhanger tiap episode ada; payoff tabu terbayar di episode akhir.",
+    "intake": "Niche, durasi, episode, host, rasio, subtitle terkunci tertulis sebelum produksi.",
+    "konsistensi": "Wajah/pakaian tokoh + host sama di thumbnail, character sheet, dan semua episode (cek visual per episode).",
+    "manifest": "Jumlah aset di folder = jumlah baris manifest; tidak ada nama file di luar pola deterministik."
+   },
+   "cluster": "cerita",
+   "cta": {
+    "akhir": "Penutup host: rangkum payoff, teaser seri berikutnya satu kalimat, label AI disebutkan di deskripsi + layar akhir.",
+    "awal": "Host menyebut nama channel + janji cerita satu kalimat; tanpa janji views/penghasilan.",
+    "tengah": "Di transisi episode tengah: ajak komentar teori penonton soal twist (pertanyaan spesifik, bukan 'like dan subscribe' generik)."
+   },
+   "dialogRules": "Dialog tokoh di dalam narasi dibacakan narator dengan perubahan intonasi ringan; dialog langsung hanya di adegan host dan momen twist.",
+   "example": {
+    "note": "Paket contoh lengkap (story bible + matriks + 3 paket prompt ringkas + manifest) dan video contoh hook+host+episode 1 ringkas ada di paket Longform Story Factory; label CONTOH, cerita fiksi original.",
+    "title": "CONTOH: Sumur Tua di Belakang Surau — horor longform 9 episode (paket contoh Yamaru)"
+   },
+   "factual": false,
+   "formatId": "longformstory",
+   "hookFormulas": [
+    "HOOK TABU: sebut larangan spesifik + akibatnya di 30 detik pertama ('Jangan buka pintu gudang itu setelah jam dua belas... karena yang mengetuk dari dalam bukan manusia'). Tabu harus dibayar lunas di payoff akhir.",
+    "HOOK HASIL-DULU: putar potongan adegan paling menegangkan 20-40 detik sebelum host memperkenalkan cerita — penonton menilai rasa dulu, baru konteks.",
+    "HOOK ANGKA+TARUHAN: angka jujur dari isi ('9 malam', '3 nama di daftar itu') + taruhan personal; angka wajib benar-benar ada di cerita, tanpa karangan.",
+    "CLIFFHANGER EPISODE: tiap episode ditutup pertanyaan baru yang hanya dijawab episode berikutnya; episode terakhir menutup semua pertanyaan utama + satu gema kecil untuk seri berikut.",
+    "HOST RITUAL: host tetap membuka dengan kalimat ritual sama tiap video (identitas channel) lalu menyerahkan ke narasi; host muncul lagi di transisi episode dan penutup."
+   ],
+   "ilmuNiche": "Longform storytelling menang di retensi, bukan klik sesaat: struktur 9 episode dengan cliffhanger menjaga watch-time; host tetap membangun kebiasaan kembali (channel faceless murni sulit dibedakan). Ekonomi produksi: gambar batch jauh lebih murah daripada video bergerak per scene (kredit video terbatas, mis. ±3 klip host/hari pada kuota gratis Flow), jadi rasio 65/35 menaruh gerak hanya di momen penting (hook, twist, payoff). Batas platform adalah bagian dari desain: briefing dipecah ≤24 gambar, VO per episode satu generate (episode ±9 menit terbukti satu run), token/kuota habis → jeda dan lanjut dari manifest, bukan ulang dari nol. Manifest deterministik adalah tulang punggung auto-edit: agen perakit membaca urutan dari nama file, bukan menebak. Varian: horor (tabu+eskalasi), misteri (petunjuk+red herring adil), folklor (asal-usul+pesan), sejarah naratif (fakta bersumber+dramatisasi ditandai), pengantar tidur (tempo lambat, tanpa jumpscare, akhir menenangkan). Thumbnail longform: satu objek kunci + maks 4 kata + wajah/ekspresi host bila ada; terbaca seukuran kuku walau video 1 jam. Monetisasi jujur: label AI, lapisan kreatif manusia nyata, tanpa produksi massal identik — tiap seri bible dan twist berbeda.",
+   "kualitas": "QC ≥85: hook 30 detik pertama mengandung tabu+taruhan, cliffhanger terbaca di akhir tiap episode, konsistensi tokoh lolos cek visual, manifest 100% cocok folder, durasi sesuai target.",
+   "label": "Master Skill Longform Story Factory — Cerita Panjang 1 Jam Otomatis",
+   "lipSync": "Host clip: wajah host terkunci dari character sheet, dialog pendek per klip (intro/transisi/penutup), suara host sama dengan VO atau suara persona tetap; narasi episode tanpa wajah bicara (voice-over di atas visual).",
+   "mistakes": [
+    "Generate gambar sebelum character sheet → wajah tokoh berubah tiap episode.",
+    "Nama file acak → auto-edit salah urutan; manifest deterministik wajib sejak awal.",
+    "Satu briefing raksasa menabrak batas 24 gambar/prompt → batch gagal diam-diam; pecah + verifikasi jumlah per episode di manifest.",
+    "Estimasi durasi tidak dihitung → VO 9 episode ternyata 35 menit, bukan 60; hitung kata dulu.",
+    "Twist tanpa benih → penonton merasa ditipu; tiap twist wajib ditanam minimal 2 episode sebelumnya (peta twist di bible).",
+    "Host berganti wajah/suara → identitas channel runtuh; kunci referensi host.",
+    "Subtitle diputuskan belakangan → edit-spec berubah di tengah render; kunci kebijakan subtitle di intake.",
+    "Thumbnail dibuat terakhir → cover tidak nyambung isi; thumbnail dulu, objek kunci sama dengan adegan hook."
+   ],
+   "modeBrief": "Pabrik cerita longform Yamaru: satu intake singkat menjadi video storytelling 30-90 menit tanpa edit manual. Alur: intake (niche, durasi target, jumlah episode, host on/off, nama channel/persona, tone, kepadatan twist, rasio gambar/animasi, kebijakan subtitle) → THUMBNAIL DULU (cover hook terkunci sebelum produksi) → story bible (premis, tabu/aturan dunia, tangga eskalasi, peta twist, payoff akhir, daftar tokoh berdeskriptor tetap) → matriks episode (tiap episode target menit/kata + cliffhanger) → TIGA PAKET PROMPT: (1) naskah narasi per segmen, (2) briefing gambar batch, (3) paket host/persona → character sheet digenerate PERTAMA sebagai referensi konsistensi → gambar batch per briefing (hormati batas platform, mis. Flow Agent maks 24 gambar/prompt, lanjutkan batch berikutnya) → voice-over satu generate per episode, nama file berurutan deterministik (01_hook, 02_host, 03_ep01...) → manifest aset (satu baris per aset: nama, jenis, episode, status) → edit-spec (inventaris aset + urutan struktur + rasio gambar/animasi default 65/35 + transisi/efek + BGM/SFX + kebijakan subtitle) dirakit agen → QC manifest/konsistensi/durasi sebelum render final. Varian niche: horor, misteri, folklor, sejarah naratif (sejarah wajib riset bersumber, fakta dipisah dari dramatisasi), kisah pengantar tidur. Kejujuran: label AI aktif, tanpa klaim views/penghasilan, cerita fiksi dinyatakan fiksi, host AI dinyatakan AI.",
+   "multiAngle": "Gambar diam diberi gerakan kamera (zoom-in lambat saat tegang, pan saat reveal); adegan kunci 35% animasi memakai 2-3 angle (wide → close objek kunci → reaksi tokoh) agar tidak terasa slideshow.",
+   "musicCues": "BGM satu tema per seri, ducking di bawah narasi; SFX hemat di titik tabu/twist (ketukan, angin, air); sting pendek di cliffhanger tiap episode; keheningan 1-2 detik sebelum payoff.",
+   "narration": {
+    "pace": "±130-150 kata/menit narasi Indonesia; 60 menit ≈ 8.000-9.000 kata ≈ 9 episode × ±950 kata. Hitung estimasi durasi dari kata SEBELUM generate VO.",
+    "segments": "Segmen berurutan: 01 hook/premis, 02 intro host, 03..11 episode 1-9, 12 penutup host. Satu generate VO per segmen; segmen >10 menit dipecah dua dengan nama 03a/03b.",
+    "tone": "Narasi orang ketiga terbatas, kalimat pendek saat tegang, jeda dramatis bertanda [jeda] di naskah; dialog tokoh seperlunya, bukan drama radio.",
+    "voice": "Satu suara storyteller tetap per channel (mis. kategori Storyteller di AI Studio), gaya horor/misteri lambat; jangan ganti suara di tengah seri."
+   },
+   "qcChecklist": [
+    "Thumbnail jadi dan terkunci sebelum produksi (objek kunci = adegan hook).",
+    "Story bible lengkap: tabu, tangga eskalasi, peta twist, payoff.",
+    "Matriks episode: target kata/menit + cliffhanger tiap episode.",
+    "Character sheet digenerate pertama; deskriptor tokoh terkunci.",
+    "Briefing gambar terpecah ≤ batas platform; jumlah gambar per episode cocok manifest.",
+    "VO per segmen berurutan 01..12; total durasi ±10% target.",
+    "Host wajah/suara konsisten di semua klip.",
+    "Edit-spec tertulis: rasio gambar/animasi, urutan, BGM/SFX, subtitle.",
+    "Label AI + pernyataan fiksi di deskripsi dan layar akhir.",
+    "Tidak ada klaim views/penghasilan/nyata palsu di judul, thumbnail, deskripsi."
+   ],
+   "safety": "Cerita fiksi dinyatakan fiksi; varian sejarah wajib riset 6-10 fakta bersumber dan dramatisasi ditandai, tokoh agama/sejarah sensitif tanpa wajah bila aturan channel melarang. Horor tanpa gore eksplisit, tanpa instruksi ritual berbahaya, tanpa menakut-nakuti dengan klaim 'kisah nyata' palsu. Label AI aktif (host, suara, gambar). Penjaga Konten SARA/UU ITE berlaku. Tanpa klaim monetisasi/views; longform AI massal berisiko kebijakan konten berulang — lapisan kreatif manusia (bible, twist, QC) wajib nyata dan tercatat.",
+   "stepMenu": [
+    "STEP 1 Intake: niche, durasi target, jumlah episode, host on/off + nama persona, tone, twist, rasio gambar/animasi, subtitle.",
+    "STEP 2 Thumbnail dulu: 3 konsep hook → pilih → generate → QC kuku → kunci cover.",
+    "STEP 3 Story bible + matriks episode (cliffhanger + target kata).",
+    "STEP 4 Tiga paket prompt + manifest nama file deterministik.",
+    "STEP 5 Character sheet + host reference (generate pertama).",
+    "STEP 6 Batch gambar per briefing (≤24/prompt, lanjut batch, rename, unduh massal).",
+    "STEP 7 VO per episode + host clips; ukur durasi total.",
+    "STEP 8 Edit-spec 65/35 → rakit agen → QC manifest/konsistensi/durasi → render + label AI."
+   ],
+   "structure": "Intake → Thumbnail Dulu → Story Bible → Matriks Episode+Cliffhanger → 3 Paket Prompt+Manifest → Character Sheet → Batch Gambar (≤24/prompt) → VO per Episode → Host Clips → Edit-Spec 65/35 → QC Manifest → Render Longform",
+   "version": "2026.12.22.1",
+   "visual": {
+    "batch": "Satu briefing per batch; hormati batas platform (Flow Agent maks 24 gambar/prompt): briefing besar dipecah otomatis, perintah lanjut 'continue batch berikutnya' sampai manifest penuh; rename batch sesuai manifest sebelum unduh massal.",
+    "consistency": "Character sheet (semua tokoh + host) digenerate pertama; deskriptor wajah/pakaian/warna tokoh dikunci kata-per-kata di semua briefing; gambar referensi dilampirkan tiap batch.",
+    "ratio": "Default 65% gambar diam bergerak kamera (zoom/pan lambat) / 35% animasi 2D atau klip bergerak; rasio bisa diubah di intake, dicatat di edit-spec.",
+    "style": "Satu gaya visual terkunci per seri (mis. ilustrasi gelap sinematik); thumbnail, host, dan semua episode memakai gaya + palet yang sama."
+   }
   }
  }
 }
