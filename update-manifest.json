@@ -1,8 +1,8 @@
 {
  "appVersion": "11.9.8",
  "skillPack": {
-  "version": "2026.12.23.1",
-  "notes": "284 Master Skill: 273 skill v2026.12.22.1 + 11 skill ATM baru 23 Des 2026 (tutorialhpsatset, aitooldiscovery, microdramaforge, voiceoverforge, characterforge, mapstoryforge, analoghorrorforge, composerrouter, codevideoexplainer, modeltestjujur, affiliatefilmforge) + dokumenter diperbarui jadi Documentary Forge. Implementasi original Yamaru dari pola video yang ditonton penuh; thumbnail dulu, riset fail-closed, label AI, tanpa evasi limit/bonus, tanpa klaim unlimited/viral/penghasilan. appVersion tetap 11.9.8."
+  "version": "2026.12.23.2",
+  "notes": "289 Master Skill: 284 skill v2026.12.23.1 + 5 skill ATM CLASS ONLINE AI 23 Des 2026 (trailerdirector Director Mode, episodestudio Episode Studio, agentorchestrator Agent Orchestrator, shortdramastudio Short Drama Studio, cinematicpromptbuilder Cinematic Prompt Builder). Implementasi original Yamaru dari pola 6 video workflow yang ditonton penuh; thumbnail dulu, persetujuan sebelum kredit, draft hemat, tanpa evasi limit, klaim free/unlimited kreator tidak dipakai. appVersion tetap 11.9.8."
  },
  "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
 }

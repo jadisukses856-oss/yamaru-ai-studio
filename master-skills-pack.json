@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.23.1",
+ "packVersion": "2026.12.23.2",
  "app": "YAMARU AI STUDIO",
- "count": 284,
+ "count": 289,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -27361,6 +27361,564 @@
     }
    ],
    "kualitas": "Rencana A/B + paket chunk .md tertanam; suara final tetap dicek telinga sebelum render."
+  },
+  "trailerdirector": {
+   "checks": {
+    "items": [
+     "Thumbnail/cover jadi sebelum render",
+     "Shot grid bernomor lengkap kamera/durasi/dialog",
+     "Gerbang persetujuan + estimasi kredit sebelum render",
+     "Tokoh/lokasi/properti terkunci sama semua shot",
+     "Dialog sesuai adegan dan blocking",
+     "Shot gagal diulang per shot, bukan semua",
+     "Label AI aktif",
+     "Cerita/aset original, bukan tiruan trailer lain"
+    ]
+   },
+   "cluster": "film",
+   "cta": {
+    "awal": "hook hasil/konflik dulu, tanpa CTA di awal",
+    "tengah": "penanda kemajuan atau cliffhanger tengah",
+    "akhir": "CTA spesifik satu saja + label AI"
+   },
+   "example": {
+    "title": "Kereta Terakhir Kota Terapung — Trailer 30 Detik",
+    "narration": "Kota ini tenggelam tiap malam. Tapi kereta terakhir tidak pernah berhenti.",
+    "scenes": [
+     "Shot 1 wide kota terapung fajar",
+     "Shot 2 close-up masinis menatap rel banjir",
+     "Shot 3 kereta menerobos kabut",
+     "Shot 4 penumpang menoleh serentak",
+     "Shot 5 rel putus di depan",
+     "Shot 6 judul muncul di atas air"
+    ],
+    "imagePrompt": "Cinematic sci-fi trailer frame, floating city at dawn, locked train conductor character, dramatic light, AI label, no watermark."
+   },
+   "factual": false,
+   "formatId": "trailerdirector",
+   "hookFormulas": [
+    "HASIL DULU: shot paling spektakuler 0-3 detik, baru judul trailer.",
+    "SATU KALIMAT DUNIA: \"Di kota yang tenggelam tiap malam, satu kereta tidak pernah berhenti.\"",
+    "HITUNG MUNDUR: segmen shot makin rapat menuju logo/judul di akhir."
+   ],
+   "label": "Director Mode — Trailer Shot Grid",
+   "mistakes": [
+    "Render dulu baru mikir urutan shot (kredit habis untuk shot terbuang)",
+    "Tokoh berubah wajah/pakaian antar shot",
+    "Dialog tidak pas adegan",
+    "Thumbnail dibuat sesudah trailer",
+    "Semua shot sudut kamera sama"
+   ],
+   "modeBrief": "Trailer sinematik original: ide dipecah jadi shot grid bernomor per segmen ±15 detik (kamera, durasi, dialog, referensi kontinuitas), disetujui pengguna sebelum kredit render, render per shot dengan referensi kontinuitas terkunci, lalu rakit trailer + thumbnail dulu + label AI.",
+   "narration": {
+    "pov": "dialog tokoh / narator trailer sesuai format, satu suara konsisten per tokoh",
+    "sentence": "dialog maks 2 kalimat per giliran, teks layar maks 6 kata",
+    "tempo": "ritme trailer: shot awal 3-5 detik, makin rapat ke akhir, jeda napas sebelum judul",
+    "triggers": "kata pemicu: satu dunia, satu kesempatan, tidak ada jalan pulang"
+   },
+   "safety": "Pola workflow boleh di-ATM, isi/naskah/aset/kreator lain tidak disalin; tokoh dan cerita original. Persetujuan pengguna wajib sebelum kredit render dipakai; draft hemat dulu sebelum final. Dilarang merancang evasi limit/bonus/akun palsu; kredit mengikuti ketentuan penyedia saat generate. Klaim free/unlimited kreator tidak dipakai. Thumbnail/cover dibuat dulu sebelum render, label AI aktif, tanpa janji views/penghasilan.",
+   "stepMenu": [
+    {
+     "step": "1. Ide + Dunia",
+     "options": [
+      "ide satu kalimat",
+      "genre + nada",
+      "durasi trailer + rasio",
+      "thumbnail/cover dulu"
+     ]
+    },
+    {
+     "step": "2. Shot Grid",
+     "options": [
+      "shot bernomor per segmen ±15 detik",
+      "kamera + durasi + dialog tiap shot",
+      "referensi kontinuitas: tokoh/lokasi/properti terkunci"
+     ]
+    },
+    {
+     "step": "3. Gerbang Persetujuan",
+     "options": [
+      "estimasi kredit per shot ditampilkan",
+      "pengguna setuju sebelum render",
+      "shot bisa diubah/dihapus sebelum kredit dipakai"
+     ]
+    },
+    {
+     "step": "4. Render + Rakit",
+     "options": [
+      "render per shot, gagal hanya shot itu diulang",
+      "QC kontinuitas antar shot",
+      "rakit + musik/SFX + karaoke + label AI"
+     ]
+    }
+   ],
+   "structure": "thumbnail/cover dulu -> ide + genre -> shot grid bernomor (kamera/durasi/dialog per shot) -> GERBANG PERSETUJUAN + estimasi kredit -> render per shot referensi kontinuitas -> QC kontinuitas -> rakit trailer + musik/SFX + karaoke -> label AI",
+   "version": "2026.12.23.2",
+   "visual": {
+    "style": "sinematik trailer, tokoh/lokasi/properti terkunci, gambar bergerak + gerakan kamera terencana per shot, label AI",
+    "angles": "wide establishing dunia, close-up emosi, tracking mengikuti aksi, low angle heroik, insert properti kunci"
+   },
+   "ilmuNiche": "director-mode | Shot grid bernomor per segmen ±15 detik (kamera/durasi/dialog), gerbang persetujuan + estimasi kredit sebelum render, render per shot referensi kontinuitas terkunci, rakit trailer. Thumbnail dulu, label AI, tanpa evasi limit.",
+   "kualitas": "Shot grid 6 shot/30 detik teruji contoh; render film penuh wajib QC kontinuitas.",
+   "multiAngle": "Wide dunia, tracking aksi, close-up emosi, low angle heroik, insert properti, shot judul.",
+   "lipSync": "Dialog kunci close-up mulut sinkron; narator trailer hanya menjembatani.",
+   "dialogRules": "Satu suara konsisten per tokoh; dialog pas adegan dan blocking.",
+   "musicCues": "[MUSIK: trailer naik bertahap] [SFX: momen aksi]; jeda sebelum judul.",
+   "qcChecklist": [
+    "Thumbnail/cover jadi sebelum render",
+    "Shot grid bernomor lengkap kamera/durasi/dialog",
+    "Gerbang persetujuan + estimasi kredit sebelum render",
+    "Tokoh/lokasi/properti terkunci sama semua shot",
+    "Dialog sesuai adegan dan blocking",
+    "Shot gagal diulang per shot, bukan semua",
+    "Label AI aktif",
+    "Cerita/aset original, bukan tiruan trailer lain",
+    "Thumbnail/cover jadi sebelum render dan label AI aktif"
+   ]
+  },
+  "episodestudio": {
+   "checks": {
+    "items": [
+     "Series bible konsisten antar episode",
+     "Suara tiap tokoh konsisten",
+     "Draft preview dicek sebelum kredit final",
+     "Kontinuitas tokoh/lokasi/properti lolos QC",
+     "Caption karaoke sinkron dialog",
+     "Cliffhanger episode berikut jelas",
+     "Thumbnail dulu + label AI",
+     "Cerita original"
+    ]
+   },
+   "cluster": "cerita",
+   "cta": {
+    "awal": "hook hasil/konflik dulu, tanpa CTA di awal",
+    "tengah": "penanda kemajuan atau cliffhanger tengah",
+    "akhir": "CTA spesifik satu saja + label AI"
+   },
+   "example": {
+    "title": "Warung Terakhir Episode 3 — Resep yang Hilang",
+    "narration": "Rani: Resep itu cuma ada satu. Dan semalam, seseorang mengambilnya.",
+    "scenes": [
+     "Hook: laci resep kosong",
+     "Rani menuduh Bima",
+     "Bima menunjukkan bukti",
+     "Tokoh misterius di pintu",
+     "Cliffhanger: resep ada di tangan ibu"
+    ],
+    "imagePrompt": "Vertical cinematic drama frame, locked Indonesian characters in a small eatery, tense emotion, karaoke caption space, AI label."
+   },
+   "factual": false,
+   "formatId": "episodestudio",
+   "hookFormulas": [
+    "CLIFFHANGER DIBUKA: akibat episode lalu ditunjukkan 0-3 detik.",
+    "SATU RAHASIA BARU: tiap episode satu fakta tokoh terungkap.",
+    "PILIHAN SULIT: tokoh dipaksa memilih di akhir episode."
+   ],
+   "label": "Episode Studio — Series Bible",
+   "mistakes": [
+    "Bible berubah tiap episode (tokoh tidak konsisten)",
+    "Langsung final tanpa draft (kredit terbuang)",
+    "Dialog semua tokoh satu suara",
+    "Caption tertinggal dari suara",
+    "Episode tanpa cliffhanger"
+   ],
+   "modeBrief": "Drama berseri original: series bible persisten antar episode (tokoh, dunia, konflik, cliffhanger), kartu scene dialog per suara tokoh, draft preview murah untuk cek kontinuitas sebelum final, final render vertikal dengan caption karaoke. Thumbnail dulu, persetujuan sebelum kredit.",
+   "narration": {
+    "pov": "dialog tokoh / narator trailer sesuai format, satu suara konsisten per tokoh",
+    "sentence": "dialog maks 2 kalimat per giliran, teks layar maks 6 kata",
+    "tempo": "dialog padat berjeda napas, cliffhanger ditahan 1 detik sebelum potong",
+    "triggers": "kata pemicu: episode ini, rahasia terungkap, pilihan terakhir"
+   },
+   "safety": "Pola workflow boleh di-ATM, isi/naskah/aset/kreator lain tidak disalin; tokoh dan cerita original. Persetujuan pengguna wajib sebelum kredit render dipakai; draft hemat dulu sebelum final. Dilarang merancang evasi limit/bonus/akun palsu; kredit mengikuti ketentuan penyedia saat generate. Klaim free/unlimited kreator tidak dipakai. Thumbnail/cover dibuat dulu sebelum render, label AI aktif, tanpa janji views/penghasilan.",
+   "stepMenu": [
+    {
+     "step": "1. Series Bible",
+     "options": [
+      "tokoh + ciri terkunci + suara per tokoh",
+      "dunia + aturan main",
+      "konflik besar + cliffhanger seri",
+      "bible tersimpan persisten antar episode"
+     ]
+    },
+    {
+     "step": "2. Kartu Scene Episode",
+     "options": [
+      "scene bernomor + lokasi",
+      "dialog per suara tokoh",
+      "prompt gambar/video per scene"
+     ]
+    },
+    {
+     "step": "3. Draft Preview Murah",
+     "options": [
+      "preview resolusi/durasi hemat",
+      "cek kontinuitas tokoh + dialog",
+      "perbaiki kartu scene sebelum final"
+     ]
+    },
+    {
+     "step": "4. Final Vertikal",
+     "options": [
+      "gerbang persetujuan + estimasi kredit",
+      "render final 9:16 + caption karaoke",
+      "cliffhanger + label AI"
+     ]
+    }
+   ],
+   "structure": "thumbnail/cover seri dulu -> series bible persisten -> rencana episode -> kartu scene dialog per suara -> draft preview murah + QC kontinuitas -> GERBANG PERSETUJUAN kredit final -> final vertikal + caption -> cliffhanger episode berikut",
+   "version": "2026.12.23.2",
+   "visual": {
+    "style": "vertikal 9:16 sinematik drama, tokoh terkunci antar episode, caption karaoke 3 kata, label AI",
+    "angles": "close-up emosi, over-the-shoulder konfrontasi, wide lokasi baru, reaksi lawan bicara"
+   },
+   "ilmuNiche": "episode-studio | Series bible persisten antar episode, kartu scene dialog per suara tokoh, draft preview murah cek kontinuitas, final vertikal caption karaoke. Persetujuan sebelum kredit final.",
+   "kualitas": "Bible persisten + draft murah sebelum final; QC kontinuitas antar episode.",
+   "multiAngle": "Close-up emosi, over-the-shoulder, wide lokasi, reaksi lawan bicara.",
+   "lipSync": "Dialog per suara tokoh, close-up mulut sinkron suara tokohnya.",
+   "dialogRules": "Tiap tokoh satu suara konsisten antar episode; maks 2 kalimat per giliran.",
+   "musicCues": "[MUSIK: suasana per scene] di bawah dialog; [SFX] momen kunci.",
+   "qcChecklist": [
+    "Series bible konsisten antar episode",
+    "Suara tiap tokoh konsisten",
+    "Draft preview dicek sebelum kredit final",
+    "Kontinuitas tokoh/lokasi/properti lolos QC",
+    "Caption karaoke sinkron dialog",
+    "Cliffhanger episode berikut jelas",
+    "Thumbnail dulu + label AI",
+    "Cerita original",
+    "Thumbnail/cover jadi sebelum render dan label AI aktif"
+   ]
+  },
+  "agentorchestrator": {
+   "checks": {
+    "items": [
+     "Rencana + estimasi disetujui sebelum eksekusi",
+     "Log tiap langkah terlihat",
+     "Jeda keyframe benar-benar menunggu persetujuan",
+     "Regenerate hanya scene tertentu",
+     "Kredit tercatat per langkah",
+     "Thumbnail dulu + label AI",
+     "Tanpa evasi limit platform"
+    ]
+   },
+   "cluster": "sistem",
+   "cta": {
+    "awal": "hook hasil/konflik dulu, tanpa CTA di awal",
+    "tengah": "penanda kemajuan atau cliffhanger tengah",
+    "akhir": "CTA spesifik satu saja + label AI"
+   },
+   "example": {
+    "title": "Satu Brief: Iklan Kopi 30 Detik",
+    "narration": "Satu brief masuk. Rencana, estimasi, keyframe — semua terlihat sebelum kredit jalan.",
+    "scenes": [
+     "Brief diterima",
+     "Rencana 6 langkah + estimasi",
+     "Keyframe produk disetujui",
+     "Render per scene",
+     "Satu scene di-regenerate",
+     "Hasil akhir + label AI"
+    ],
+    "imagePrompt": "Clean production dashboard storyboard, locked coffee product, step log visible, AI label."
+   },
+   "factual": false,
+   "formatId": "agentorchestrator",
+   "hookFormulas": [
+    "SATU BRIEF: hasil akhir ditunjukkan, lalu \"semua dari satu brief\".",
+    "TRANSPARAN BIAYA: estimasi kredit tampil sebelum jalan.",
+    "KENDALI PENGGUNA: berhenti di keyframe, lanjut hanya sesudah setuju."
+   ],
+   "label": "Agent Orchestrator — Satu Brief",
+   "mistakes": [
+    "Agen jalan diam-diam tanpa log",
+    "Biaya baru ketahuan sesudah kredit habis",
+    "Gagal satu scene mengulang semua",
+    "Keyframe dilewati tanpa persetujuan",
+    "Brief kabur tanpa tokoh terkunci"
+   ],
+   "modeBrief": "Satu brief jadi produksi terorkestrasi: agen mengusulkan rencana langkah + estimasi biaya/kredit, eksekusi langkah terlihat satu per satu, jeda persetujuan pada keyframe, dan regenerate hanya scene tertentu yang gagal. Pengguna memegang kendali kredit di setiap gerbang.",
+   "narration": {
+    "pov": "dialog tokoh / narator trailer sesuai format, satu suara konsisten per tokoh",
+    "sentence": "dialog maks 2 kalimat per giliran, teks layar maks 6 kata",
+    "tempo": "narasi pemandu tegas berjeda, satu langkah satu kalimat",
+    "triggers": "kata pemicu: satu brief, terlihat, kamu yang setuju"
+   },
+   "safety": "Pola workflow boleh di-ATM, isi/naskah/aset/kreator lain tidak disalin; tokoh dan cerita original. Persetujuan pengguna wajib sebelum kredit render dipakai; draft hemat dulu sebelum final. Dilarang merancang evasi limit/bonus/akun palsu; kredit mengikuti ketentuan penyedia saat generate. Klaim free/unlimited kreator tidak dipakai. Thumbnail/cover dibuat dulu sebelum render, label AI aktif, tanpa janji views/penghasilan.",
+   "stepMenu": [
+    {
+     "step": "1. Satu Brief",
+     "options": [
+      "tujuan + format + durasi",
+      "tokoh/produk terkunci",
+      "thumbnail dulu"
+     ]
+    },
+    {
+     "step": "2. Rencana + Estimasi",
+     "options": [
+      "langkah bernomor terlihat",
+      "estimasi kredit/biaya per langkah",
+      "gerbang persetujuan rencana"
+     ]
+    },
+    {
+     "step": "3. Eksekusi Terlihat",
+     "options": [
+      "log mulai/progres/gagal beralasan tiap langkah",
+      "jeda persetujuan keyframe",
+      "gagal = berhenti beralasan, bukan diam"
+     ]
+    },
+    {
+     "step": "4. Regenerate Parsial",
+     "options": [
+      "hanya scene gagal/kurang yang diulang",
+      "scene lolos tidak disentuh",
+      "rakit + QC + label AI"
+     ]
+    }
+   ],
+   "structure": "thumbnail dulu -> satu brief -> rencana agen + estimasi biaya -> GERBANG PERSETUJUAN rencana -> eksekusi langkah terlihat (log per langkah) -> jeda persetujuan keyframe -> regenerate scene tertentu saja -> rakit + QC + label AI",
+   "version": "2026.12.23.2",
+   "visual": {
+    "style": "storyboard produksi bersih, produk/tokoh terkunci, log langkah terbaca, label AI",
+    "angles": "keyframe produk close-up, wide adegan, insert detail, frame hasil akhir"
+   },
+   "ilmuNiche": "agent-orchestrator | Satu brief jadi rencana + estimasi biaya, eksekusi langkah terlihat, jeda persetujuan keyframe, regenerate scene tertentu saja. Kendali kredit di pengguna.",
+   "kualitas": "Log langkah + gerbang keyframe; gagal beralasan, bukan diam.",
+   "multiAngle": "Keyframe produk/tokoh, wide adegan, insert detail, frame hasil.",
+   "lipSync": "Dialog sesuai naskah tervalidasi; mulut sinkron pada close-up.",
+   "dialogRules": "Dialog dari brief tervalidasi, satu suara per tokoh.",
+   "musicCues": "[MUSIK: sesuai brief] [SFX: per scene]; volume di bawah dialog.",
+   "qcChecklist": [
+    "Rencana + estimasi disetujui sebelum eksekusi",
+    "Log tiap langkah terlihat",
+    "Jeda keyframe benar-benar menunggu persetujuan",
+    "Regenerate hanya scene tertentu",
+    "Kredit tercatat per langkah",
+    "Thumbnail dulu + label AI",
+    "Tanpa evasi limit platform",
+    "Thumbnail/cover jadi sebelum render dan label AI aktif"
+   ]
+  },
+  "shortdramastudio": {
+   "checks": {
+    "items": [
+     "Cerita original lolos guard anti-tiru",
+     "Character sheet terkunci semua scene",
+     "Draft 480p dicek sebelum final",
+     "Dialog multi-suara pas adegan",
+     "Caption sinkron",
+     "Thumbnail dulu + label AI",
+     "Kredit final hanya sesudah persetujuan"
+    ]
+   },
+   "cluster": "cerita",
+   "cta": {
+    "awal": "hook hasil/konflik dulu, tanpa CTA di awal",
+    "tengah": "penanda kemajuan atau cliffhanger tengah",
+    "akhir": "CTA spesifik satu saja + label AI"
+   },
+   "example": {
+    "title": "Pelayan yang Ternyata Pemilik — Episode 1",
+    "narration": "Dina: Kamu cuma pelayan di sini. Bima: Dan mulai hari ini, tempat ini milikku.",
+    "scenes": [
+     "Hook: Bima diremehkan di depan tamu",
+     "Dina mengancam memecat",
+     "Bukti kepemilikan muncul",
+     "Tamu terdiam",
+     "Cliffhanger: Dina ternyata keluarga lama"
+    ],
+    "imagePrompt": "Vertical short drama frame, locked characters in a restaurant, confrontation emotion, karaoke caption space, AI label."
+   },
+   "factual": false,
+   "formatId": "shortdramastudio",
+   "hookFormulas": [
+    "KONFLIK TERBESAR 0-3 detik sebelum perkenalan tokoh.",
+    "IDENTITAS TERSEMBUNYI: tokoh diremehkan ternyata pemilik.",
+    "SATU BUKTI: satu benda mengubah semua tuduhan."
+   ],
+   "label": "Short Drama Studio — Dua Jalur",
+   "mistakes": [
+    "Meniru drama viral adegan per adegan",
+    "Casting berubah di tengah episode",
+    "Langsung final resolusi tinggi tanpa draft",
+    "Autopilot jalan tanpa gerbang kredit",
+    "Tokoh tanpa character sheet"
+   ],
+   "modeBrief": "Drama pendek original dua jalur satu proyek: Studio wizard pemula (naskah, casting, character sheet, rencana episode, draft 480p hemat kredit, final) dan chat autopilot mahir untuk pengguna berpengalaman. Guard originalitas anti-tiru di kedua jalur; thumbnail dulu, persetujuan sebelum kredit final.",
+   "narration": {
+    "pov": "dialog tokoh / narator trailer sesuai format, satu suara konsisten per tokoh",
+    "sentence": "dialog maks 2 kalimat per giliran, teks layar maks 6 kata",
+    "tempo": "dialog cepat berjeda tegang, cliffhanger ditahan",
+    "triggers": "kata pemicu: ternyata, mulai hari ini, satu bukti"
+   },
+   "safety": "Pola workflow boleh di-ATM, isi/naskah/aset/kreator lain tidak disalin; tokoh dan cerita original. Persetujuan pengguna wajib sebelum kredit render dipakai; draft hemat dulu sebelum final. Dilarang merancang evasi limit/bonus/akun palsu; kredit mengikuti ketentuan penyedia saat generate. Klaim free/unlimited kreator tidak dipakai. Thumbnail/cover dibuat dulu sebelum render, label AI aktif, tanpa janji views/penghasilan.",
+   "stepMenu": [
+    {
+     "step": "1. Pilih Jalur",
+     "options": [
+      "wizard pemula langkah terpandu",
+      "chat autopilot mahir satu instruksi",
+      "proyek sama, bisa pindah jalur"
+     ]
+    },
+    {
+     "step": "2. Naskah + Casting",
+     "options": [
+      "cerita original, guard anti-tiru",
+      "casting tokoh + character sheet",
+      "suara per tokoh"
+     ]
+    },
+    {
+     "step": "3. Rencana + Draft 480p",
+     "options": [
+      "rencana episode/scene",
+      "draft hemat kredit",
+      "QC kontinuitas + dialog"
+     ]
+    },
+    {
+     "step": "4. Final",
+     "options": [
+      "gerbang persetujuan + estimasi",
+      "final vertikal + caption karaoke",
+      "label AI + cliffhanger"
+     ]
+    }
+   ],
+   "structure": "thumbnail dulu -> pilih jalur (wizard pemula / chat autopilot mahir) -> naskah original -> casting + character sheet terkunci -> rencana episode/scene -> draft 480p hemat kredit + QC -> GERBANG PERSETUJUAN -> final + caption + label AI",
+   "version": "2026.12.23.2",
+   "visual": {
+    "style": "vertikal 9:16 drama sinematik, tokoh terkunci, caption karaoke, label AI",
+    "angles": "close-up emosi, over-the-shoulder, wide ruangan, reaksi kerumunan"
+   },
+   "ilmuNiche": "short-drama-studio | Dua jalur satu proyek: wizard pemula (naskah-casting-character sheet-rencana-draft 480p-final) + chat autopilot mahir, guard originalitas anti-tiru.",
+   "kualitas": "Draft 480p hemat kredit sebelum final; character sheet terkunci.",
+   "multiAngle": "Close-up emosi, over-the-shoulder, wide ruangan, reaksi kerumunan.",
+   "lipSync": "Dialog multi-suara close-up mulut bergerak sinkron.",
+   "dialogRules": "Satu suara per tokoh, dialog pas adegan/blocking.",
+   "musicCues": "[MUSIK: tegang per scene] [SFX: momen twist]; di bawah dialog.",
+   "qcChecklist": [
+    "Cerita original lolos guard anti-tiru",
+    "Character sheet terkunci semua scene",
+    "Draft 480p dicek sebelum final",
+    "Dialog multi-suara pas adegan",
+    "Caption sinkron",
+    "Thumbnail dulu + label AI",
+    "Kredit final hanya sesudah persetujuan",
+    "Thumbnail/cover jadi sebelum render dan label AI aktif"
+   ]
+  },
+  "cinematicpromptbuilder": {
+   "checks": {
+    "items": [
+     "Kontrol shot/lensa/kamera/cahaya/emosi lengkap",
+     "Referensi kontinuitas terpasang",
+     "A/B varian dibandingkan beralasan",
+     "Checklist realisme tangan/lip-sync/fisika lolos",
+     "Routing model sesuai biaya/kualitas shot",
+     "Persetujuan sebelum kredit",
+     "Label AI aktif"
+    ]
+   },
+   "cluster": "film",
+   "cta": {
+    "awal": "hook hasil/konflik dulu, tanpa CTA di awal",
+    "tengah": "penanda kemajuan atau cliffhanger tengah",
+    "akhir": "CTA spesifik satu saja + label AI"
+   },
+   "example": {
+    "title": "Shot Pasar Fajar — Prompt A/B",
+    "narration": "Satu shot, dua varian. Yang menang yang paling realistis, bukan yang paling mahal.",
+    "scenes": [
+     "Varian A: lensa 35mm tracking",
+     "Varian B: lensa 85mm close-up",
+     "Checklist realisme",
+     "Pemenang dipilih",
+     "Render final + label AI"
+    ],
+    "imagePrompt": "Photoreal cinematic market at dawn, locked vendor character, 35mm tracking shot, golden light, AI label."
+   },
+   "factual": false,
+   "formatId": "cinematicpromptbuilder",
+   "hookFormulas": [
+    "SATU SHOT SEMPURNA: frame terbaik ditunjukkan dulu.",
+    "KONTROL PENUH: lensa dan gerakan kamera dipilih, bukan ditebak.",
+    "A/B JUJUR: dua varian, satu pemenang beralasan."
+   ],
+   "label": "Cinematic Prompt Builder",
+   "mistakes": [
+    "Prompt satu kalimat tanpa kontrol kamera",
+    "Tangan cacat tidak dicek",
+    "Lip-sync meleset dibiarkan",
+    "Model mahal untuk shot sederhana",
+    "Kontinuitas tokoh putus antar shot"
+   ],
+   "modeBrief": "Prompt video sinematik terstruktur: kontrol shot size, lensa, gerakan kamera, cahaya, emosi, dan referensi kontinuitas dirangkai jadi prompt model, A/B varian per shot, checklist realisme (tangan, lip-sync, fisika), dan routing model per shot menurut biaya/kualitas. Persetujuan sebelum kredit.",
+   "narration": {
+    "pov": "dialog tokoh / narator trailer sesuai format, satu suara konsisten per tokoh",
+    "sentence": "dialog maks 2 kalimat per giliran, teks layar maks 6 kata",
+    "tempo": "narasi singkat tegas, fokus visual",
+    "triggers": "kata pemicu: satu shot, dua varian, paling realistis"
+   },
+   "safety": "Pola workflow boleh di-ATM, isi/naskah/aset/kreator lain tidak disalin; tokoh dan cerita original. Persetujuan pengguna wajib sebelum kredit render dipakai; draft hemat dulu sebelum final. Dilarang merancang evasi limit/bonus/akun palsu; kredit mengikuti ketentuan penyedia saat generate. Klaim free/unlimited kreator tidak dipakai. Thumbnail/cover dibuat dulu sebelum render, label AI aktif, tanpa janji views/penghasilan.",
+   "stepMenu": [
+    {
+     "step": "1. Subjek + Referensi",
+     "options": [
+      "tokoh/produk terkunci",
+      "referensi kontinuitas scene sebelum",
+      "thumbnail dulu"
+     ]
+    },
+    {
+     "step": "2. Kontrol Sinematik",
+     "options": [
+      "shot size + lensa",
+      "gerakan kamera",
+      "cahaya + emosi"
+     ]
+    },
+    {
+     "step": "3. Prompt A/B + Realisme",
+     "options": [
+      "dua varian prompt per shot",
+      "checklist tangan/lip-sync/fisika",
+      "pilih pemenang beralasan"
+     ]
+    },
+    {
+     "step": "4. Routing + Render",
+     "options": [
+      "model per shot: hemat vs kualitas",
+      "gerbang persetujuan + estimasi",
+      "QC frame hasil"
+     ]
+    }
+   ],
+   "structure": "thumbnail dulu -> subjek + referensi kontinuitas -> kontrol terstruktur (shot size/lensa/kamera/cahaya/emosi) -> prompt model A/B per shot -> checklist realisme -> routing model biaya/kualitas -> GERBANG PERSETUJUAN kredit -> render + QC frame",
+   "version": "2026.12.23.2",
+   "visual": {
+    "style": "fotoreal sinematik, tokoh terkunci, kontrol lensa/kamera eksplisit, label AI",
+    "angles": "sesuai kontrol: wide/medium/close-up/extreme close-up dengan gerakan terencana"
+   },
+   "ilmuNiche": "cinematic-prompt-builder | Kontrol shot size/lensa/gerakan kamera/cahaya/emosi/referensi kontinuitas jadi prompt model, A/B varian per shot, checklist realisme tangan/lip-sync/fisika, routing model biaya/kualitas.",
+   "kualitas": "A/B per shot + checklist realisme; pemenang beralasan, bukan termahal.",
+   "multiAngle": "Sesuai kontrol shot size dan gerakan kamera terencana.",
+   "lipSync": "Framing mulut terlihat untuk dialog; lip-sync dicek di checklist.",
+   "dialogRules": "Dialog singkat per shot, satu suara konsisten.",
+   "musicCues": "[MUSIK: suasana shot] [SFX: ambience lokasi]; di bawah dialog.",
+   "qcChecklist": [
+    "Kontrol shot/lensa/kamera/cahaya/emosi lengkap",
+    "Referensi kontinuitas terpasang",
+    "A/B varian dibandingkan beralasan",
+    "Checklist realisme tangan/lip-sync/fisika lolos",
+    "Routing model sesuai biaya/kualitas shot",
+    "Persetujuan sebelum kredit",
+    "Label AI aktif",
+    "Thumbnail/cover jadi sebelum render dan label AI aktif"
+   ]
   }
  }
 }
