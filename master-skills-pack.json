@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.23.2",
+ "packVersion": "2026.12.23.3",
  "app": "YAMARU AI STUDIO",
- "count": 289,
+ "count": 290,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -222,12 +222,12 @@
   },
   "ceritarakyat": {
    "formatId": "ceritarakyat",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Cerita Rakyat",
    "cluster": "cerita",
    "factual": false,
    "modeBrief": "penceritaan ulang original cerita rakyat: asal-usul tempat/tokoh, konflik, akhir legenda; sebut ini cerita rakyat bukan sejarah pasti",
-   "structure": "pembuka legenda → tokoh & tempat → konflik → puncak → asal-usul/penutup",
+   "structure": "pembuka legenda → tokoh & tempat → konflik → puncak → asal-usul/penutup → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "KONFLIK DI DETIK PERTAMA KHAS CERITA RAKYAT: mulai langsung dari \"pembuka legenda\" soal penceritaan ulang original cerita rakyat — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "PERTANYAAN NASIB KHAS CERITA RAKYAT: ajukan pertanyaan yang hanya terjawab di \"asal-usul/penutup\" — penonton bertahan karena jawabannya ditahan.",
@@ -250,12 +250,13 @@
     "tengah": "sisipkan ajakan halus \"tonton sampai akhir\" di titik cliffhanger tengah",
     "akhir": "cliffhanger/akhir nyambung judul + ajakan komen: \"menurutmu dia harus bagaimana?\" Penutup wajib menuntaskan \"asal-usul/penutup\" khas Cerita Rakyat."
    },
-   "safety": "Cerita fiksi original; jangan meniru alur/copy karya berhak cipta. Kekerasan digambarkan tanpa detail gore. Label AI wajib (visual+suara AI). | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Cerita fiksi original; jangan meniru alur/copy karya berhak cipta. Kekerasan digambarkan tanpa detail gore. Label AI wajib (visual+suara AI). | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Konflik baru muncul di tengah (hook lemah)",
     "Akhir tidak nyambung judul",
     "Tokoh berubah wajah/pakaian antar-scene",
-    "Struktur Cerita Rakyat tidak diikuti: scene melompat dari \"pembuka legenda\" langsung ke akhir tanpa \"tokoh & tempat\""
+    "Struktur Cerita Rakyat tidak diikuti: scene melompat dari \"pembuka legenda\" langsung ke akhir tanpa \"tokoh & tempat\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Di momen tokoh & tempat, tokoh utama mengambil keputusan yang mengubah segalanya.",
@@ -281,10 +282,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Kedekatan terbangun bertahap (bukan cinta instan tanpa momen)",
      "Pengakuan dibayar pengorbanan/kejujuran",
-     "Penutup hangat tanpa janji berlebihan"
+     "Penutup hangat tanpa janji berlebihan",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "romansa | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera.",
+   "ilmuNiche": "romansa | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23): bila format ini mengangkat tokoh/peristiwa nyata, sejarah, biografi, atau diklaim berdasarkan kisah nyata, gerbang referensi lengkap wajib penuh (jalankan lewat skill referensilengkap / Agen Referensi Lengkap) — bibliografi terverifikasi per sumber (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online), pemetaan sumber→klaim, fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi, atribusi belum terverifikasi dinyatakan apa adanya dan dilarang mengarang detail bibliografi, kitab klasik termasyhur valid bila relevan dengan nomor jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin berisi referensi, file REFERENSI-LENGKAP masuk Paket Scene, dan render/upload DITAHAN (fail-closed) bila referensi belum lengkap. Fiksi murni wajib ditandai fiksi/legenda dan dilarang mengarang referensi seolah-olah nyata.",
    "multiAngle": "Close-up tatapan, two-shot kedekatan, wide momen bersama, insert tangan/benda kenangan.",
    "lipSync": "Generate close-up berbicara dengan prompt 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame (mulut tertutup→terbuka→tertutup), pasang dialog TTS persis di jendela itu; tokoh pendengar mulut diam/reaksi. Standar lolos: mulut bergerak saat suaranya terdengar (bukan fonem per kata — catat jujur). Potong kepala clip bila ada lembar referensi bocor di detik awal. Pengakuan wajib close-up berbicara.",
    "dialogRules": "Dialog lembut maks 12 kata; kalimat pengakuan disimpan untuk klimaks; narator puitis seperlunya.",
@@ -306,7 +311,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Kedekatan terbangun bertahap (bukan cinta instan tanpa momen)",
     "Pengakuan dibayar pengorbanan/kejujuran",
-    "Penutup hangat tanpa janji berlebihan"
+    "Penutup hangat tanpa janji berlebihan",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "fabel": {
@@ -400,12 +409,12 @@
   },
   "legenda": {
    "formatId": "legenda",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Legenda & Mitos",
    "cluster": "cerita",
    "factual": false,
    "modeBrief": "legenda/mitos diceritakan sebagai kisah turun-temurun, tandai sebagai legenda bukan fakta sejarah",
-   "structure": "kisah asal → tokoh legendaris → peristiwa besar → warisan kisah",
+   "structure": "kisah asal → tokoh legendaris → peristiwa besar → warisan kisah → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "KONFLIK DI DETIK PERTAMA KHAS LEGENDA & MITOS: mulai langsung dari \"kisah asal\" soal legenda/mitos diceritakan sebagai kisah turun-temurun — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "PERTANYAAN NASIB KHAS LEGENDA & MITOS: ajukan pertanyaan yang hanya terjawab di \"warisan kisah\" — penonton bertahan karena jawabannya ditahan.",
@@ -428,12 +437,13 @@
     "tengah": "sisipkan ajakan halus \"tonton sampai akhir\" di titik cliffhanger tengah",
     "akhir": "cliffhanger/akhir nyambung judul + ajakan komen: \"menurutmu dia harus bagaimana?\" Penutup wajib menuntaskan \"warisan kisah\" khas Legenda & Mitos."
    },
-   "safety": "Cerita fiksi original; jangan meniru alur/copy karya berhak cipta. Kekerasan digambarkan tanpa detail gore. Label AI wajib (visual+suara AI). | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Cerita fiksi original; jangan meniru alur/copy karya berhak cipta. Kekerasan digambarkan tanpa detail gore. Label AI wajib (visual+suara AI). | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Konflik baru muncul di tengah (hook lemah)",
     "Akhir tidak nyambung judul",
     "Tokoh berubah wajah/pakaian antar-scene",
-    "Struktur Legenda & Mitos tidak diikuti: scene melompat dari \"kisah asal\" langsung ke akhir tanpa \"tokoh legendaris\""
+    "Struktur Legenda & Mitos tidak diikuti: scene melompat dari \"kisah asal\" langsung ke akhir tanpa \"tokoh legendaris\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Di momen tokoh legendaris, tokoh utama mengambil keputusan yang mengubah segalanya.",
@@ -459,10 +469,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Intrik istana punya taruhan takhta/kesetiaan",
      "Silat anggun tari-laga, bukan laga modern",
-     "Romansa lewat kidung/pertemuan, bukan dialog modern"
+     "Romansa lewat kidung/pertemuan, bukan dialog modern",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "kolosal-legenda | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera.",
+   "ilmuNiche": "kolosal-legenda | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23): bila format ini mengangkat tokoh/peristiwa nyata, sejarah, biografi, atau diklaim berdasarkan kisah nyata, gerbang referensi lengkap wajib penuh (jalankan lewat skill referensilengkap / Agen Referensi Lengkap) — bibliografi terverifikasi per sumber (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online), pemetaan sumber→klaim, fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi, atribusi belum terverifikasi dinyatakan apa adanya dan dilarang mengarang detail bibliografi, kitab klasik termasyhur valid bila relevan dengan nomor jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin berisi referensi, file REFERENSI-LENGKAP masuk Paket Scene, dan render/upload DITAHAN (fail-closed) bila referensi belum lengkap. Fiksi murni wajib ditandai fiksi/legenda dan dilarang mengarang referensi seolah-olah nyata.",
    "multiAngle": "Master/wide membuka adegan (lokasi+posisi tokoh) → close-up tokoh berbicara (mulut bergerak) → reaksi lawan bicara (over-shoulder) → wide penutup adegan. Adegan kunci wajib 3 angle; adegan penghubung minimal 2 (wide+close-up). Wide istana, close-up kidung, medium silat tari.",
    "lipSync": "Generate close-up berbicara dengan prompt 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame (mulut tertutup→terbuka→tertutup), pasang dialog TTS persis di jendela itu; tokoh pendengar mulut diam/reaksi. Standar lolos: mulut bergerak saat suaranya terdengar (bukan fonem per kata — catat jujur). Potong kepala clip bila ada lembar referensi bocor di detik awal. Kidung & dialog istana close-up berbicara anggun.",
    "dialogRules": "Bahasa istana halus maks 16 kata/giliran; narator legenda membuka & menutup; kidung = dialog dinyanyikan lembut.",
@@ -484,17 +498,21 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Intrik istana punya taruhan takhta/kesetiaan",
     "Silat anggun tari-laga, bukan laga modern",
-    "Romansa lewat kidung/pertemuan, bukan dialog modern"
+    "Romansa lewat kidung/pertemuan, bukan dialog modern",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "mitologi": {
    "formatId": "mitologi",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Mitologi Dunia",
    "cluster": "cerita",
    "factual": true,
    "modeBrief": "mitologi dunia (Yunani, Nordik, Mesir, Nusantara): dewa/tokoh mitos, kisah asal fenomena; tandai sebagai mitologi",
-   "structure": "tokoh mitos → dunia mitos → konflik → asal fenomena",
+   "structure": "tokoh mitos → dunia mitos → konflik → asal fenomena → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "KONFLIK DI DETIK PERTAMA KHAS MITOLOGI DUNIA: mulai langsung dari \"tokoh mitos\" soal mitologi dunia (Yunani — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "PERTANYAAN NASIB KHAS MITOLOGI DUNIA: ajukan pertanyaan yang hanya terjawab di \"asal fenomena\" — penonton bertahan karena jawabannya ditahan.",
@@ -517,12 +535,13 @@
     "tengah": "sisipkan ajakan halus \"tonton sampai akhir\" di titik cliffhanger tengah",
     "akhir": "cliffhanger/akhir nyambung judul + ajakan komen: \"menurutmu dia harus bagaimana?\" Penutup wajib menuntaskan \"asal fenomena\" khas Mitologi Dunia."
    },
-   "safety": "Cerita fiksi original; jangan meniru alur/copy karya berhak cipta. Kekerasan digambarkan tanpa detail gore. Label AI wajib (visual+suara AI). | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Cerita fiksi original; jangan meniru alur/copy karya berhak cipta. Kekerasan digambarkan tanpa detail gore. Label AI wajib (visual+suara AI). | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Konflik baru muncul di tengah (hook lemah)",
     "Akhir tidak nyambung judul",
     "Tokoh berubah wajah/pakaian antar-scene",
-    "Struktur Mitologi Dunia tidak diikuti: scene melompat dari \"tokoh mitos\" langsung ke akhir tanpa \"dunia mitos\""
+    "Struktur Mitologi Dunia tidak diikuti: scene melompat dari \"tokoh mitos\" langsung ke akhir tanpa \"dunia mitos\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Di momen dunia mitos, tokoh utama mengambil keputusan yang mengubah segalanya.",
@@ -552,10 +571,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Kedekatan terbangun bertahap (bukan cinta instan tanpa momen)",
      "Pengakuan dibayar pengorbanan/kejujuran",
-     "Penutup hangat tanpa janji berlebihan"
+     "Penutup hangat tanpa janji berlebihan",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "romansa | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "romansa | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23): bila format ini mengangkat tokoh/peristiwa nyata, sejarah, biografi, atau diklaim berdasarkan kisah nyata, gerbang referensi lengkap wajib penuh (jalankan lewat skill referensilengkap / Agen Referensi Lengkap) — bibliografi terverifikasi per sumber (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online), pemetaan sumber→klaim, fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi, atribusi belum terverifikasi dinyatakan apa adanya dan dilarang mengarang detail bibliografi, kitab klasik termasyhur valid bila relevan dengan nomor jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin berisi referensi, file REFERENSI-LENGKAP masuk Paket Scene, dan render/upload DITAHAN (fail-closed) bila referensi belum lengkap. Fiksi murni wajib ditandai fiksi/legenda dan dilarang mengarang referensi seolah-olah nyata.",
    "multiAngle": "Close-up tatapan, two-shot kedekatan, wide momen bersama, insert tangan/benda kenangan.",
    "lipSync": "Generate close-up berbicara dengan prompt 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame (mulut tertutup→terbuka→tertutup), pasang dialog TTS persis di jendela itu; tokoh pendengar mulut diam/reaksi. Standar lolos: mulut bergerak saat suaranya terdengar (bukan fonem per kata — catat jujur). Potong kepala clip bila ada lembar referensi bocor di detik awal. Pengakuan wajib close-up berbicara.",
    "dialogRules": "Dialog lembut maks 12 kata; kalimat pengakuan disimpan untuk klimaks; narator puitis seperlunya.",
@@ -577,7 +600,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Kedekatan terbangun bertahap (bukan cinta instan tanpa momen)",
     "Pengakuan dibayar pengorbanan/kejujuran",
-    "Penutup hangat tanpa janji berlebihan"
+    "Penutup hangat tanpa janji berlebihan",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "thriller": {
@@ -1666,12 +1693,12 @@
   },
   "arkeologi": {
    "formatId": "arkeologi",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Arkeologi",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "arkeologi: temuan kuno, cara peneliti menyimpulkan, fakta bersumber",
-   "structure": "temuan → usia & lokasi → arti temuan → misteri tersisa",
+   "structure": "temuan → usia & lokasi → arti temuan → misteri tersisa → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS ARKEOLOGI: mulai langsung dari \"temuan\" soal arkeologi — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS ARKEOLOGI: ajukan pertanyaan yang hanya terjawab di \"misteri tersisa\" — penonton bertahan karena jawabannya ditahan.",
@@ -1694,12 +1721,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"misteri tersisa\" khas Arkeologi."
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur Arkeologi tidak diikuti: scene melompat dari \"temuan\" langsung ke akhir tanpa \"usia & lokasi\""
+    "Struktur Arkeologi tidak diikuti: scene melompat dari \"temuan\" langsung ke akhir tanpa \"usia & lokasi\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Fakta kunci tentang arkeologi ini alasannya lebih sederhana dari yang dibayangkan.",
@@ -1729,10 +1757,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -1754,17 +1786,21 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "penemuan": {
    "formatId": "penemuan",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Penemuan & Inventor",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "penemuan penting: masalah awal, penemu, cara kerja, dampak",
-   "structure": "masalah → penemu → cara kerja → dampak",
+   "structure": "masalah → penemu → cara kerja → dampak → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS PENEMUAN & INVENTOR: mulai langsung dari \"masalah\" soal penemuan penting — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS PENEMUAN & INVENTOR: ajukan pertanyaan yang hanya terjawab di \"dampak\" — penonton bertahan karena jawabannya ditahan.",
@@ -1787,12 +1823,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"dampak\" khas Penemuan & Inventor."
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur Penemuan & Inventor tidak diikuti: scene melompat dari \"masalah\" langsung ke akhir tanpa \"penemu\""
+    "Struktur Penemuan & Inventor tidak diikuti: scene melompat dari \"masalah\" langsung ke akhir tanpa \"penemu\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Fakta kunci tentang penemuan penting ini alasannya lebih sederhana dari yang dibayangkan.",
@@ -1822,10 +1859,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -1847,7 +1888,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "psikologi": {
@@ -2503,12 +2548,12 @@
   },
   "militer": {
    "formatId": "militer",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Sejarah Militer",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "sejarah militer faktual: peristiwa, strategi, tokoh; tanpa glorifikasi kekerasan",
-   "structure": "latar → peristiwa → strategi → dampak sejarah",
+   "structure": "latar → peristiwa → strategi → dampak sejarah → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS SEJARAH MILITER: mulai langsung dari \"latar\" soal sejarah militer faktual — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS SEJARAH MILITER: ajukan pertanyaan yang hanya terjawab di \"dampak sejarah\" — penonton bertahan karena jawabannya ditahan.",
@@ -2531,12 +2576,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"dampak sejarah\" khas Sejarah Militer."
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur Sejarah Militer tidak diikuti: scene melompat dari \"latar\" langsung ke akhir tanpa \"peristiwa\""
+    "Struktur Sejarah Militer tidak diikuti: scene melompat dari \"latar\" langsung ke akhir tanpa \"peristiwa\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Fakta kunci tentang sejarah militer faktual ini alasannya lebih sederhana dari yang dibayangkan.",
@@ -2566,10 +2612,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi",
+   "ilmuNiche": "edukasi | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -2591,7 +2641,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "rekordunia": {
@@ -3988,12 +4042,12 @@
   },
   "profil": {
    "formatId": "profil",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Profil Tokoh/Usaha",
    "cluster": "berita",
    "factual": true,
    "modeBrief": "profil tokoh/usaha: latar, perjalanan, pencapaian bersumber; tanpa klaim karangan",
-   "structure": "tokoh → perjalanan → pencapaian → pelajaran",
+   "structure": "tokoh → perjalanan → pencapaian → pelajaran → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "HEADLINE TARUHAN KHAS PROFIL TOKOH/USAHA: mulai langsung dari \"tokoh\" soal profil tokoh/usaha — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "ANGKA+AKIBAT KHAS PROFIL TOKOH/USAHA: ajukan pertanyaan yang hanya terjawab di \"pelajaran\" — penonton bertahan karena jawabannya ditahan.",
@@ -4016,12 +4070,13 @@
     "tengah": "ajakan \"simak sampai akhir, ada kabar penting terakhir\"",
     "akhir": "ajakan komen + sebut sumber resmi untuk cek ulang Penutup wajib menuntaskan \"pelajaran\" khas Profil Tokoh/Usaha."
    },
-   "safety": "Fakta HANYA dari riset bersumber; angka korban/peristiwa disebut sebagai kisaran laporan media bila beragam. Dilarang mengarang peristiwa/nama/angka. Label AI wajib (termasuk suara AI). | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Fakta HANYA dari riset bersumber; angka korban/peristiwa disebut sebagai kisaran laporan media bila beragam. Dilarang mengarang peristiwa/nama/angka. Label AI wajib (termasuk suara AI). | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Menambah fakta di luar riset",
     "Clickbait tidak sesuai isi",
     "Tidak menyebut sumber di penutup",
-    "Struktur Profil Tokoh/Usaha tidak diikuti: scene melompat dari \"tokoh\" langsung ke akhir tanpa \"perjalanan\""
+    "Struktur Profil Tokoh/Usaha tidak diikuti: scene melompat dari \"tokoh\" langsung ke akhir tanpa \"perjalanan\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Fakta berikutnya soal profil tokoh/usaha dikonfirmasi sumber resmi dan berdampak langsung.",
@@ -4051,10 +4106,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "6-10 fakta bersumber dengan tingkat keyakinan",
      "Tanggal/angka persis sumber (pelajaran koreksi GLEAM-X: teramati 2018, terbit 2022)",
-     "Tidak ada klaim jaminan akurat; ajakan cek sumber ada"
+     "Tidak ada klaim jaminan akurat; ajakan cek sumber ada",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "berita-faktual",
+   "ilmuNiche": "berita-faktual | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, b-roll lokasi/data, close-up dokumen/grafik, wide konteks.",
    "lipSync": "Presenter close-up berbicara untuk pembuka & penutup.",
    "dialogRules": "Narator presenter jelas; kutipan narasumber ditandai; tiap klaim menempel fakta riset (tidak ada fakta dari ingatan model).",
@@ -4076,7 +4135,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "6-10 fakta bersumber dengan tingkat keyakinan",
     "Tanggal/angka persis sumber (pelajaran koreksi GLEAM-X: teramati 2018, terbit 2022)",
-    "Tidak ada klaim jaminan akurat; ajakan cek sumber ada"
+    "Tidak ada klaim jaminan akurat; ajakan cek sumber ada",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "voxpop": {
@@ -14458,12 +14521,12 @@
   },
   "dokumenter": {
    "formatId": "dokumenter",
-   "version": "2026.12.23.1",
+   "version": "2026.12.23.3",
    "label": "Dokumenter AI — Documentary Forge",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "Documentary Forge original Yamaru: hook hasil dulu, intake terpandu (bahasa, topik, durasi, rasio), riset fakta bersumber (6-10, min 3 atau berhenti), naskah scene, manifest aset berlisensi, voice over per chunk (Google AI Studio / jalur Yamaru), satu prompt eksekusi ke Gemini (upload aset + video referensi hanya untuk gaya/struktur, isi tidak disalin), musik Lyria/Gemini + SFX, assembly spec, QA proof playback, publishing pack + label AI. Pola di-ATM dari tontonan penuh Kreator Pintar W3SRuDIt-Ps (12:23); skill file/naskah kreator tidak disalin. Klaim musik bebas hak cipta TIDAK terverifikasi — cek ketentuan penyedia saat generate.",
-   "structure": "thumbnail/cover + hook hasil dulu -> intake terpandu (bahasa/topik/durasi/rasio) -> pertanyaan besar -> fakta bersumber per scene -> manifest aset berlisensi -> VO chunk -> satu prompt eksekusi Gemini + musik Lyria/SFX -> assembly -> QA proof playback -> publishing pack (judul/deskripsi sumber/label AI)",
+   "structure": "thumbnail/cover + hook hasil dulu -> intake terpandu (bahasa/topik/durasi/rasio) -> pertanyaan besar -> fakta bersumber per scene -> manifest aset berlisensi -> VO chunk -> satu prompt eksekusi Gemini + musik Lyria/SFX -> assembly -> QA proof playback -> publishing pack (judul/deskripsi sumber/label AI) → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "PERTANYAAN BESAR: 'Kenapa [topik] hanya ada di [tempat]?' — pertanyaan dijawab bertahap, jawaban penuh di penutup.",
     "SEANEH APA: 'Seaneh apa [topik]?' + satu fakta paling mengejutkan di kalimat pertama.",
@@ -14487,13 +14550,14 @@
     "awal": "tanpa CTA di awal, pertanyaan besar sebagai hook; thumbnail/cover dibuat dulu sebelum render",
     "tengah": "penanda kemajuan ('dan itu belum yang paling aneh') di titik tengah"
    },
-   "safety": "Format faktual wajib riset bersumber: 6-10 fakta dari sumber yang disebut namanya (lembaga/jurnal/media resmi), kurang dari 3 fakta bersumber = berhenti fail-closed, jangan render. Setiap angka/tahun/status wajib cocok sumbernya; pengguna wajib cek sumber sebelum upload. Visual dan suara AI wajib label AI; visual ilustrasi disebut ilustrasi, bukan rekaman asli. Alur produksi boleh di-ATM, isi/naskah/aset channel lain tidak disalin. Tanpa janji views/penghasilan/viral. Musik Lyria/Gemini tidak diklaim bebas hak cipta (tidak terverifikasi): pengguna wajib cek ketentuan lisensi penyedia saat generate dan menyimpan buktinya di manifest aset. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "safety": "Format faktual wajib riset bersumber: 6-10 fakta dari sumber yang disebut namanya (lembaga/jurnal/media resmi), kurang dari 3 fakta bersumber = berhenti fail-closed, jangan render. Setiap angka/tahun/status wajib cocok sumbernya; pengguna wajib cek sumber sebelum upload. Visual dan suara AI wajib label AI; visual ilustrasi disebut ilustrasi, bukan rekaman asli. Alur produksi boleh di-ATM, isi/naskah/aset channel lain tidak disalin. Tanpa janji views/penghasilan/viral. Musik Lyria/Gemini tidak diklaim bebas hak cipta (tidak terverifikasi): pengguna wajib cek ketentuan lisensi penyedia saat generate dan menyimpan buktinya di manifest aset. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Render tanpa riset bersumber (angka karangan)",
     "Thumbnail dibuat sesudah video (melanggar aturan thumbnail dulu)",
     "Visual AI diklaim rekaman asli tanpa label AI",
     "Narasi terlalu cepat tanpa jeda napas antar fakta",
-    "Sumber tidak dicantumkan di deskripsi/caption penutup"
+    "Sumber tidak dicantumkan di deskripsi/caption penutup",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "imagePrompt": "Vertical 9:16 photorealistic illustration, a huge Komodo dragon walking across dry savanna on Komodo Island at golden hour, lontar palm trees and blue sea behind, slow push-in camera feel, subject fills 60% of frame, no text, no watermark. AI illustration, not real footage.",
@@ -14513,7 +14577,11 @@
      "Label AI tampil, visual disebut ilustrasi AI",
      "Sumber tercantum di caption penutup + deskripsi",
      "Tidak ada klaim views/penghasilan",
-     "Isi/naskah/aset original, bukan salinan channel sumber"
+     "Isi/naskah/aset original, bukan salinan channel sumber",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ],
     "label": "Dokumenter AI",
     "minScenes": 6,
@@ -14522,7 +14590,7 @@
      "label AI"
     ]
    },
-   "ilmuNiche": "dokumenter-forge | Intake terpandu (bahasa/topik/durasi/rasio), riset bersumber fail-closed (ideal 6-10 fakta, <3 fakta berhenti), naskah per scene, manifest aset berlisensi, VO per chunk, satu prompt eksekusi, assembly spec, QA proof playback, publishing pack berisi daftar sumber + label AI. Thumbnail dulu; klaim musik bebas hak cipta wajib diverifikasi lisensinya, jangan ditelan mentah.",
+   "ilmuNiche": "dokumenter-forge | Intake terpandu (bahasa/topik/durasi/rasio), riset bersumber fail-closed (ideal 6-10 fakta, <3 fakta berhenti), naskah per scene, manifest aset berlisensi, VO per chunk, satu prompt eksekusi, assembly spec, QA proof playback, publishing pack berisi daftar sumber + label AI. Thumbnail dulu; klaim musik bebas hak cipta wajib diverifikasi lisensinya, jangan ditelan mentah. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Establishing wide lokasi, medium subjek, close-up detail bukti, peta/grafik pendukung fakta; visual dicek pas dengan narasi tiap scene.",
    "lipSync": "Narator dokumenter santai berjeda; subtitle karaoke sinkron; caption sumber tampil pada fakta kunci.",
    "dialogRules": "Satu narator; fakta disebut bersama sumbernya; pisahkan fakta terverifikasi dari dugaan/legenda secara eksplisit.",
@@ -14533,7 +14601,11 @@
     "Subtitle karaoke sinkron, tidak tertutup UI Shorts",
     "Durasi Shorts 60-90 detik (di bawah batas 3 menit)",
     "Loudness sekitar -14 LUFS",
-    "Transisi antar scene tidak mengganggu fakta"
+    "Transisi antar scene tidak mengganggu fakta",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ],
    "stepMenu": [
     {
@@ -14592,6 +14664,15 @@
       "proof playback penuh sebelum upload",
       "cek fakta vs sumber, label AI, subtitle",
       "judul/deskripsi berisi sumber + hashtag"
+     ]
+    },
+    {
+     "step": "8. Gerbang Referensi Lengkap",
+     "options": [
+      "bibliografi terverifikasi: penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses",
+      "pemetaan sumber→klaim; fakta vs legenda/tradisi dibedakan; atribusi belum terverifikasi dinyatakan",
+      "layar referensi penutup (boleh 2 layar) + deskripsi upload siap salin + file REFERENSI-LENGKAP di Paket Scene",
+      "render/upload ditahan bila referensi belum lengkap (fail-closed)"
      ]
     }
    ],
@@ -16243,12 +16324,12 @@
   },
   "sejarah": {
    "formatId": "sejarah",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Sejarah",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "sejarah: hook peristiwa, kronologi, tokoh kunci, dampak sampai hari ini; hanya fakta riset",
-   "structure": "latar → peristiwa → tokoh → dampak",
+   "structure": "latar → peristiwa → tokoh → dampak → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS SEJARAH: mulai langsung dari \"latar\" soal sejarah — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS SEJARAH: ajukan pertanyaan yang hanya terjawab di \"dampak\" — penonton bertahan karena jawabannya ditahan.",
@@ -16271,12 +16352,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"dampak\" khas Sejarah."
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. Catatan khusus format ini: hanya fakta riset | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. Catatan khusus format ini: hanya fakta riset | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur Sejarah tidak diikuti: scene melompat dari \"latar\" langsung ke akhir tanpa \"peristiwa\""
+    "Struktur Sejarah tidak diikuti: scene melompat dari \"latar\" langsung ke akhir tanpa \"peristiwa\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Ratusan tahun lalu, keputusan satu tokoh mengubah arah peristiwa besar berikutnya.",
@@ -16306,10 +16388,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -16331,7 +16417,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "sains": {
@@ -16615,12 +16705,12 @@
   },
   "truecrime": {
    "formatId": "truecrime",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "True Crime",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "true crime: hook kasus, kronologi dari riset, status hukum terakhir, penutup hormat pada korban; tanpa detail sadis berlebihan",
-   "structure": "kasus faktual → kronologi → penyelidikan → status kasus",
+   "structure": "kasus faktual → kronologi → penyelidikan → status kasus → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS TRUE CRIME: mulai langsung dari \"kasus faktual\" soal true crime — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS TRUE CRIME: ajukan pertanyaan yang hanya terjawab di \"status kasus\" — penonton bertahan karena jawabannya ditahan.",
@@ -16643,12 +16733,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"status kasus\" khas True Crime."
    },
-   "safety": "Hanya kasus faktual dari riset bersumber; hormati korban & keluarga; dilarang menuduh orang yang belum terbukti; status hukum disebut apa adanya. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Hanya kasus faktual dari riset bersumber; hormati korban & keluarga; dilarang menuduh orang yang belum terbukti; status hukum disebut apa adanya. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur True Crime tidak diikuti: scene melompat dari \"kasus faktual\" langsung ke akhir tanpa \"kronologi\""
+    "Struktur True Crime tidak diikuti: scene melompat dari \"kasus faktual\" langsung ke akhir tanpa \"kronologi\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Kronologinya bermula pada malam kejadian, menurut catatan resmi penyelidikan.",
@@ -16678,10 +16769,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -16703,17 +16798,21 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "biografi": {
    "formatId": "biografi",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Biografi",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "biografi tokoh: hook pencapaian, perjuangan, titik balik, warisan; hanya fakta riset",
-   "structure": "tokoh → perjalanan hidup → pencapaian → warisan",
+   "structure": "tokoh → perjalanan hidup → pencapaian → warisan → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS BIOGRAFI: mulai langsung dari \"tokoh\" soal biografi tokoh — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS BIOGRAFI: ajukan pertanyaan yang hanya terjawab di \"warisan\" — penonton bertahan karena jawabannya ditahan.",
@@ -16736,12 +16835,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"warisan\" khas Biografi."
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. Catatan khusus format ini: hanya fakta riset | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. Catatan khusus format ini: hanya fakta riset | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur Biografi tidak diikuti: scene melompat dari \"tokoh\" langsung ke akhir tanpa \"perjalanan hidup\""
+    "Struktur Biografi tidak diikuti: scene melompat dari \"tokoh\" langsung ke akhir tanpa \"perjalanan hidup\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Fakta kunci tentang biografi tokoh ini alasannya lebih sederhana dari yang dibayangkan.",
@@ -16771,10 +16871,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -16796,17 +16900,21 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "budaya": {
    "formatId": "budaya",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Budaya",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "budaya & tradisi: hook keunikan, asal-usul dari riset, makna, cara menghormatinya",
-   "structure": "tradisi → asal-usul → makna → pelestarian",
+   "structure": "tradisi → asal-usul → makna → pelestarian → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ANGKA MENGEJUTKAN KHAS BUDAYA: mulai langsung dari \"tradisi\" soal budaya & tradisi — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
     "MITOS VS FAKTA KHAS BUDAYA: ajukan pertanyaan yang hanya terjawab di \"pelestarian\" — penonton bertahan karena jawabannya ditahan.",
@@ -16829,12 +16937,13 @@
     "tengah": "ajakan \"fakta berikutnya lebih gila\"",
     "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"pelestarian\" khas Budaya."
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Fakta tanpa sumber",
     "Satu scene menumpuk banyak fakta",
     "Perbandingan skala karangan",
-    "Struktur Budaya tidak diikuti: scene melompat dari \"tradisi\" langsung ke akhir tanpa \"asal-usul\""
+    "Struktur Budaya tidak diikuti: scene melompat dari \"tradisi\" langsung ke akhir tanpa \"asal-usul\"",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Fakta kunci tentang budaya & tradisi ini alasannya lebih sederhana dari yang dibayangkan.",
@@ -16864,10 +16973,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Satu konsep per scene",
      "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "Ringkasan 3 poin di akhir",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "edukasi",
+   "ilmuNiche": "edukasi | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
    "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
    "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
@@ -16889,7 +17002,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Satu konsep per scene",
     "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
+    "Ringkasan 3 poin di akhir",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "religi": {
@@ -20360,12 +20477,12 @@
   },
   "filmsejarahfilm": {
    "formatId": "filmsejarahfilm",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Film Sejarah / Biopik",
    "cluster": "film",
    "factual": false,
    "modeBrief": "film sejarah & biopik fiksi-terinspirasi: tokoh besar, era lampau, perjuangan, warisan (fakta hanya bila bersumber)",
-   "structure": "era & tokoh muda → panggilan perjuangan → rintangan besar → pengorbanan → titik balik sejarah → warisan tokoh → penutup reflektif",
+   "structure": "era & tokoh muda → panggilan perjuangan → rintangan besar → pengorbanan → titik balik sejarah → warisan tokoh → penutup reflektif → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "PADA MASANYA: satu orang mengubah arah sejarah.",
     "PERJUANGAN: harga kemerdekaan dibayar pengorbanan.",
@@ -20388,11 +20505,12 @@
     "tengah": "sisipkan pertanyaan retensi di tengah klimaks (siapa menang?)",
     "akhir": "CTA subscribe/follow + janji episode/Part berikutnya"
    },
-   "safety": "Fakta sejarah wajib bersumber (riset); tokoh fiksi-terinspirasi diberi label; label AI. EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. sesuai era: [SFX: dentang pedang]/[SFX: sorak penonton]. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Fakta sejarah wajib bersumber (riset); tokoh fiksi-terinspirasi diberi label; label AI. EFEK SUARA WAJIB per momen laga/aksi: tandai di naskah dengan [SFX: pukulan], [SFX: tendangan], [SFX: whoosh ayunan], [SFX: dentang pedang], [SFX: desing panah], [SFX: letusan], [SFX: sorak penonton], [SFX: langkah kejar] tepat pada detik aksinya. Tanpa SFX, adegan laga terasa mati. sesuai era: [SFX: dentang pedang]/[SFX: sorak penonton]. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "fakta sejarah karangan",
     "era campur aduk",
-    "tokoh tanpa pengorbanan"
+    "tokoh tanpa pengorbanan",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "TOKOH: \"Sejarah akan mencatat hari ini.\" [SFX: sorak penonton]",
@@ -20418,10 +20536,14 @@
      "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
      "Blocking kejar benar (dikejar di depan)",
      "Ancaman sebelum pertarungan, bukan saat lawan sudah jatuh",
-     "Jurus penentu slow-mo + SFX kena sinkron"
+     "Jurus penentu slow-mo + SFX kena sinkron",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "film-action | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera.",
+   "ilmuNiche": "film-action | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23): bila format ini mengangkat tokoh/peristiwa nyata, sejarah, biografi, atau diklaim berdasarkan kisah nyata, gerbang referensi lengkap wajib penuh (jalankan lewat skill referensilengkap / Agen Referensi Lengkap) — bibliografi terverifikasi per sumber (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online), pemetaan sumber→klaim, fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi, atribusi belum terverifikasi dinyatakan apa adanya dan dilarang mengarang detail bibliografi, kitab klasik termasyhur valid bila relevan dengan nomor jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin berisi referensi, file REFERENSI-LENGKAP masuk Paket Scene, dan render/upload DITAHAN (fail-closed) bila referensi belum lengkap. Fiksi murni wajib ditandai fiksi/legenda dan dilarang mengarang referensi seolah-olah nyata.",
    "multiAngle": "Master/wide membuka adegan (lokasi+posisi tokoh) → close-up tokoh berbicara (mulut bergerak) → reaksi lawan bicara (over-shoulder) → wide penutup adegan. Adegan kunci wajib 3 angle; adegan penghubung minimal 2 (wide+close-up). Laga wajib 5 angle: master tangkisan, punch-in close-up slow-mo, wide sapuan, kick slow-mo, jatuh. Punch-in/slow-mo editing sah bila kuota video habis.",
    "lipSync": "Generate close-up berbicara dengan prompt 'speaking with mouth moving naturally in sync with speech'; ukur jendela bicara dari frame (mulut tertutup→terbuka→tertutup), pasang dialog TTS persis di jendela itu; tokoh pendengar mulut diam/reaksi. Standar lolos: mulut bergerak saat suaranya terdengar (bukan fonem per kata — catat jujur). Potong kepala clip bila ada lembar referensi bocor di detik awal. Ancaman, permohonan, tantangan, penutup hangat = 4 close-up berbicara wajib.",
    "dialogRules": "Maks 14 kata/giliran; ancaman di close-up sebelum laga; kalimat jurus di momen kena; ejekan boleh off-screen di atas close-up duel.",
@@ -20443,7 +20565,11 @@
     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
     "Blocking kejar benar (dikejar di depan)",
     "Ancaman sebelum pertarungan, bukan saat lawan sudah jatuh",
-    "Jurus penentu slow-mo + SFX kena sinkron"
+    "Jurus penentu slow-mo + SFX kena sinkron",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ]
   },
   "sinemaindonesia": {
@@ -23252,12 +23378,12 @@
   },
   "studioceritarakyat": {
    "formatId": "studioceritarakyat",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Studio Cerita Rakyat",
    "cluster": "cerita",
    "factual": false,
    "modeBrief": "cerita rakyat Indonesia: inti cerita asli dijaga, detail budaya Indonesia ditampilkan, pesan moral ditutup jelas",
-   "structure": "pembuka zaman dahulu → tokoh & kampung → ujian/konflik → akibat perbuatan → pesan moral",
+   "structure": "pembuka zaman dahulu → tokoh & kampung → ujian/konflik → akibat perbuatan → pesan moral → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "ZAMAN DAHULU: buka dengan kampung dan tokoh yang langsung menghadapi ujian.",
     "LARANGAN: satu larangan adat yang dilanggar tokoh — akibatnya ditahan.",
@@ -23280,12 +23406,13 @@
     "tengah": "ajakan halus \"dengarkan akibatnya\" sebelum ujian memuncak",
     "akhir": "pesan moral + ajakan komen: \"hikmah apa yang kamu dapat?\""
    },
-   "safety": "Cerita rakyat adalah warisan budaya: jaga inti cerita, tulis ulang dengan bahasa sendiri, jangan menjiplak teks buku tertentu. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Cerita rakyat adalah warisan budaya: jaga inti cerita, tulis ulang dengan bahasa sendiri, jangan menjiplak teks buku tertentu. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Inti cerita asli berubah tanpa sadar",
     "Detail budaya Indonesia tidak terlihat (terasa generik)",
     "Pesan moral tidak ditutup jelas",
-    "Tokoh berubah pakaian adat antar-scene"
+    "Tokoh berubah pakaian adat antar-scene",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Zaman dahulu di kaki gunung itu, hiduplah seorang pemuda yang berjanji tak akan melanggar larangan leluhur.",
@@ -23310,10 +23437,14 @@
      "Inti cerita asli tertulis ringkas sebelum naskah (tokoh, ujian, akibat, moral)",
      "Detail budaya Indonesia sesuai daerah cerita dipilih eksplisit",
      "Pesan moral dirumuskan satu kalimat untuk penutup",
-     "Bahasa ditulis ulang sendiri, bukan menyalin teks sumber"
+     "Bahasa ditulis ulang sendiri, bukan menyalin teks sumber",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "studio-cerita-rakyat: inti cerita asli adalah janji ke penonton; detail budaya Indonesia dan pesan moral adalah pembedanya. | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera.",
+   "ilmuNiche": "studio-cerita-rakyat: inti cerita asli adalah janji ke penonton; detail budaya Indonesia dan pesan moral adalah pembedanya. | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23): bila format ini mengangkat tokoh/peristiwa nyata, sejarah, biografi, atau diklaim berdasarkan kisah nyata, gerbang referensi lengkap wajib penuh (jalankan lewat skill referensilengkap / Agen Referensi Lengkap) — bibliografi terverifikasi per sumber (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online), pemetaan sumber→klaim, fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi, atribusi belum terverifikasi dinyatakan apa adanya dan dilarang mengarang detail bibliografi, kitab klasik termasyhur valid bila relevan dengan nomor jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin berisi referensi, file REFERENSI-LENGKAP masuk Paket Scene, dan render/upload DITAHAN (fail-closed) bila referensi belum lengkap. Fiksi murni wajib ditandai fiksi/legenda dan dilarang mengarang referensi seolah-olah nyata.",
    "multiAngle": "Wide kampung & alam membuka → medium tokoh menghadapi ujian → close-up akibat → wide penutup moral.",
    "lipSync": "Pendongeng narator utama; tokoh berdialog singkat di momen ujian dengan mulut bergerak sinkron.",
    "dialogRules": "Maks 16 kata/giliran; bahasa sopan khas dongeng, sisipkan ungkapan daerah secukupnya.",
@@ -23334,7 +23465,11 @@
     "Inti cerita asli terjaga dari awal sampai akhir",
     "Detail adat/alam Indonesia terbaca di visual",
     "Pesan moral terasa dari akibat perbuatan, bukan ceramah",
-    "Tokoh & pakaian adat konsisten semua scene"
+    "Tokoh & pakaian adat konsisten semua scene",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ],
    "stepMenu": [
     {
@@ -23402,6 +23537,16 @@
       "Render semua scene",
       "Render ulang scene bermasalah saja",
       "Perketat Larangan lalu render ulang"
+     ]
+    },
+    {
+     "step": 7,
+     "title": "Gerbang Referensi Lengkap",
+     "instruction": "Sebelum render: susun bibliografi terverifikasi (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses sumber online), petakan sumber→klaim, bedakan fakta dari legenda/tradisi, nyatakan atribusi yang belum terverifikasi, siapkan layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP untuk Paket Scene. Render/upload ditahan bila belum lengkap.",
+     "options": [
+      "Referensi lengkap — lanjut render",
+      "Referensi belum lengkap — tahan render, lengkapi dulu",
+      "Klaim diturunkan jadi umum tanpa detail spesifik"
      ]
     }
    ]
@@ -24987,12 +25132,12 @@
   },
   "studiodokumenter": {
    "formatId": "studiodokumenter",
-   "version": "2026.12.20.2",
+   "version": "2026.12.23.3",
    "label": "Studio Dokumenter Sejarah",
    "cluster": "fakta",
    "factual": true,
    "modeBrief": "dokumenter sejarah: topik + era dipilih angka, inti sejarah akurat dari riset bersumber, kronologi jelas",
-   "structure": "pembuka era & pertanyaan → latar sejarah → peristiwa kunci berurutan → titik balik → warisan & penutup",
+   "structure": "pembuka era & pertanyaan → latar sejarah → peristiwa kunci berurutan → titik balik → warisan & penutup → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "PERTANYAAN ERA: pertanyaan sejarah yang jawabannya mengubah cara penonton melihat masa kini.",
     "MOMEN PENENTU: satu momen yang menentukan arah sejarah, dibuka duluan.",
@@ -25015,12 +25160,13 @@
     "tengah": "ajakan halus \"ikuti titik baliknya\" sebelum peristiwa kunci",
     "akhir": "warisan sejarah + ajakan komen: \"peristiwa mana yang paling menentukan?\" + ingatkan cek sumber"
    },
-   "safety": "Semua tanggal, nama, dan peristiwa dari riset bersumber. Dilarang dramatisasi yang mengubah fakta. Label AI wajib (visual rekonstruksi AI). | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. RISET BERSUMBER FAIL-CLOSED: sebelum naskah, kumpulkan 6-10 fakta dari sumber tepercaya, tiap fakta diberi tingkat keyakinan (tinggi/sedang/rendah) dan dicatat sumbernya. Naskah HANYA memakai fakta hasil riset itu. Bila kurang dari 3 fakta lolos saringan, video BERHENTI dengan alasan jelas — dilarang mengarang angka, nama, atau tanggal. Tidak ada klaim jaminan akurat: pengguna wajib cek sumber sebelum upload. Label AI wajib.",
+   "safety": "Semua tanggal, nama, dan peristiwa dari riset bersumber. Dilarang dramatisasi yang mengubah fakta. Label AI wajib (visual rekonstruksi AI). | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja. RISET BERSUMBER FAIL-CLOSED: sebelum naskah, kumpulkan 6-10 fakta dari sumber tepercaya, tiap fakta diberi tingkat keyakinan (tinggi/sedang/rendah) dan dicatat sumbernya. Naskah HANYA memakai fakta hasil riset itu. Bila kurang dari 3 fakta lolos saringan, video BERHENTI dengan alasan jelas — dilarang mengarang angka, nama, atau tanggal. Tidak ada klaim jaminan akurat: pengguna wajib cek sumber sebelum upload. Label AI wajib. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Kronologi melompat tanpa penanda tahun",
     "Visual anakronisme (benda modern di era lama)",
     "Inti sejarah berubah karena dramatisasi",
-    "Sumber tidak dicatat untuk dicek"
+    "Sumber tidak dicatat untuk dicek",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "narration": "Tahun 1945, di sebuah rumah sederhana di Jakarta, keputusan yang mengubah nasib bangsa diambil dalam semalam.",
@@ -25049,10 +25195,14 @@
      "Topik + era STEP 3 dikunci; garis waktu peristiwa tertulis urut",
      "Inti sejarah dari riset bersumber, dramatisasi tidak mengubah fakta",
      "Penanda tahun direncanakan di tiap transisi kronologi",
-     "Visual era bebas anakronisme (pakaian, bangunan, benda sesuai zaman)"
+     "Visual era bebas anakronisme (pakaian, bangunan, benda sesuai zaman)",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "studio-dokumenter-sejarah: inti sejarah akurat dan kronologi jelas adalah kontrak dokumenter dengan penonton; visual era mendukung, bukan menggantikan fakta. | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
+   "ilmuNiche": "studio-dokumenter-sejarah: inti sejarah akurat dan kronologi jelas adalah kontrak dokumenter dengan penonton; visual era mendukung, bukan menggantikan fakta. | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Wide era & tempat → medium peristiwa → close-up artefak/tokoh → peta/garis waktu penutup segmen.",
    "lipSync": "Narator dokumenter utama; tokoh sejarah berdialog hanya rekonstruksi singkat berlabel, utamakan narasi.",
    "dialogRules": "Narasi maks 20 kata/giliran; kutipan tokoh hanya dari sumber riset, bukan karangan.",
@@ -25073,7 +25223,11 @@
     "Kronologi mudah diikuti penonton awam",
     "Tahun/nama terbaca dan sesuai riset",
     "Tidak ada benda modern menyusup di era lama",
-    "Warisan sejarah ditutup jelas ke masa kini"
+    "Warisan sejarah ditutup jelas ke masa kini",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ],
    "stepMenu": [
     {
@@ -25141,6 +25295,16 @@
       "Render semua scene",
       "Render ulang scene bermasalah saja",
       "Perketat Larangan lalu render ulang"
+     ]
+    },
+    {
+     "step": 7,
+     "title": "Gerbang Referensi Lengkap",
+     "instruction": "Sebelum render: susun bibliografi terverifikasi (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses sumber online), petakan sumber→klaim, bedakan fakta dari legenda/tradisi, nyatakan atribusi yang belum terverifikasi, siapkan layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP untuk Paket Scene. Render/upload ditahan bila belum lengkap.",
+     "options": [
+      "Referensi lengkap — lanjut render",
+      "Referensi belum lengkap — tahan render, lengkapi dulu",
+      "Klaim diturunkan jadi umum tanpa detail spesifik"
      ]
     }
    ]
@@ -26214,7 +26378,8 @@
     "durasi": "Total durasi VO terukur ±10% dari target; cliffhanger tiap episode ada; payoff tabu terbayar di episode akhir.",
     "intake": "Niche, durasi, episode, host, rasio, subtitle terkunci tertulis sebelum produksi.",
     "konsistensi": "Wajah/pakaian tokoh + host sama di thumbnail, character sheet, dan semua episode (cek visual per episode).",
-    "manifest": "Jumlah aset di folder = jumlah baris manifest; tidak ada nama file di luar pola deterministik."
+    "manifest": "Jumlah aset di folder = jumlah baris manifest; tidak ada nama file di luar pola deterministik.",
+    "referensiLengkap": "Varian sejarah naratif/biografi/dokumenter/tokoh nyata: bibliografi terverifikasi + pemetaan sumber→klaim + layar referensi penutup (boleh 2 layar) + deskripsi upload siap salin + file REFERENSI-LENGKAP di Paket Scene; render/upload ditahan bila belum lengkap (fail-closed). Fiksi murni ditandai fiksi, referensi tidak dikarang."
    },
    "cluster": "cerita",
    "cta": {
@@ -26236,7 +26401,7 @@
     "CLIFFHANGER EPISODE: tiap episode ditutup pertanyaan baru yang hanya dijawab episode berikutnya; episode terakhir menutup semua pertanyaan utama + satu gema kecil untuk seri berikut.",
     "HOST RITUAL: host tetap membuka dengan kalimat ritual sama tiap video (identitas channel) lalu menyerahkan ke narasi; host muncul lagi di transisi episode dan penutup."
    ],
-   "ilmuNiche": "Longform storytelling menang di retensi, bukan klik sesaat: struktur 9 episode dengan cliffhanger menjaga watch-time; host tetap membangun kebiasaan kembali (channel faceless murni sulit dibedakan). Ekonomi produksi: gambar batch jauh lebih murah daripada video bergerak per scene (kredit video terbatas, mis. ±3 klip host/hari pada kuota gratis Flow), jadi rasio 65/35 menaruh gerak hanya di momen penting (hook, twist, payoff). Batas platform adalah bagian dari desain: briefing dipecah ≤24 gambar, VO per episode satu generate (episode ±9 menit terbukti satu run), token/kuota habis → jeda dan lanjut dari manifest, bukan ulang dari nol. Manifest deterministik adalah tulang punggung auto-edit: agen perakit membaca urutan dari nama file, bukan menebak. Varian: horor (tabu+eskalasi), misteri (petunjuk+red herring adil), folklor (asal-usul+pesan), sejarah naratif (fakta bersumber+dramatisasi ditandai), pengantar tidur (tempo lambat, tanpa jumpscare, akhir menenangkan). Thumbnail longform: satu objek kunci + maks 4 kata + wajah/ekspresi host bila ada; terbaca seukuran kuku walau video 1 jam. Monetisasi jujur: label AI, lapisan kreatif manusia nyata, tanpa produksi massal identik — tiap seri bible dan twist berbeda.",
+   "ilmuNiche": "Longform storytelling menang di retensi, bukan klik sesaat: struktur 9 episode dengan cliffhanger menjaga watch-time; host tetap membangun kebiasaan kembali (channel faceless murni sulit dibedakan). Ekonomi produksi: gambar batch jauh lebih murah daripada video bergerak per scene (kredit video terbatas, mis. ±3 klip host/hari pada kuota gratis Flow), jadi rasio 65/35 menaruh gerak hanya di momen penting (hook, twist, payoff). Batas platform adalah bagian dari desain: briefing dipecah ≤24 gambar, VO per episode satu generate (episode ±9 menit terbukti satu run), token/kuota habis → jeda dan lanjut dari manifest, bukan ulang dari nol. Manifest deterministik adalah tulang punggung auto-edit: agen perakit membaca urutan dari nama file, bukan menebak. Varian: horor (tabu+eskalasi), misteri (petunjuk+red herring adil), folklor (asal-usul+pesan), sejarah naratif (fakta bersumber+dramatisasi ditandai), pengantar tidur (tempo lambat, tanpa jumpscare, akhir menenangkan). Thumbnail longform: satu objek kunci + maks 4 kata + wajah/ekspresi host bila ada; terbaca seukuran kuku walau video 1 jam. Monetisasi jujur: label AI, lapisan kreatif manusia nyata, tanpa produksi massal identik — tiap seri bible dan twist berbeda. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23): bila format ini mengangkat tokoh/peristiwa nyata, sejarah, biografi, atau diklaim berdasarkan kisah nyata, gerbang referensi lengkap wajib penuh (jalankan lewat skill referensilengkap / Agen Referensi Lengkap) — bibliografi terverifikasi per sumber (penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online), pemetaan sumber→klaim, fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi, atribusi belum terverifikasi dinyatakan apa adanya dan dilarang mengarang detail bibliografi, kitab klasik termasyhur valid bila relevan dengan nomor jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin berisi referensi, file REFERENSI-LENGKAP masuk Paket Scene, dan render/upload DITAHAN (fail-closed) bila referensi belum lengkap. Fiksi murni wajib ditandai fiksi/legenda dan dilarang mengarang referensi seolah-olah nyata.",
    "kualitas": "QC ≥85: hook 30 detik pertama mengandung tabu+taruhan, cliffhanger terbaca di akhir tiap episode, konsistensi tokoh lolos cek visual, manifest 100% cocok folder, durasi sesuai target.",
    "label": "Master Skill Longform Story Factory — Cerita Panjang 1 Jam Otomatis",
    "lipSync": "Host clip: wajah host terkunci dari character sheet, dialog pendek per klip (intro/transisi/penutup), suara host sama dengan VO atau suara persona tetap; narasi episode tanpa wajah bicara (voice-over di atas visual).",
@@ -26248,7 +26413,8 @@
     "Twist tanpa benih → penonton merasa ditipu; tiap twist wajib ditanam minimal 2 episode sebelumnya (peta twist di bible).",
     "Host berganti wajah/suara → identitas channel runtuh; kunci referensi host.",
     "Subtitle diputuskan belakangan → edit-spec berubah di tengah render; kunci kebijakan subtitle di intake.",
-    "Thumbnail dibuat terakhir → cover tidak nyambung isi; thumbnail dulu, objek kunci sama dengan adegan hook."
+    "Thumbnail dibuat terakhir → cover tidak nyambung isi; thumbnail dulu, objek kunci sama dengan adegan hook.",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "modeBrief": "Pabrik cerita longform Yamaru: satu intake singkat menjadi video storytelling 30-90 menit tanpa edit manual. Alur: intake (niche, durasi target, jumlah episode, host on/off, nama channel/persona, tone, kepadatan twist, rasio gambar/animasi, kebijakan subtitle) → THUMBNAIL DULU (cover hook terkunci sebelum produksi) → story bible (premis, tabu/aturan dunia, tangga eskalasi, peta twist, payoff akhir, daftar tokoh berdeskriptor tetap) → matriks episode (tiap episode target menit/kata + cliffhanger) → TIGA PAKET PROMPT: (1) naskah narasi per segmen, (2) briefing gambar batch, (3) paket host/persona → character sheet digenerate PERTAMA sebagai referensi konsistensi → gambar batch per briefing (hormati batas platform, mis. Flow Agent maks 24 gambar/prompt, lanjutkan batch berikutnya) → voice-over satu generate per episode, nama file berurutan deterministik (01_hook, 02_host, 03_ep01...) → manifest aset (satu baris per aset: nama, jenis, episode, status) → edit-spec (inventaris aset + urutan struktur + rasio gambar/animasi default 65/35 + transisi/efek + BGM/SFX + kebijakan subtitle) dirakit agen → QC manifest/konsistensi/durasi sebelum render final. Varian niche: horor, misteri, folklor, sejarah naratif (sejarah wajib riset bersumber, fakta dipisah dari dramatisasi), kisah pengantar tidur. Kejujuran: label AI aktif, tanpa klaim views/penghasilan, cerita fiksi dinyatakan fiksi, host AI dinyatakan AI.",
    "multiAngle": "Gambar diam diberi gerakan kamera (zoom-in lambat saat tegang, pan saat reveal); adegan kunci 35% animasi memakai 2-3 angle (wide → close objek kunci → reaksi tokoh) agar tidak terasa slideshow.",
@@ -26269,9 +26435,13 @@
     "Host wajah/suara konsisten di semua klip.",
     "Edit-spec tertulis: rasio gambar/animasi, urutan, BGM/SFX, subtitle.",
     "Label AI + pernyataan fiksi di deskripsi dan layar akhir.",
-    "Tidak ada klaim views/penghasilan/nyata palsu di judul, thumbnail, deskripsi."
+    "Tidak ada klaim views/penghasilan/nyata palsu di judul, thumbnail, deskripsi.",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ],
-   "safety": "Cerita fiksi dinyatakan fiksi; varian sejarah wajib riset 6-10 fakta bersumber dan dramatisasi ditandai, tokoh agama/sejarah sensitif tanpa wajah bila aturan channel melarang. Horor tanpa gore eksplisit, tanpa instruksi ritual berbahaya, tanpa menakut-nakuti dengan klaim 'kisah nyata' palsu. Label AI aktif (host, suara, gambar). Penjaga Konten SARA/UU ITE berlaku. Tanpa klaim monetisasi/views; longform AI massal berisiko kebijakan konten berulang — lapisan kreatif manusia (bible, twist, QC) wajib nyata dan tercatat.",
+   "safety": "Cerita fiksi dinyatakan fiksi; varian sejarah wajib riset 6-10 fakta bersumber dan dramatisasi ditandai, tokoh agama/sejarah sensitif tanpa wajah bila aturan channel melarang. Horor tanpa gore eksplisit, tanpa instruksi ritual berbahaya, tanpa menakut-nakuti dengan klaim 'kisah nyata' palsu. Label AI aktif (host, suara, gambar). Penjaga Konten SARA/UU ITE berlaku. Tanpa klaim monetisasi/views; longform AI massal berisiko kebijakan konten berulang — lapisan kreatif manusia (bible, twist, QC) wajib nyata dan tercatat. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "stepMenu": [
     "STEP 1 Intake: niche, durasi target, jumlah episode, host on/off + nama persona, tone, twist, rasio gambar/animasi, subtitle.",
     "STEP 2 Thumbnail dulu: 3 konsep hook → pilih → generate → QC kuku → kunci cover.",
@@ -26280,10 +26450,11 @@
     "STEP 5 Character sheet + host reference (generate pertama).",
     "STEP 6 Batch gambar per briefing (≤24/prompt, lanjut batch, rename, unduh massal).",
     "STEP 7 VO per episode + host clips; ukur durasi total.",
-    "STEP 8 Edit-spec 65/35 → rakit agen → QC manifest/konsistensi/durasi → render + label AI."
+    "STEP 8 Edit-spec 65/35 → rakit agen → QC manifest/konsistensi/durasi → render + label AI.",
+    "STEP 9 Gerbang Referensi Lengkap: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim + fakta vs legenda/tradisi dibedakan + layar referensi penutup (boleh 2 layar) + deskripsi upload siap salin + file REFERENSI-LENGKAP di Paket Scene; render/upload ditahan bila belum lengkap (fail-closed); fiksi murni ditandai fiksi dan referensi tidak dikarang"
    ],
-   "structure": "Intake → Thumbnail Dulu → Story Bible → Matriks Episode+Cliffhanger → 3 Paket Prompt+Manifest → Character Sheet → Batch Gambar (≤24/prompt) → VO per Episode → Host Clips → Edit-Spec 65/35 → QC Manifest → Render Longform",
-   "version": "2026.12.22.1",
+   "structure": "Intake → Thumbnail Dulu → Story Bible → Matriks Episode+Cliffhanger → 3 Paket Prompt+Manifest → Character Sheet → Batch Gambar (≤24/prompt) → VO per Episode → Host Clips → Edit-Spec 65/35 → QC Manifest → Render Longform → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
+   "version": "2026.12.23.3",
    "visual": {
     "batch": "Satu briefing per batch; hormati batas platform (Flow Agent maks 24 gambar/prompt): briefing besar dipecah otomatis, perintah lanjut 'continue batch berikutnya' sampai manifest penuh; rename batch sesuai manifest sebelum unduh massal.",
     "consistency": "Character sheet (semua tokoh + host) digenerate pertama; deskriptor wajah/pakaian/warna tokoh dikunci kata-per-kata di semua briefing; gambar referensi dilampirkan tiap batch.",
@@ -26842,12 +27013,12 @@
   },
   "mapstoryforge": {
    "formatId": "mapstoryforge",
-   "version": "2026.12.23.1",
+   "version": "2026.12.23.3",
    "label": "Map Story Forge (Master Skill)",
    "cluster": "cerita",
    "factual": true,
    "modeBrief": "Animasi peta bercerita original: rute perjalanan/peristiwa di peta beranimasi (zoom negara ke titik, garis rute, penanda), aset disiapkan di luar Claude (naskah, VO ElevenLabs/AI Studio, transkrip SRT TurboScribe, referensi) lalu satu brief lengkap dikirim sekali untuk hemat kuota secara jujur. Pola di-ATM dari tontonan penuh Kreator Pintar GoINsXal81Q (19:00); skill/gaya visual kompetitor tidak disalin.",
-   "structure": "thumbnail + hook titik tujuan -> peta luas -> zoom bertahap -> rute beranimasi titik demi titik -> fakta/kejadian tiap titik -> tiba di tujuan -> penutup + seri rute berikut",
+   "structure": "thumbnail + hook titik tujuan -> peta luas -> zoom bertahap -> rute beranimasi titik demi titik -> fakta/kejadian tiap titik -> tiba di tujuan -> penutup + seri rute berikut → layar referensi penutup (boleh 2 layar; gerbang referensi lengkap)",
    "hookFormulas": [
     "TUJUAN DULU: titik akhir ditampilkan, lalu 'bagaimana sampai ke sini?'",
     "RUTE MUSTAHIL: garis rute melewati tempat tak terduga",
@@ -26870,12 +27041,13 @@
     "tengah": "penanda titik/rekaman berikutnya",
     "akhir": "ajakan komentar + seri berikut"
    },
-   "safety": "Fakta tempat/jarak/tahun wajib bersumber bila diklaim nyata; peta ilustrasi disebut ilustrasi. Hemat kuota = persiapan aset + brief satu kirim, dilarang evasi limit akun. Label AI wajib. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "safety": "Fakta tempat/jarak/tahun wajib bersumber bila diklaim nyata; peta ilustrasi disebut ilustrasi. Hemat kuota = persiapan aset + brief satu kirim, dilarang evasi limit akun. Label AI wajib. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang. GERBANG REFERENSI LENGKAP (2026-12-23): render/upload ditahan (fail-closed) bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap; atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP di Paket Scene wajib ada (skill referensilengkap).",
    "mistakes": [
     "Zoom peta melompat tanpa konteks",
     "Titik lokasi salah tempat",
     "Brief dikirim berkali-kali boros kuota",
-    "Fakta tempat tanpa sumber"
+    "Fakta tempat tanpa sumber",
+    "Render/upload sebelum referensi lengkap (bibliografi + pemetaan sumber→klaim + layar penutup + deskripsi + file REFERENSI-LENGKAP) atau mengarang detail bibliografi/jilid/ISBN/URL/nomor hadis"
    ],
    "example": {
     "title": "Rute Naga Terakhir: Komodo ke Rinca",
@@ -26896,10 +27068,14 @@
      "Thumbnail dulu",
      "Subtitle SRT sinkron",
      "Label AI/fiksi tampil",
-     "Tanpa evasi limit akun"
+     "Tanpa evasi limit akun",
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
     ]
    },
-   "ilmuNiche": "map-story-forge | Cerita peta narasi: aset disiapkan di luar alat render (naskah, VO, transkrip SRT, referensi, musik, thumbnail dulu) lalu satu paket brief lengkap dikirim sekali jalan demi hemat kuota jujur, tanpa evasi limit akun. Scene peta: zoom bertahap, rute bergerak, penanda lokasi, fakta bersumber fail-closed untuk klaim sejarah/geografi.",
+   "ilmuNiche": "map-story-forge | Cerita peta narasi: aset disiapkan di luar alat render (naskah, VO, transkrip SRT, referensi, musik, thumbnail dulu) lalu satu paket brief lengkap dikirim sekali jalan demi hemat kuota jujur, tanpa evasi limit akun. Scene peta: zoom bertahap, rute bergerak, penanda lokasi, fakta bersumber fail-closed untuk klaim sejarah/geografi. | GERBANG REFERENSI LENGKAP (aturan jadi 2026-12-23 — berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya, apa pun formatnya; jalankan lewat skill referensilengkap / Agen Referensi Lengkap): bibliografi terverifikasi per sumber — penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, dan tanggal akses untuk sumber online; pemetaan sumber→klaim (tiap klaim faktual di naskah/scene menunjuk sumbernya); fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi; atribusi yang belum terverifikasi dinyatakan apa adanya (\"belum terverifikasi\"), dilarang mengarang detail bibliografi (penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis); kitab klasik termasyhur valid sebagai rujukan bila relevan, nomor jilidnya wajib disebut dan terverifikasi per edisi yang dipakai; hasil wajib tiga: (1) layar referensi penutup di video (boleh 2 layar bila tidak muat, teks terbaca), (2) deskripsi upload siap salin berisi referensi lengkap, (3) file REFERENSI-LENGKAP masuk Paket Scene; render dan upload DITAHAN (fail-closed) bila referensi belum lengkap — lengkapi dulu atau turunkan klaim menjadi umum tanpa detail spesifik.",
    "multiAngle": "Peta jauh untuk konteks wilayah, zoom bertahap ke lokasi, close-up penanda/rute, sisipan ilustrasi peristiwa berlabel AI.",
    "lipSync": "Narator santai berjeda; subtitle karaoke sinkron; nama tempat disebut saat penandanya tersorot.",
    "dialogRules": "Satu narator; tanggal dan nama tokoh/tempat disebut persis sumber; legenda dibedakan dari fakta.",
@@ -26913,10 +27089,15 @@
     "Tanpa evasi limit akun",
     "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
     "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
-    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam",
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam"
    ],
    "stepMenu": [
-    "thumbnail + hook titik tujuan -> peta luas -> zoom bertahap -> rute beranimasi titik demi titik -> fakta/kejadian tiap titik -> tiba di tujuan -> penutup + seri rute berikut"
+    "thumbnail + hook titik tujuan -> peta luas -> zoom bertahap -> rute beranimasi titik demi titik -> fakta/kejadian tiap titik -> tiba di tujuan -> penutup + seri rute berikut",
+    "STEP 2 Gerbang Referensi Lengkap: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim + fakta vs legenda/tradisi dibedakan + layar referensi penutup (boleh 2 layar) + deskripsi upload siap salin + file REFERENSI-LENGKAP di Paket Scene; render/upload ditahan bila belum lengkap (fail-closed); fiksi murni ditandai fiksi dan referensi tidak dikarang"
    ],
    "kualitas": "Paket brief satu kirim .md tertanam; fakta peta wajib sumber tercantum."
   },
@@ -27919,6 +28100,136 @@
     "Label AI aktif",
     "Thumbnail/cover jadi sebelum render dan label AI aktif"
    ]
+  },
+  "referensilengkap": {
+   "formatId": "referensilengkap",
+   "version": "2026.12.23.3",
+   "label": "Agen Referensi Lengkap",
+   "cluster": "sistem",
+   "factual": true,
+   "modeBrief": "Agen gerbang referensi lengkap Yamaru (aturan jadi 2026-12-23): berlaku untuk SEMUA video sejarah, biografi, dan sejenisnya apa pun formatnya — termasuk bila format lain (religi, ceramah, misteri, fakta, geografi, film, longform, peta) mengangkat tokoh/peristiwa nyata, kitab klasik, atau hadis. Agen memeriksa naskah/scene, menyusun bibliografi terverifikasi, memetakan sumber→klaim, membedakan fakta dari legenda/tradisi/teori/dramatisasi, menyatakan atribusi yang belum terverifikasi tanpa mengarang detail, lalu menghasilkan layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, dan file REFERENSI-LENGKAP untuk Paket Scene. Render dan upload ditahan (fail-closed) sampai referensi lengkap.",
+   "structure": "thumbnail/cover + naskah scene -> inventaris klaim faktual per scene -> verifikasi bibliografi per sumber -> pemetaan sumber→klaim -> penandaan fakta vs legenda/tradisi/teori/dramatisasi + atribusi belum terverifikasi -> layar referensi penutup (boleh 2 layar) -> deskripsi upload siap salin -> file REFERENSI-LENGKAP masuk Paket Scene -> gerbang lolos/tahan render-upload",
+   "hookFormulas": [
+    "BUKAN HOOK: agen ini gerbang mutu, bukan pembuka video — hook tetap milik format utama; layar referensi tampil di penutup sesudah isi, sebelum CTA akhir.",
+    "JANJI SUMBER DI AWAL (bila format mengizinkan): satu kalimat jujur 'sumber lengkap kami cantumkan di akhir video dan deskripsi' — hanya bila referensi benar-benar lengkap.",
+    "PENUTUP TERBACA: judul layar 'REFERENSI' + daftar bernomor ringkas (penulis — judul — tahun/jilid), ukuran huruf terbaca di HP, tampil cukup lama untuk dibaca/dijeda."
+   ],
+   "narration": {
+    "pov": "agen pemeriksa netral: menyebut status tiap klaim apa adanya (terverifikasi / legenda-tradisi / belum terverifikasi), tanpa sensasi",
+    "sentence": "catatan referensi ringkas dan persis: penulis, judul persis, penerbit, tahun, jilid/nomor hadis bila relevan; tanpa singkatan yang mengubah judul",
+    "tempo": "layar referensi penutup ditahan cukup lama untuk dibaca (boleh 2 layar berurutan); narator boleh menyebut 'referensi lengkap ada di deskripsi' satu kalimat santai berjeda",
+    "triggers": "penanda wajib: 'menurut [sumber]', 'dalam tradisi/legenda diceritakan', 'atribusi ini belum terverifikasi', 'referensi lengkap di akhir video dan deskripsi'"
+   },
+   "visual": {
+    "angles": "layar referensi statis terbaca penuh (bukan zoom dramatis); bila 2 layar, urutan nomor bersambung dan penanda 1/2–2/2",
+    "composition": "daftar referensi bernomor di area aman layar, kontras tinggi, huruf cukup besar untuk HP, tidak tertutup subtitle/zona UI platform; label AI tetap tampil bila diwajibkan",
+    "forbidden": "dilarang: referensi karangan, ISBN/URL/jilid/nomor hadis tebakan, teks referensi terlalu kecil/cepat hilang, mengklaim visual AI sebagai arsip asli, wajah tokoh suci/sahabat ditampilkan",
+    "style": "layar penutup bersih mengikuti gaya visual video (warna/font sama), judul REFERENSI jelas, tiap baris satu sumber, pemetaan klaim ringkas bila muat (klaim scene → nomor sumber)"
+   },
+   "cta": {
+    "awal": "tanpa CTA referensi di awal selain janji sumber yang jujur bila format mengizinkan",
+    "tengah": "caption sumber ringkas di scene klaim kunci bila formatnya dokumenter/sejarah (nama sumber/jilid), tanpa mengganggu narasi",
+    "akhir": "layar referensi penutup (boleh 2 layar) + ajakan cek rujukan asli di deskripsi; CTA follow/komentar sesudah layar referensi, bukan menutupinya"
+   },
+   "safety": "GERBANG FAIL-CLOSED: render dan upload DITAHAN bila bibliografi terverifikasi + pemetaan sumber→klaim belum lengkap. Tiap sumber dicatat penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses untuk sumber online. Kitab klasik termasyhur valid sebagai rujukan bila relevan; nomor jilid wajib disebut dan terverifikasi per edisi yang dipakai (jilid berbeda antar edisi — jangan menyalin jilid edisi lain). Fakta dibedakan tegas dari legenda/tradisi/teori/dramatisasi di narasi, caption, dan deskripsi. Atribusi yang belum terverifikasi dinyatakan apa adanya; dilarang mengarang penulis/penerbit/tahun/jilid/ISBN/URL/nomor hadis. Bila sumber tidak bisa diverifikasi, pilihan hanya dua: lengkapi verifikasi, atau turunkan/hapus klaim spesifiknya. Pengguna tetap wajib cek rujukan asli sebelum upload; agen tidak menjanjikan keakuratan mutlak, views, atau penghasilan. Label AI mengikuti aturan platform; visual ilustrasi AI disebut ilustrasi.",
+   "mistakes": [
+    "Menulis bibliografi dari ingatan/tebakan (penulis, penerbit, tahun, jilid, ISBN, URL, nomor hadis karangan)",
+    "Menyebut kitab klasik tanpa nomor jilid, atau jilid dari edisi lain yang tidak dipakai",
+    "Legenda/tradisi/teori/dramatisasi disajikan sebagai fakta sejarah",
+    "Atribusi belum terverifikasi disembunyikan agar terlihat meyakinkan",
+    "Referensi hanya di deskripsi tanpa layar penutup, atau layar penutup tidak terbaca/terlalu cepat",
+    "File REFERENSI-LENGKAP tidak masuk Paket Scene sehingga aplikasi/pembeli tidak menerima referensinya",
+    "Render/upload tetap jalan padahal referensi belum lengkap (melanggar gerbang fail-closed)",
+    "Fiksi murni diberi referensi karangan seolah-olah kisah nyata"
+   ],
+   "example": {
+    "title": "CONTOH FORMAT (placeholder, bukan sumber nyata): baris bibliografi + pemetaan klaim",
+    "narration": "Menurut sumber nomor satu, peristiwa itu terjadi pada tahun yang dicatat di naskah; kisah turun-temurunnya kami tandai sebagai tradisi, bukan fakta.",
+    "imagePrompt": "Clean closing reference screen matching the video style, heading REFERENSI, numbered bibliography lines in large readable type, high contrast, safe margins for vertical video, page marker 1/2, no watermark.",
+    "note": "Format baris: [Nomor] Penulis. Judul Persis. Penerbit, Tahun, Jilid/Nomor hadis bila relevan. ISBN/URL hanya bila terverifikasi (diakses TANGGAL). Pemetaan: Scene/Klaim -> Nomor sumber -> status (fakta/legenda-tradisi/belum terverifikasi). Placeholder ini dilarang dipakai sebagai referensi nyata."
+   },
+   "checks": {
+    "label": "Agen Referensi Lengkap",
+    "minScenes": 1,
+    "need": [
+     "REFERENSI-LENGKAP",
+     "pemetaan sumber"
+    ],
+    "fix": "Lengkapi bibliografi terverifikasi + pemetaan sumber→klaim + layar penutup + deskripsi siap salin + file REFERENSI-LENGKAP; selama belum lengkap render/upload ditahan.",
+    "items": [
+     "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+     "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+     "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+     "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam",
+     "Tiap klaim faktual di naskah/scene punya nomor sumber pada pemetaan sumber→klaim, atau diturunkan/dihapus",
+     "Kitab klasik termasyhur bila dipakai: relevan, judul persis, nomor jilid terverifikasi per edisi",
+     "Sumber online punya URL terverifikasi + tanggal akses; ISBN hanya bila terverifikasi"
+    ]
+   },
+   "ilmuNiche": "agen-referensi-lengkap | Gerbang mutu untuk semua video sejarah, biografi, dan sejenisnya (aturan jadi 2026-12-23). Cara kerja: (1) inventaris klaim — ekstrak tiap klaim faktual dari naskah per scene (nama, tanggal, angka, kutipan, atribusi hadis/kitab); (2) verifikasi bibliografi — untuk tiap sumber catat penulis, judul persis, penerbit, tahun, jilid atau nomor hadis bila relevan, ISBN/URL hanya bila terverifikasi, tanggal akses sumber online; kitab klasik termasyhur valid bila relevan dan jilidnya terverifikasi per edisi yang dipakai; (3) pemetaan sumber→klaim — tabel klaim/scene → nomor sumber → status (fakta terverifikasi / legenda-tradisi / teori / dramatisasi / belum terverifikasi); (4) penandaan jujur — legenda, tradisi, teori, dan dramatisasi disebut sebagai itu di narasi/caption/deskripsi, atribusi belum terverifikasi dinyatakan, detail bibliografi dilarang dikarang; (5) tiga keluaran wajib — layar referensi penutup terbaca (boleh 2 layar), deskripsi upload siap salin berisi referensi lengkap, file REFERENSI-LENGKAP masuk Paket Scene; (6) gerbang — render/upload ditahan (fail-closed) bila ada klaim spesifik tanpa sumber terverifikasi: lengkapi dulu atau turunkan/hapus klaimnya. Fiksi murni tidak diberi referensi karangan; cukup ditandai fiksi. Agen ini melengkapi riset 6-10 fakta bersumber format faktual, bukan menggantikannya.",
+   "multiAngle": "Satu layar referensi utuh terbaca; bila daftar panjang, 2 layar berurutan bernomor 1/2–2/2 dengan gaya visual sama — bukan potongan zoom yang memotong baris.",
+   "lipSync": "Tidak ada dialog tokoh di layar referensi; narator (bila bersuara) satu kalimat penutup santai berjeda menyebut referensi lengkap di deskripsi, subtitle sinkron.",
+   "dialogRules": "Tidak ada dialog karangan atas nama tokoh nyata di bagian referensi; kutipan hanya dari sumber terverifikasi dan ditandai sebagai kutipan/atribusi.",
+   "musicCues": "[MUSIK: penutup tenang pelan] di bawah layar referensi, volume rendah; tanpa SFX yang mengganggu keterbacaan.",
+   "qcChecklist": [
+    "GERBANG REFERENSI LENGKAP: bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses) + pemetaan sumber→klaim lengkap; atribusi belum terverifikasi dinyatakan, tidak ada detail bibliografi karangan",
+    "Fakta vs legenda/tradisi/teori/dramatisasi dibedakan di narasi dan caption; kitab klasik termasyhur bila dipakai disebut nomor jilidnya, terverifikasi per edisi",
+    "Layar referensi penutup tampil terbaca (boleh 2 layar) + deskripsi upload siap salin berisi referensi lengkap + file REFERENSI-LENGKAP ada di Paket Scene",
+    "Render/upload ditahan bila referensi belum lengkap (fail-closed) — tidak ada pengecualian diam-diam",
+    "Inventaris klaim faktual per scene lengkap; tidak ada klaim spesifik yatim tanpa nomor sumber",
+    "Bibliografi: penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL terverifikasi/tanggal akses — nol detail karangan",
+    "Kitab klasik termasyhur bila dipakai relevan dan jilid terverifikasi per edisi; hadis disebut nomornya bila diklaim",
+    "Fakta vs legenda/tradisi/teori/dramatisasi konsisten di narasi, caption, layar penutup, dan deskripsi",
+    "Atribusi belum terverifikasi dinyatakan terbuka, bukan disembunyikan",
+    "Layar referensi penutup terbaca di HP dan ditahan cukup lama (boleh 2 layar bernomor)",
+    "Deskripsi upload siap salin berisi referensi lengkap yang sama dengan layar penutup",
+    "File REFERENSI-LENGKAP ada di Paket Scene dengan isi sama (bibliografi + pemetaan sumber→klaim)",
+    "Gerbang fail-closed ditegakkan: referensi belum lengkap = render/upload ditahan, alasan tercatat"
+   ],
+   "stepMenu": [
+    {
+     "step": "1. Inventaris Klaim",
+     "options": [
+      "ekstrak klaim faktual per scene (nama/tanggal/angka/kutipan/atribusi)",
+      "tandai klaim spesifik yang wajib bersumber",
+      "pisahkan fiksi murni (ditandai fiksi, tanpa referensi karangan)"
+     ]
+    },
+    {
+     "step": "2. Verifikasi Bibliografi",
+     "options": [
+      "penulis + judul persis + penerbit + tahun per sumber",
+      "jilid atau nomor hadis bila relevan, terverifikasi per edisi",
+      "ISBN/URL hanya bila terverifikasi + tanggal akses sumber online",
+      "kitab klasik termasyhur valid bila relevan"
+     ]
+    },
+    {
+     "step": "3. Pemetaan Sumber→Klaim",
+     "options": [
+      "tabel klaim/scene -> nomor sumber -> status",
+      "fakta vs legenda/tradisi/teori/dramatisasi dibedakan",
+      "atribusi belum terverifikasi dinyatakan apa adanya"
+     ]
+    },
+    {
+     "step": "4. Tiga Keluaran Wajib",
+     "options": [
+      "layar referensi penutup terbaca (boleh 2 layar)",
+      "deskripsi upload siap salin berisi referensi lengkap",
+      "file REFERENSI-LENGKAP masuk Paket Scene"
+     ]
+    },
+    {
+     "step": "5. Gerbang Render/Upload",
+     "options": [
+      "lengkap -> render/upload boleh jalan",
+      "belum lengkap -> ditahan (fail-closed), lengkapi dulu",
+      "atau turunkan/hapus klaim spesifik tanpa sumber"
+     ]
+    }
+   ],
+   "kualitas": "Skill gerbang baru v2026.12.23.3 (aturan jadi 2026-12-23); belum teruji di tab asli — QC hasil pertama menunggu pemakaian nyata pada video sejarah/biografi berikutnya. Standar lolos: nol detail bibliografi karangan, pemetaan sumber→klaim lengkap, tiga keluaran wajib ada."
   }
  }
 }
