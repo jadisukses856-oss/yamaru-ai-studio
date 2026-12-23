@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.23.4",
+ "packVersion": "2026.12.23.5",
  "app": "YAMARU AI STUDIO",
- "count": 291,
+ "count": 292,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -28345,6 +28345,30 @@
     }
    ],
    "kualitas": "Skill baru v2026.12.23.4; QC sinkron frame+audio, SFX terdengar tanpa menutup narasi, loudness akhir terukur -14 LUFS. Belum teruji di tab asli sampai pemakaian nyata pertama."
+  },
+  "channelops": {
+   "formatId": "channelops",
+   "version": "2026.12.23.1",
+   "label": "Agen Operasional Channel — 11 Tugas Channel dalam Satu Kartu",
+   "cluster": "kreator",
+   "modeBrief": "Mengelola channel sebagai 11 tugas terukur: 5 hook dari 21 rumus original Yamaru berskor transparan, lint judul+thumbnail sebagai satu pasangan, daftar edit dari transkrip (jeda/filler/ulangan + timecode), triase komentar 4 tumpukan + draf balasan + saran pin, jadwal mingguan sesuai jam luang, pencari video meledak niche (kelipatan atas median channel-nya sendiri), pembaca retensi (bocor hook, tebing, landai), pemotong Shorts dari video panjang, paket SEO jujur, chapter tervalidasi aturan YouTube, audit channel berakhir SATU perbaikan terpenting. Skor heuristik, bukan janji views. Tidak publish otomatis.",
+   "structure": "ide -> hook berskor -> naskah beat retensi -> paket judul+thumbnail lint -> edit list -> chapter+SEO -> Shorts -> jadwal -> komentar -> retensi -> audit satu perbaikan",
+   "hookFormulas": [
+    "21 rumus hook original Yamaru (lihat RUMUS_HOOK) — skor 5 sumbu: spesifik, menyapa penonton, taruhan, rasa penasaran, ringkas; vonis 60% rata-rata + 40% sumbu terlemah."
+   ],
+   "narration": {
+    "tempo": "hook membayar janji judul+thumbnail dalam 20 detik pertama; beat retensi ditandai tiap 60-90 detik",
+    "sentence": "kalimat lisan pendek, satu gagasan per kalimat",
+    "pov": "kreator yang bicara ke satu penonton",
+    "triggers": "kata pemicu: ternyata, alasannya, kuncinya, jangan dulu, ini yang berubah"
+   },
+   "visual": {
+    "style": "thumbnail dan judul satu pasangan: thumbnail maks 3 kata, tidak mengulang kata judul",
+    "angles": "wajah/objek dominan, kontras tinggi, terbaca seukuran kuku",
+    "composition": "satu fokus, teks besar",
+    "forbidden": "dilarang: clickbait tidak sesuai isi, angka karangan, janji penghasilan/views"
+   },
+   "cta": "akhir: satu pertanyaan komentar spesifik; pin komentar terbaik; follow untuk seri berikutnya"
   }
  }
 }

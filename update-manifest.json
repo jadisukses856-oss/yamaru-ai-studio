@@ -1,8 +1,8 @@
 {
-  "appVersion": "11.9.8",
-  "skillPack": {
-    "version": "2026.12.23.4",
-    "notes": "291 Master Skill: 290 skill v2026.12.23.3 + 1 skill baru transisibersuara (Agen Transisi Bersuara): 26 gaya transisi visual original dipilih acak berbobot emosi/niche, seed proyek, tidak sama berurutan, mode Acak/Hemat/Dramatis durasi 0,25-0,8 detik; 13 SFX sintesis original sinkron titik potong dengan ducking -12 dB di bawah narasi/dialog, mode suara Otomatis/Senyap/Dramatis tersimpan permanen, loudness akhir -14 LUFS, render spec per scene masuk Paket Scene. appVersion tetap 11.9.8."
-  },
-  "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
+ "appVersion": "11.9.8",
+ "skillPack": {
+  "version": "2026.12.23.5",
+  "notes": "292 Master Skill: 291 skill v2026.12.23.4 + 1 skill baru channelops (Agen Operasional Channel, ATM pola video TikTok @itsjwireal, original Yamaru): 11 alat kelola channel — 5 hook dari 21 rumus original berskor transparan, lint judul+thumbnail satu pasangan, daftar edit transkrip, triase komentar 4 tumpukan, jadwal sesuai jam luang, pencari video meledak kelipatan median, pembaca retensi, kandidat Shorts, SEO jujur, chapter tervalidasi, audit satu perbaikan. Skor heuristik, bukan janji views, tidak publish otomatis. appVersion tetap 11.9.8."
+ },
+ "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
 }
