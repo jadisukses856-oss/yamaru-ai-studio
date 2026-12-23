@@ -1,8 +1,8 @@
 {
  "appVersion": "11.9.8",
  "skillPack": {
-  "version": "2026.12.22.1",
-  "notes": "273 Master Skill: 272 skill v2026.12.20.5 + longformstory (Master Skill Longform Story Factory: cerita longform 30-90 menit, intake, thumbnail dulu, story bible, matriks 9 episode cliffhanger, 3 paket prompt + manifest deterministik, character sheet, batch gambar batas platform, VO per episode, host AI tetap, edit-spec rasio 65/35, QC manifest/konsistensi/durasi; ATM pola video Nalarka Antigravity horor 1 jam ditonton penuh 2026-12-22, implementasi original Yamaru, uji contoh QC lolos). appVersion tetap 11.9.8."
+  "version": "2026.12.23.1",
+  "notes": "284 Master Skill: 273 skill v2026.12.22.1 + 11 skill ATM baru 23 Des 2026 (tutorialhpsatset, aitooldiscovery, microdramaforge, voiceoverforge, characterforge, mapstoryforge, analoghorrorforge, composerrouter, codevideoexplainer, modeltestjujur, affiliatefilmforge) + dokumenter diperbarui jadi Documentary Forge. Implementasi original Yamaru dari pola video yang ditonton penuh; thumbnail dulu, riset fail-closed, label AI, tanpa evasi limit/bonus, tanpa klaim unlimited/viral/penghasilan. appVersion tetap 11.9.8."
  },
  "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
 }

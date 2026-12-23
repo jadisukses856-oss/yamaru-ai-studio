@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.22.1",
+ "packVersion": "2026.12.23.1",
  "app": "YAMARU AI STUDIO",
- "count": 273,
+ "count": 284,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -14458,96 +14458,144 @@
   },
   "dokumenter": {
    "formatId": "dokumenter",
-   "version": "2026.12.20.2",
-   "label": "Dokumenter",
+   "version": "2026.12.23.1",
+   "label": "Dokumenter AI — Documentary Forge",
    "cluster": "fakta",
    "factual": true,
-   "modeBrief": "dokumenter: pembuka konteks, kronologi, bukti/fakta lapangan, dampak, penutup reflektif",
-   "structure": "pembuka → fakta lapangan → konteks → penutup reflektif",
+   "modeBrief": "Documentary Forge original Yamaru: hook hasil dulu, intake terpandu (bahasa, topik, durasi, rasio), riset fakta bersumber (6-10, min 3 atau berhenti), naskah scene, manifest aset berlisensi, voice over per chunk (Google AI Studio / jalur Yamaru), satu prompt eksekusi ke Gemini (upload aset + video referensi hanya untuk gaya/struktur, isi tidak disalin), musik Lyria/Gemini + SFX, assembly spec, QA proof playback, publishing pack + label AI. Pola di-ATM dari tontonan penuh Kreator Pintar W3SRuDIt-Ps (12:23); skill file/naskah kreator tidak disalin. Klaim musik bebas hak cipta TIDAK terverifikasi — cek ketentuan penyedia saat generate.",
+   "structure": "thumbnail/cover + hook hasil dulu -> intake terpandu (bahasa/topik/durasi/rasio) -> pertanyaan besar -> fakta bersumber per scene -> manifest aset berlisensi -> VO chunk -> satu prompt eksekusi Gemini + musik Lyria/SFX -> assembly -> QA proof playback -> publishing pack (judul/deskripsi sumber/label AI)",
    "hookFormulas": [
-    "ANGKA MENGEJUTKAN KHAS DOKUMENTER: mulai langsung dari \"pembuka\" soal dokumenter — taruhan/pertanyaan terbesarnya di kalimat pertama, tanpa pembuka basa-basi.",
-    "MITOS VS FAKTA KHAS DOKUMENTER: ajukan pertanyaan yang hanya terjawab di \"penutup reflektif\" — penonton bertahan karena jawabannya ditahan.",
-    "SKALA KHAS DOKUMENTER: tampilkan kontras sebelum–sesudah/ekspektasi–kenyataan pada dokumenter, lalu janjikan penjelasan di scene berikutnya."
+    "PERTANYAAN BESAR: 'Kenapa [topik] hanya ada di [tempat]?' — pertanyaan dijawab bertahap, jawaban penuh di penutup.",
+    "SEANEH APA: 'Seaneh apa [topik]?' + satu fakta paling mengejutkan di kalimat pertama.",
+    "ANGKA KONTRAS: angka terbesar/terkecil yang terverifikasi sumber vs skala pembanding yang akrab (mis. seberat manusia dewasa).",
+    "MITOS VS FAKTA: sebut dugaan umum, lalu 'faktanya…' dengan sumber disebut di caption."
    ],
    "narration": {
-    "tempo": "tempo edukatif mengalir, satu fakta tuntas per scene | DIALOG MULTI-SUARA WAJIB: narator dan suara tokoh/presenter BERGANTIAN sesuai momen — narator menjembatani, tokoh berbicara dengan suaranya sendiri (tiap tokoh satu suara berbeda & konsisten). Dialog ditulis berlabel (NAMA: \"...\"), maks 2 kalimat per giliran agar subtitle sinkron. Fokus berita: reporter/narator + suara narasumber bergantian, ambience lokasi asli, fakta bersumber.",
-    "sentence": "maks 24 kata, kalimat penjelasan sebab-akibat",
-    "pov": "pencerita penasaran yang mengajak berpikir",
-    "triggers": "kata pemicu: ternyata, alasannya, kuncinya, bayangkan; kata kunci struktur format ini: pembuka, fakta lapangan, konteks, penutup reflektif"
+    "pov": "pencerita dokumenter orang ketiga yang dekat ('kita mulai dari…'), bukan sensasi berlebihan",
+    "sentence": "maks 20 kata per kalimat; angka selalu disertai konteks/sumber; dilarang angka karangan",
+    "tempo": "narator dokumenter santai berjeda: tempo turun, jeda napas antar kalimat dan antar scene, satu fakta tuntas per scene 7-12 detik, total Shorts 60-90 detik atau dokumenter pendek 3-8 menit",
+    "triggers": "kata pemicu: ternyata, yang membuat para peneliti heran, sampai hari ini, dan di sinilah masalahnya, sumbernya kami cantumkan di deskripsi"
    },
    "visual": {
-    "style": "subjek fakta dominan + diagram/skala visual sederhana Fokus visual khas Dokumenter: dokumenter sebagai subjek dominan tiap scene. | GERAKAN & SINEMATOGRAFI WAJIB: setiap scene ditulis sebagai GERAKAN (subjek + aksi + gerakan kamera), bukan pose diam — gunakan sumber video bergerak bila tersedia; kamera: close-up emosi, tracking mengikuti aksi, low angle heroik, slow-motion momen puncak, zoom dramatis secukupnya. Tokoh, wajah, pakaian, produk, dan properti terkunci sama di cover dan semua scene. | STANDAR PROFESIONAL DUNIA WAJIB: (1) Lembar karakter: tiap tokoh punya referensi wajah/rambut/pakaian tetap, dipakai di semua scene — karakter tidak boleh berubah. (2) Blocking logis: yang dikejar selalu DI DEPAN, pengejar di belakang, arah gerak konsisten satu arah layar (aturan 180 derajat), tatapan tokoh saling menyambung (eyeline match). (3) Kontinuitas: pakaian, properti, luka, posisi benda tidak berubah tanpa sebab. (4) Liputan multi-angle adegan penting: master shot + close-up + low angle + slow-motion momen puncak; pertarungan minimal 3 angle berbeda. (5) Sebab-akibat jelas: setiap aksi punya pemicu dan akibat terlihat.",
-    "angles": "detail objek, aerial untuk skala, close-up mekanisme, wide konteks",
-    "composition": "objek fakta 50-60% frame, perbandingan visual jelas",
-    "forbidden": "dilarang: angka pada visual yang tidak dari riset, diagram menyesatkan, subjek generik tidak terkait fakta; dilarang visual yang tidak menunjukkan fakta lapangan pada scene yang membahasnya"
+    "angles": "wide establishing lokasi, aerial/peta untuk konteks tempat, close-up detail subjek fakta, skala pembanding manusia/benda akrab untuk angka ukuran",
+    "composition": "subjek fakta di tengah, teks angka besar di sepertiga atas, subtitle di atas zona UI Shorts (hindari 20% bawah), caption sumber di scene penutup",
+    "forbidden": "dilarang: mengklaim visual AI sebagai rekaman asli, menampilkan wajah tokoh suci/sahabat, angka tanpa sumber, menyalin naskah/aset channel sumber, janji views/penghasilan",
+    "style": "vertikal 9:16 (Shorts) atau 16:9 (dokumenter pendek), visual ilustrasi AI berlabel jelas, subjek fakta dominan 50-60% frame, gerakan kamera pelan (push-in/pan/aerial), peta/lokasi bila membahas tempat, subtitle karaoke 3 kata, label AI tampil"
    },
    "cta": {
-    "awal": "fakta terkuat tanpa CTA",
-    "tengah": "ajakan \"fakta berikutnya lebih gila\"",
-    "akhir": "ajakan komen fakta mana paling mengejutkan + follow untuk fakta harian Penutup wajib menuntaskan \"penutup reflektif\" khas Dokumenter."
+    "akhir": "ajakan komentar + cek sumber di deskripsi + seri topik berikutnya yang spesifik",
+    "awal": "tanpa CTA di awal, pertanyaan besar sebagai hook; thumbnail/cover dibuat dulu sebelum render",
+    "tengah": "penanda kemajuan ('dan itu belum yang paling aneh') di titik tengah"
    },
-   "safety": "Semua angka/nama/tanggal dari riset bersumber. Bila riset kosong: jelaskan umum tanpa angka spesifik. Label AI wajib. | EFEK SUARA WAJIB per momen: tandai [SFX: ...] tepat pada detik aksinya — suara aksi (pukulan, tendangan, whoosh), suara produk (sobek paket, klik, tuang, kunyah), ambience lokasi (pasar, dapur, jalan), dan reaksi penonton (sorak, tawa) sesuai format. Audio scene = dialog + SFX + narator tercampur. | MUSIK PER ADEGAN WAJIB: setiap scene punya musik latar sesuai suasana adegan — tandai [MUSIK: tegang], [MUSIK: duel/drum perang], [MUSIK: kejar cepat], [MUSIK: kemenangan megah], [MUSIK: sedih], [MUSIK: romantis], [MUSIK: ceria], [MUSIK: horor mencekam], [MUSIK: epik kerajaan] mengikuti emosi scene; musik berubah saat suasana berubah, volume di bawah dialog (dialog tetap jelas), fade in/out antar scene. Musik original/bebas hak cipta saja.",
+   "safety": "Format faktual wajib riset bersumber: 6-10 fakta dari sumber yang disebut namanya (lembaga/jurnal/media resmi), kurang dari 3 fakta bersumber = berhenti fail-closed, jangan render. Setiap angka/tahun/status wajib cocok sumbernya; pengguna wajib cek sumber sebelum upload. Visual dan suara AI wajib label AI; visual ilustrasi disebut ilustrasi, bukan rekaman asli. Alur produksi boleh di-ATM, isi/naskah/aset channel lain tidak disalin. Tanpa janji views/penghasilan/viral. Musik Lyria/Gemini tidak diklaim bebas hak cipta (tidak terverifikasi): pengguna wajib cek ketentuan lisensi penyedia saat generate dan menyimpan buktinya di manifest aset. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
    "mistakes": [
-    "Fakta tanpa sumber",
-    "Satu scene menumpuk banyak fakta",
-    "Perbandingan skala karangan",
-    "Struktur Dokumenter tidak diikuti: scene melompat dari \"pembuka\" langsung ke akhir tanpa \"fakta lapangan\""
+    "Render tanpa riset bersumber (angka karangan)",
+    "Thumbnail dibuat sesudah video (melanggar aturan thumbnail dulu)",
+    "Visual AI diklaim rekaman asli tanpa label AI",
+    "Narasi terlalu cepat tanpa jeda napas antar fakta",
+    "Sumber tidak dicantumkan di deskripsi/caption penutup"
    ],
    "example": {
-    "narration": "Fakta kunci tentang dokumenter ini alasannya lebih sederhana dari yang dibayangkan.",
-    "imagePrompt": "Detail close-up shot revealing the key mechanism of dokumenter, dramatic rim light, vertical composition"
+    "imagePrompt": "Vertical 9:16 photorealistic illustration, a huge Komodo dragon walking across dry savanna on Komodo Island at golden hour, lontar palm trees and blue sea behind, slow push-in camera feel, subject fills 60% of frame, no text, no watermark. AI illustration, not real footage.",
+    "narration": "Komodo adalah kadal terbesar yang masih hidup di dunia, dan rumah liarnya hanya di Indonesia.",
+    "title": "Kenapa Komodo Hanya Ada di Indonesia?"
    },
    "checks": {
-    "label": "Dokumenter",
+    "fix": "Tambahkan fakta bersumber (min 3, ideal 6-10), thumbnail dulu, dan label AI sebelum render.",
+    "items": [
+     "Thumbnail/cover dibuat sebelum video",
+     "Pertanyaan besar terjawab di penutup",
+     "6-10 fakta bersumber (min 3, di bawah itu berhenti)",
+     "Satu fakta satu scene, visual pas dengan narasi",
+     "Narator santai berjeda antar kalimat/scene",
+     "Voice over jelas, loudness sekitar -14 LUFS",
+     "Musik + SFX per scene tidak menutupi narasi",
+     "Label AI tampil, visual disebut ilustrasi AI",
+     "Sumber tercantum di caption penutup + deskripsi",
+     "Tidak ada klaim views/penghasilan",
+     "Isi/naskah/aset original, bukan salinan channel sumber"
+    ],
+    "label": "Dokumenter AI",
     "minScenes": 6,
     "need": [
-     "kata pemicu: ternyata|alasannya|kuncinya"
-    ],
-    "fix": "revisi mengikuti qcChecklist ilmu niche edukasi",
-    "items": [
-     "STEP 1-4 sudah dipilih angka (studio, konsep, pilihan inti, gaya visual) — tidak ada pilihan kosong",
-     "Contoh hasil target sudah dilihat sebelum menulis naskah (contoh-hasil-dulu)",
-     "Naskah lolos GERBANG PERSETUJUAN: hook, struktur, dan akhir sesuai judul",
-     "Tiap scene punya gerakan subjek + gerakan kamera tertulis (bukan pose diam)",
-     "Lembar karakter/produk terkunci: referensi wajah/pakaian/produk sama di semua scene",
-     "Dialog maks 2 kalimat per giliran dan berlabel nama penutur",
-     "Penanda [SFX] dan [MUSIK: suasana] ada di tiap scene",
-     "Master prompt memakai format Input + Aturan + Larangan",
-     "Riset 6-10 fakta bersumber selesai, tiap fakta ada tingkat keyakinan + catatan sumber",
-     "Fakta lolos saringan >=3; bila kurang, produksi berhenti fail-closed dengan alasan jelas",
-     "Naskah hanya memakai fakta hasil riset — tidak ada angka/nama/tanggal karangan",
-     "Sumber dicatat rapi untuk dicek pengguna sebelum upload (tanpa klaim jaminan akurat)",
-     "Tidak ada frame hitam (blackdetect bersih)",
-     "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
-     "Satu konsep per scene",
-     "Contoh nyata per konsep",
-     "Ringkasan 3 poin di akhir"
+     "sumber",
+     "label AI"
     ]
    },
-   "ilmuNiche": "edukasi | POLA STUDIO YAMARU (ATM pola portal studio, implementasi original): mulai dari CONTOH HASIL DULU biar target kebayang, lalu jalan menu STEP bernomor — pilih angka, bukan menulis prompt dari nol. Alur produksi: Brief → naskah → GERBANG PERSETUJUAN naskah (cek & setujui sebelum lanjut) → suara → master prompt (Input + Aturan + Larangan) → render di generator AI pilihan. Pola halaman studio: janji → contoh hasil → tutorial singkat → 5 langkah → tips → penanganan error. Bila hasil lemah: revisi prompt hanya di titik lemahnya (hook/visual/dialog), render ulang scene itu saja — jangan ulang semua. PENANGANAN ERROR: hasil melenceng → perketat Larangan di master prompt; tokoh berubah → kunci lembar karakter + gambar referensi; suara tidak sinkron → potong dialog per giliran maks 2 kalimat; visual diam → tulis ulang scene sebagai gerakan + gerakan kamera. Gerbang riset faktual: 6-10 fakta bersumber + tingkat keyakinan sebelum naskah; kurang dari 3 fakta lolos = berhenti fail-closed, dilarang mengarang; sumber dicatat untuk cek sebelum upload.",
-   "multiAngle": "Presenter medium, insert diagram/contoh, close-up poin kunci, wide ringkasan.",
-   "lipSync": "Presenter close-up berbicara pembuka, kuis, penutup.",
-   "dialogRules": "Guru/presenter jelas; istilah sulit dijelaskan dengan contoh; fakta bersumber untuk klaim faktual.",
-   "musicCues": "[MUSIK: hangat] ringan fokus, turun saat konsep sulit.",
+   "ilmuNiche": "dokumenter-forge | Intake terpandu (bahasa/topik/durasi/rasio), riset bersumber fail-closed (ideal 6-10 fakta, <3 fakta berhenti), naskah per scene, manifest aset berlisensi, VO per chunk, satu prompt eksekusi, assembly spec, QA proof playback, publishing pack berisi daftar sumber + label AI. Thumbnail dulu; klaim musik bebas hak cipta wajib diverifikasi lisensinya, jangan ditelan mentah.",
+   "multiAngle": "Establishing wide lokasi, medium subjek, close-up detail bukti, peta/grafik pendukung fakta; visual dicek pas dengan narasi tiap scene.",
+   "lipSync": "Narator dokumenter santai berjeda; subtitle karaoke sinkron; caption sumber tampil pada fakta kunci.",
+   "dialogRules": "Satu narator; fakta disebut bersama sumbernya; pisahkan fakta terverifikasi dari dugaan/legenda secara eksplisit.",
+   "musicCues": "[MUSIK: dokumenter megah pelan] di bawah narasi, naik di transisi bab; SFX alam/lokasi secukupnya, musik original/berlisensi terverifikasi.",
    "qcChecklist": [
-    "Hook teks besar terbaca di detik 0 dan sesuai isi scene pertama",
-    "Durasi total >60 detik (target 70-95 dtk)",
-    "Tokoh terkunci: wajah/rambut/kostum sama di cover + semua scene (cek frame 0, tengah, akhir)",
-    "Subtitle terbakar per giliran, sinkron jendela suara, nama penutur jelas",
-    "Dialog sesuai adegan: kalimat ancaman di momen ancaman, kalimat aksi di momen kena",
-    "Gerak mulut: close-up berbicara untuk tiap giliran dialog penting",
-    "Blocking logis: yang dikejar di depan, pengejar di belakang, arah gerak konsisten",
-    "Multi-angle: master/wide + close-up + reaksi di adegan kunci",
-    "Musik per adegan berubah mengikuti suasana (bukan satu lagu datar)",
-    "SFX di momen aksi/emosi yang tepat, tidak menutupi dialog",
-    "CTA awal/tengah/akhir sesuai platform",
-    "Label AI & keamanan: tanpa SARA/UU ITE, tanpa klaim palsu",
-    "Tidak ada frame hitam (blackdetect bersih)",
-    "Audio terukur di semua jendela dialog (mean -15 s/d -19 dB)",
-    "Satu konsep per scene",
-    "Contoh nyata per konsep",
-    "Ringkasan 3 poin di akhir"
-   ]
+    "Hook pertanyaan terbaca <2 detik di thumbnail",
+    "Tiap angka di narasi cocok dengan sumbernya",
+    "Subtitle karaoke sinkron, tidak tertutup UI Shorts",
+    "Durasi Shorts 60-90 detik (di bawah batas 3 menit)",
+    "Loudness sekitar -14 LUFS",
+    "Transisi antar scene tidak mengganggu fakta"
+   ],
+   "stepMenu": [
+    {
+     "step": "1. Intake Terpandu",
+     "options": [
+      "bahasa narasi",
+      "topik + pertanyaan besar",
+      "durasi target (Shorts 60-90 dtk / dokumenter mis. 10 menit)",
+      "rasio 9:16 atau 16:9",
+      "thumbnail/cover dulu"
+     ]
+    },
+    {
+     "step": "2. Riset Bersumber",
+     "options": [
+      "6-10 fakta, tiap fakta ada nama sumbernya",
+      "kurang dari 3 fakta bersumber = berhenti",
+      "angka/tahun/status dicek ke sumber asli"
+     ]
+    },
+    {
+     "step": "3. Naskah Scene",
+     "options": [
+      "satu fakta satu scene",
+      "narator santai berjeda",
+      "prompt naskah siap ditempel ke Gemini"
+     ]
+    },
+    {
+     "step": "4. Manifest Aset Berlisensi",
+     "options": [
+      "tiap aset: jenis, prompt/sumber, status lisensi",
+      "aset AI/original saja atau berlisensi jelas",
+      "musik Lyria: ketentuan penyedia dicek, tidak diklaim bebas hak cipta"
+     ]
+    },
+    {
+     "step": "5. Voice Over Chunk",
+     "options": [
+      "teks VO dipecah per chunk untuk Google AI Studio generate-speech",
+      "atau jalur suara Yamaru rotasi AI",
+      "tempo santai berjeda"
+     ]
+    },
+    {
+     "step": "6. Satu Prompt Eksekusi + Assembly",
+     "options": [
+      "upload aset + video referensi gaya ke Gemini",
+      "satu prompt eksekusi: scene, kamera, subtitle karaoke, musik+SFX, label AI",
+      "assembly spec: urutan scene, loudness -14 LUFS, transisi"
+     ]
+    },
+    {
+     "step": "7. QA + Publishing Pack",
+     "options": [
+      "proof playback penuh sebelum upload",
+      "cek fakta vs sumber, label AI, subtitle",
+      "judul/deskripsi berisi sumber + hashtag"
+     ]
+    }
+   ],
+   "kualitas": "Contoh uji Komodo 58,88 dtk, 6 fakta bersumber, loudness -14,46 LUFS; vonis jadi belum masuk."
   },
   "vlog": {
    "formatId": "vlog",
@@ -26242,6 +26290,1077 @@
     "ratio": "Default 65% gambar diam bergerak kamera (zoom/pan lambat) / 35% animasi 2D atau klip bergerak; rasio bisa diubah di intake, dicatat di edit-spec.",
     "style": "Satu gaya visual terkunci per seri (mis. ilustrasi gelap sinematik); thumbnail, host, dan semua episode memakai gaya + palet yang sama."
    }
+  },
+  "affiliatefilmforge": {
+   "formatId": "affiliatefilmforge",
+   "version": "2026.12.23.1",
+   "label": "Affiliate Film Forge (Master Skill)",
+   "cluster": "jualan",
+   "factual": true,
+   "modeBrief": "Film pendek + video affiliate dari foto produk: character sheet terkunci, gerbang persetujuan konsep + estimasi kredit sebelum generate, fakta produk terverifikasi dari listing/foto (harga/manfaat dilarang karang), POV demo pemakaian, CTA keranjang. Pola di-ATM dari tontonan penuh Ezza Ermuda Ne_EGTlSGq8 (10:08, ChatGPT/Codex + Dreamina MCP Seedance 2.6, Analyze this video); konsep/prompt kreator tidak disalin.",
+   "structure": "thumbnail + hook masalah -> fakta produk terverifikasi -> character sheet -> GERBANG persetujuan konsep+estimasi kredit -> scene film/action atau POV demo -> bukti pemakaian jujur -> CTA keranjang + label AI/affiliate",
+   "hookFormulas": [
+    "MASALAH DULU: masalah pembeli 0-3 detik, produk masuk sebagai solusi",
+    "POV DEMO: tangan memakai produk persis seperti pembeli",
+    "SEBELUM-SESUDAH jujur dari fakta produk terverifikasi"
+   ],
+   "narration": {
+    "tempo": "energik jelas, jeda antar manfaat",
+    "sentence": "maks 14 kata; harga/manfaat hanya dari fakta terverifikasi",
+    "pov": "POV pemakai + dialog tokoh film",
+    "triggers": "kata pemicu: lihat cara pakainya, cek keranjang, stok/harga cek di listing"
+   },
+   "visual": {
+    "style": "vertikal 9:16, produk objek kunci terkunci wujud/warna (Cover Lock), tokoh character sheet konsisten, subtitle karaoke, label AI+affiliate",
+    "angles": "POV tangan demo, close-up produk, medium tokoh, hero shot penutup",
+    "composition": "produk dominan, CTA keranjang di akhir, subtitle di atas zona UI",
+    "forbidden": "dilarang: karang harga/manfaat/testimoni, produk berubah wujud/warna, klaim penghasilan, salin konsep kreator"
+   },
+   "cta": {
+    "awal": "hook masalah, tanpa CTA keras",
+    "tengah": "penanda manfaat terverifikasi",
+    "akhir": "CTA keranjang + harga cek listing saat itu"
+   },
+   "safety": "Fakta produk (nama, harga, manfaat, isi kemasan) wajib dari listing/foto produk yang diberikan pengguna; yang tidak terverifikasi ditandai [CEK LISTING] dan tidak diucapkan sebagai fakta. Gerbang: konsep + estimasi kredit disetujui pengguna sebelum generate berbayar. Label AI + pengungkapan affiliate. Tanpa janji penghasilan/views. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Harga/manfaat karangan",
+    "Generate sebelum gerbang persetujuan+estimasi kredit",
+    "Produk berubah warna/bentuk antar scene",
+    "CTA tanpa pengungkapan affiliate"
+   ],
+   "example": {
+    "title": "POV Demo Produk Dapur",
+    "narration": "Lihat cara pakainya. Detail harga cek di keranjang ya.",
+    "imagePrompt": "Vertical 9:16 POV hands demonstrating the exact product from reference photo, locked product shape and color, bright kitchen, AI label, no watermark."
+   },
+   "checks": {
+    "label": "Affiliate Film Forge",
+    "minScenes": 5,
+    "need": [
+     "gerbang persetujuan",
+     "label AI"
+    ],
+    "fix": "Verifikasi fakta produk, gerbang konsep+estimasi kredit, label AI/affiliate.",
+    "items": [
+     "Fakta produk terverifikasi, tanpa karangan harga/manfaat",
+     "Character sheet + produk terkunci",
+     "Gerbang persetujuan konsep+estimasi kredit dilewati",
+     "POV demo jelas",
+     "CTA keranjang + pengungkapan affiliate",
+     "Label AI"
+    ]
+   },
+   "ilmuNiche": "affiliate-film-forge | Film affiliate dari foto produk: character sheet terkunci, gerbang persetujuan konsep + estimasi kredit sebelum generate, fakta produk terverifikasi dari listing (harga/manfaat jangan dikarang; kosong ditulis [CEK LISTING]), demo POV 2-3 fitur terbukti, close-up bukti, CTA keranjang satu saja, label AI + label affiliate. Thumbnail dulu dengan produk sebagai objek kunci.",
+   "multiAngle": "POV tangan memegang produk, close-up detail bahan/fitur, medium tokoh memakai produk, shot bukti sebelum-sesudah yang jujur.",
+   "lipSync": "Dialog tokoh sinkron mulut; subtitle karaoke; klaim lisan sama persis dengan fakta listing.",
+   "dialogRules": "Dialog natural berlabel tokoh; dilarang menyebut harga/manfaat yang tidak ada di fact sheet produk.",
+   "musicCues": "[MUSIK: ceria jualan pelan] di bawah dialog; [SFX] saat fitur didemokan.",
+   "qcChecklist": [
+    "Fakta produk terverifikasi, tanpa karangan harga/manfaat",
+    "Character sheet + produk terkunci",
+    "Gerbang persetujuan konsep+estimasi kredit dilewati",
+    "POV demo jelas",
+    "CTA keranjang + pengungkapan affiliate",
+    "Label AI",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    {
+     "step": "1. Fakta Produk Terverifikasi",
+     "options": [
+      "nama/harga/manfaat dari listing pengguna",
+      "yang belum pasti ditandai [CEK LISTING]"
+     ]
+    },
+    {
+     "step": "2. Character Sheet",
+     "options": [
+      "tokoh terkunci Character Forge",
+      "produk terkunci wujud/warna"
+     ]
+    },
+    {
+     "step": "3. Gerbang Persetujuan",
+     "options": [
+      "konsep + estimasi kredit ditampilkan",
+      "generate hanya sesudah pengguna setuju"
+     ]
+    },
+    {
+     "step": "4. Scene + POV Demo",
+     "options": [
+      "film action atau POV demo",
+      "Analyze this video: bedah referensi gaya, isi original"
+     ]
+    },
+    {
+     "step": "5. CTA Keranjang",
+     "options": [
+      "CTA + label AI/affiliate",
+      "harga disebut hanya bila terverifikasi saat itu"
+     ]
+    }
+   ],
+   "kualitas": "Fact sheet produk + gerbang persetujuan tertanam; tanpa janji penghasilan/views."
+  },
+  "aitooldiscovery": {
+   "formatId": "aitooldiscovery",
+   "version": "2026.12.23.1",
+   "label": "AI Tool Discovery & Verification",
+   "cluster": "tutorial",
+   "factual": true,
+   "modeBrief": "Menemukan tool AI baru dari video/komunitas lalu MEMVERIFIKASI klaimnya sebelum dipakai/diajarkan: cek sumber resmi (repo/model card/situs resmi), lisensi, syarat perangkat/biaya, batas gratis/unlimited sebenarnya, tes banding hasil nyata, baru vonis pakai/tunda/tolak. Pola di-ATM dari tontonan penuh CLASS ONLINE AI _qTDkDKopCc (9:01, Baidu Unlimited SVG + Perchance); klaim judul '100% FREE & UNLIMITED + OPEN SOURCE' dan 'China Cloning AI' tidak ditelan mentah.",
+   "structure": "klaim ditemukan -> sumber resmi diverifikasi -> lisensi & syarat dicek -> batas gratis/unlimited diuji -> tes banding hasil nyata -> vonis jujur (pakai/tunda/tolak) -> tutorial original bila lolos",
+   "hookFormulas": [
+    "KLAIM VS BUKTI: sebut klaim viralnya, lalu 'kami cek sumber resminya…'",
+    "TES NYATA: hasil tes sendiri ditampilkan dulu, baru cara pakainya",
+    "SYARAT TERSEMBUNYI: gratisnya benar, tapi syarat perangkat/limitnya ini"
+   ],
+   "narration": {
+    "tempo": "santai berjeda, satu temuan verifikasi per scene",
+    "sentence": "maks 16 kata; bedakan fakta terverifikasi vs klaim kreator vs belum teruji",
+    "pov": "penguji dekat orang kedua",
+    "triggers": "kata pemicu: klaimnya, sumber resminya, hasil tes kami, batasnya, vonisnya"
+   },
+   "visual": {
+    "style": "vertikal 9:16, layar tool/situs resmi dengan panah merah+lingkaran+zoom ke bukti (lisensi, harga, limit), hasil tes before-after, label AI",
+    "angles": "full layar untuk konteks, zoom crop ke bukti klaim, berdampingan untuk tes banding",
+    "composition": "label temuan di sepertiga atas, subtitle di atas zona UI Shorts",
+    "forbidden": "dilarang: mengulang klaim unlimited/clone/100% gratis tanpa verifikasi, link unduhan tidak resmi, menyalin naskah/aset kreator sumber"
+   },
+   "cta": {
+    "awal": "tanpa CTA di awal, hasil tes dulu",
+    "tengah": "penanda 'tinggal vonisnya'",
+    "akhir": "ajakan simpan + tool berikutnya yang akan diverifikasi"
+   },
+   "safety": "Setiap klaim tool (gratis, unlimited, open source, clone, tanpa watermark, komersial) wajib diverifikasi ke sumber resmi + tes nyata sebelum diajarkan; yang belum terverifikasi disebut belum terverifikasi. URL hanya dari sumber resmi (repo/model card/situs tool), waspada situs tiruan. Lisensi output dicek terpisah dari lisensi kode. Tanpa janji views/penghasilan. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Menelan klaim unlimited/100% gratis dari judul video",
+    "Link ke situs tiruan/bukan resmi",
+    "Tidak menyebut syarat GPU/perangkat/akun",
+    "Lisensi kode dianggap otomatis lisensi output komersial",
+    "Tutorial dibuat sebelum tes hasil nyata"
+   ],
+   "example": {
+    "title": "Baidu Unlimited SVG: Klaim vs Bukti",
+    "narration": "Klaimnya foto jadi SVG editable gratis. Sumber resminya kami cek dulu.",
+    "imagePrompt": "Vertical 9:16 screen tutorial showing an official GitHub repository page with MIT license highlighted by red arrow and circle zoom, before-after photo to editable SVG layers, AI label, no watermark."
+   },
+   "checks": {
+    "label": "AI Tool Discovery",
+    "minScenes": 5,
+    "need": [
+     "sumber resmi",
+     "vonis"
+    ],
+    "fix": "Verifikasi sumber resmi, lisensi, batas gratis, dan tes banding sebelum vonis.",
+    "items": [
+     "Sumber resmi terverifikasi (repo/model card/situs resmi)",
+     "Lisensi kode + lisensi output dicek terpisah",
+     "Syarat perangkat/biaya/akun disebut jujur",
+     "Klaim gratis/unlimited diuji, bukan diulang",
+     "Tes banding hasil nyata ditunjukkan",
+     "Vonis pakai/tunda/tolak beralasan",
+     "URL resmi saja, waspada tiruan",
+     "Label AI, isi original"
+    ]
+   },
+   "ilmuNiche": "ai-tool-discovery | Alat AI baru tidak langsung dipercaya: verifikasi repo/lisensi/harga/limit/hardware/privasi dari sumber resmi, pisahkan fakta dari klaim kreator (unlimited/100% gratis/clone adalah red flag), tes banding 3-5 tugas yang sama, vonis bertanggal. Thumbnail dulu; tanpa evasi limit/bonus.",
+   "multiAngle": "Tampilan alat/situs resmi, zoom ke halaman harga/lisensi/limit, tabel tes banding, hasil tugas yang sama berdampingan.",
+   "lipSync": "Narator santai berjeda; subtitle karaoke sinkron; angka harga/limit disebut dengan tanggal cek.",
+   "dialogRules": "Satu narator; klaim kreator selalu diberi label klaim, hasil tes sendiri diberi label terverifikasi.",
+   "musicCues": "[MUSIK: teknologi ringan] pelan; [SFX: klik] saat membuka halaman bukti.",
+   "qcChecklist": [
+    "Sumber resmi terverifikasi (repo/model card/situs resmi)",
+    "Lisensi kode + lisensi output dicek terpisah",
+    "Syarat perangkat/biaya/akun disebut jujur",
+    "Klaim gratis/unlimited diuji, bukan diulang",
+    "Tes banding hasil nyata ditunjukkan",
+    "Vonis pakai/tunda/tolak beralasan",
+    "URL resmi saja, waspada tiruan",
+    "Label AI, isi original",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    "klaim ditemukan -> sumber resmi diverifikasi -> lisensi & syarat dicek -> batas gratis/unlimited diuji -> tes banding hasil nyata -> vonis jujur (pakai/tunda/tolak) -> tutorial original bila lolos"
+   ],
+   "kualitas": "Checklist verifikasi + template vonis tertanam; vonis alat selalu bertanggal."
+  },
+  "analoghorrorforge": {
+   "formatId": "analoghorrorforge",
+   "version": "2026.12.23.1",
+   "label": "Analog Horror Forge (Master Skill)",
+   "cluster": "cerita",
+   "factual": false,
+   "modeBrief": "Horor analog original gaya rekaman ditemukan: timestamp, grain/distorsi VHS, suara rusak, ketegangan dibangun pelan, aset disiapkan di luar Claude lalu brief satu kirim hemat kuota jujur, VO + SRT sinkron. Pola di-ATM dari tontonan penuh Kreator Pintar GoINsXal81Q (19:00); skill/gaya visual kompetitor tidak disalin, cerita original.",
+   "structure": "thumbnail + frame rekaman terakhir -> timestamp mulai -> suasana normal yang janggal -> gangguan kecil berulang -> bukti aneh membesar -> rekaman terputus -> penutup menggantung",
+   "hookFormulas": [
+    "REKAMAN TERAKHIR: frame paling mengganggu 0-3 detik, lalu mundur ke awal",
+    "JANGAN LIHAT: peringatan di layar yang dilanggar tokoh",
+    "SUARA SALAH: satu suara tidak cocok dengan gambar"
+   ],
+   "narration": {
+    "tempo": "santai berjeda; horor: pelan menegangkan dengan jeda panjang",
+    "sentence": "maks 16 kata/kalimat; subtitle dari SRT transkrip sinkron suara",
+    "pov": "pencerita dekat; horor: rekaman ditemukan (fiksi berlabel)",
+    "triggers": "kata pemicu: lihat titik ini, rekaman terakhir, jangan putar balik"
+   },
+   "visual": {
+    "style": "vertikal 9:16; peta: zoom bertahap negara->kota->titik, rute beranimasi, penanda lokasi; horor analog: grain VHS, timestamp, distorsi ringan, gelap kontras; label AI/fiksi tampil",
+    "angles": "peta aerial zoom, detail penanda; horor: kamera statis CCTV/handycam, close-up benda aneh",
+    "composition": "subjek/peta dominan, subtitle di atas zona UI Shorts",
+    "forbidden": "dilarang: menyalin skill/gaya visual kompetitor, mengklaim fiksi sebagai rekaman asli, evasi limit akun, janji views"
+   },
+   "cta": {
+    "awal": "tanpa CTA, hook visual dulu",
+    "tengah": "penanda titik/rekaman berikutnya",
+    "akhir": "ajakan komentar + seri berikut"
+   },
+   "safety": "Fiksi horor wajib berlabel fiksi/AI, dilarang mengklaim rekaman asli/kejadian nyata, dilarang meniru tokoh/tempat nyata sebagai pelaku, jaga SARA/UU ITE, tanpa gore berlebihan. Hemat kuota jujur, tanpa evasi limit. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Mengklaim fiksi sebagai rekaman asli",
+    "Jumpscare tanpa pembangunan ketegangan",
+    "Distorsi berlebihan menutupi cerita",
+    "Subtitle tidak sinkron SRT"
+   ],
+   "example": {
+    "title": "Rekaman Pos Jaga Terakhir",
+    "narration": "Jam dua lewat tiga belas. Kamera ini masih merekam.",
+    "imagePrompt": "Vertical 9:16 analog horror found-footage still, empty guard post at night, VHS grain, timestamp overlay space, one chair facing the wall, AI fiction label, no gore, no watermark."
+   },
+   "checks": {
+    "label": "Analog Horror Forge (Master Skill)",
+    "minScenes": 5,
+    "need": [
+     "brief satu kirim",
+     "label AI"
+    ],
+    "fix": "Siapkan aset di luar, kirim satu brief lengkap, label AI/fiksi.",
+    "items": [
+     "Aset disiapkan di luar sebelum kirim (hemat kuota jujur)",
+     "Brief satu kirim lengkap: naskah, VO, SRT, referensi, musik",
+     "Thumbnail dulu",
+     "Subtitle SRT sinkron",
+     "Label AI/fiksi tampil",
+     "Tanpa evasi limit akun"
+    ]
+   },
+   "ilmuNiche": "analog-horror-forge | Horor analog fiksi: aset disiapkan di luar, paket brief satu kirim, timestamp/grain/gangguan sinyal sebagai gaya, cerita dibangun dari rekaman fiktif berlabel jelas bukan rekaman asli. Thumbnail dulu; tanpa evasi limit akun; jangan mengklaim kejadian nyata.",
+   "multiAngle": "Frame kamera statis sudut ruangan, zoom digital kasar ke titik gelap, potongan sinyal/grain, teks timestamp sebagai penanda waktu.",
+   "lipSync": "Suara narator/rekaman fiktif dengan jeda panjang; subtitle karaoke tetap terbaca; keheningan dipakai sebagai tekanan.",
+   "dialogRules": "Dialog minimal dan terputus-putus sesuai gaya rekaman; label fiksi/AI tampil jelas.",
+   "musicCues": "[MUSIK: drone horor sangat pelan], [SFX: static], [SFX: dengung]; hening sebelum jumpscare secukupnya.",
+   "qcChecklist": [
+    "Aset disiapkan di luar sebelum kirim (hemat kuota jujur)",
+    "Brief satu kirim lengkap: naskah, VO, SRT, referensi, musik",
+    "Thumbnail dulu",
+    "Subtitle SRT sinkron",
+    "Label AI/fiksi tampil",
+    "Tanpa evasi limit akun",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    "thumbnail + frame rekaman terakhir -> timestamp mulai -> suasana normal yang janggal -> gangguan kecil berulang -> bukti aneh membesar -> rekaman terputus -> penutup menggantung"
+   ],
+   "kualitas": "Label fiksi wajib; QC keterbacaan subtitle di atas grain."
+  },
+  "characterforge": {
+   "formatId": "characterforge",
+   "version": "2026.12.23.1",
+   "label": "Character Forge (Master Skill)",
+   "cluster": "cerita",
+   "factual": false,
+   "modeBrief": "Membangun karakter AI original yang konsisten antar scene: character bible terkunci (wajah, rambut, pakaian, properti, palet, gaya), prompt anatomi per slot, A/B model gambar (mis. Seedream 4 vs GPT Image 1) dengan prompt sama, skor konsistensi, lalu image-to-video (mis. Seedance 2 Fast) + audio. Pola di-ATM dari tontonan penuh AICharaLab Heru Saputro CIFbbHZI5yY (7:55); karakter/prompt kreator tidak disalin.",
+   "structure": "character bible terkunci -> prompt anatomi (subjek/wajah/rambut/pakaian/pose/kamera/setting/properti/gaya) -> A/B model gambar prompt sama -> skor konsistensi -> kunci referensi pemenang -> prompt scene memakai bible -> image-to-video + audio -> QC antar scene",
+   "hookFormulas": [
+    "KARAKTER SAMA: tokoh sama tampil di 3 scene berbeda dalam 3 detik pertama",
+    "BIBLE DULU: lembar karakter terkunci ditampilkan sebelum cerita mulai",
+    "A/B MODEL: prompt sama, dua model, penonton menilai konsistensinya"
+   ],
+   "narration": {
+    "tempo": "dialog/narasi sesuai format; karakter tidak berubah suara antar scene",
+    "sentence": "sebut nama + ciri terkunci yang sama di tiap prompt scene",
+    "pov": "tokoh sebagai subjek dominan tiap scene",
+    "triggers": "kata pemicu: karakter yang sama, kunci wajahnya, scene berikutnya"
+   },
+   "visual": {
+    "style": "satu gaya visual terkunci (fotoreal/anime/3D), palet warna tetap, tokoh dominan 50-60% frame, label AI",
+    "angles": "character sheet: depan/samping/ekspresi; scene: close-up emosi, medium aksi, wide konteks",
+    "composition": "referensi karakter di samping hasil scene untuk QC konsistensi",
+    "forbidden": "dilarang: wajah/rambut/pakaian berubah antar scene, meniru karakter berhak cipta/orang nyata tanpa izin, menyalin karakter/prompt kreator sumber"
+   },
+   "cta": {
+    "awal": "tanpa CTA, bukti konsistensi dulu",
+    "tengah": "ajak komentar model A atau B",
+    "akhir": "seri episode karakter berikutnya"
+   },
+   "safety": "Karakter original; dilarang meniru karakter berhak cipta atau wajah orang nyata tanpa izin. Model/platform (AICharaLab, Seedream, Seedance, GPT Image) mengikuti ketentuan & kredit penyedia; A/B dicatat jujur (prompt sama, hasil apa adanya). Label AI wajib. Tanpa janji views/penghasilan. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Tidak ada character bible (prompt berubah-ubah)",
+    "A/B model dengan prompt berbeda (tidak adil)",
+    "Referensi pemenang tidak dikunci untuk scene",
+    "Skor konsistensi tidak dicek antar scene",
+    "Image-to-video tanpa menyebut audio/dialog"
+   ],
+   "example": {
+    "title": "Rani, Pelayan Pemilik Hotel",
+    "narration": "Karakter yang sama, dari cover sampai scene terakhir.",
+    "imagePrompt": "Character sheet vertical 9:16, Indonesian woman in her late 20s, long black hair low ponytail, warm brown eyes, small mole on left cheek, simple white waiter uniform with black apron, front/side/expression views, consistent palette, AI label, no watermark."
+   },
+   "checks": {
+    "label": "Character Forge",
+    "minScenes": 3,
+    "need": [
+     "character bible",
+     "skor"
+    ],
+    "fix": "Lengkapi bible, A/B prompt sama, skor konsistensi, kunci referensi.",
+    "items": [
+     "Character bible lengkap semua slot",
+     "Prompt anatomi dipakai konsisten",
+     "A/B model prompt sama + skor dicatat",
+     "Referensi pemenang terkunci",
+     "Wajah/rambut/pakaian sama antar scene",
+     "Audio/dialog disebut di prompt video",
+     "Label AI, karakter original"
+    ]
+   },
+   "ilmuNiche": "character-forge | Character bible terkunci (wajah/tanda khas, rambut, pakaian, properti, palet, gaya, suara), prompt anatomi per slot, A/B model dengan prompt sama dan rubrik skor konsistensi (wajah 25, rambut 20, pakaian 20, gaya/palet 20, detail 15), referensi pemenang dikunci untuk semua scene, lalu image-to-video + audio. Dilarang meniru karakter berhak cipta. Thumbnail memakai karakter terkunci yang sama.",
+   "multiAngle": "Character sheet depan/samping/ekspresi, close-up wajah untuk cek konsistensi, full body untuk pakaian, scene aksi untuk gerak.",
+   "lipSync": "Bila karakter berbicara: close-up mulut bergerak sinkron dialog; suara karakter konsisten antar scene.",
+   "dialogRules": "Dialog pendek berlabel nama karakter; gaya bicara sesuai character bible.",
+   "musicCues": "[MUSIK: tema karakter] konsisten sebagai identitas; SFX aksi per scene.",
+   "qcChecklist": [
+    "Character bible lengkap semua slot",
+    "Prompt anatomi dipakai konsisten",
+    "A/B model prompt sama + skor dicatat",
+    "Referensi pemenang terkunci",
+    "Wajah/rambut/pakaian sama antar scene",
+    "Audio/dialog disebut di prompt video",
+    "Label AI, karakter original",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    {
+     "step": "1. Character Bible",
+     "options": [
+      "wajah + tanda khas",
+      "rambut",
+      "pakaian + properti",
+      "palet + gaya visual",
+      "suara tokoh"
+     ]
+    },
+    {
+     "step": "2. Prompt Anatomi",
+     "options": [
+      "subjek, wajah, rambut, pakaian, pose, kamera, setting, properti, gaya",
+      "negatif: jangan ubah wajah/pakaian"
+     ]
+    },
+    {
+     "step": "3. A/B Model",
+     "options": [
+      "prompt sama persis di dua model (mis. Seedream 4 vs GPT Image 1)",
+      "skor: wajah, rambut, pakaian, gaya, detail"
+     ]
+    },
+    {
+     "step": "4. Kunci Referensi",
+     "options": [
+      "hasil pemenang jadi referensi semua scene",
+      "character sheet disimpan"
+     ]
+    },
+    {
+     "step": "5. Image-to-Video + Audio",
+     "options": [
+      "prompt gerak + kamera + dialog/audio per scene (mis. Seedance)",
+      "QC konsistensi antar scene + label AI"
+     ]
+    }
+   ],
+   "kualitas": "Rubrik skor konsistensi 100 poin tertanam; karakter lolos bila wajah/pakaian stabil antar scene."
+  },
+  "codevideoexplainer": {
+   "formatId": "codevideoexplainer",
+   "version": "2026.12.23.1",
+   "label": "Code-Video Explainer (Master Skill)",
+   "cluster": "tutorial",
+   "factual": false,
+   "modeBrief": "Ide jadi video 2D/3D lewat AI menulis kode scene (HTML/Canvas/animasi) lalu render lokal jadi MP4: mode drama/cinematic/explainer, scene berkode deterministik, hemat kuota karena render di perangkat sendiri. Pola di-ATM dari tontonan penuh RYULAB Code to Video Studio vv4yew5vvbE (4:44). Klaim tanpa kredit/unlimited TIDAK terverifikasi dan tidak dipakai: biaya mengikuti AI penulis kode + listrik/perangkat lokal.",
+   "structure": "thumbnail + hook hasil -> ide + mode (drama/cinematic/explainer) -> AI menulis kode scene per beat -> pratinjau lokal -> revisi kode -> render MP4 lokal -> VO/SRT/karaoke -> label AI",
+   "hookFormulas": [
+    "IDE JADI VIDEO: kode scene berjalan jadi animasi",
+    "TANPA RENDER CLOUD: render di laptop sendiri"
+   ],
+   "narration": {
+    "tempo": "santai berjeda sesuai format",
+    "sentence": "maks 16 kata/kalimat",
+    "pov": "pencerita/pemandu dekat",
+    "triggers": "kata pemicu: satu prompt, hasil nyata, batasnya"
+   },
+   "visual": {
+    "style": "vertikal 9:16, subjek dominan, subtitle karaoke 3 kata, label AI",
+    "angles": "variasi angle per scene",
+    "composition": "subjek tengah, subtitle di atas zona UI",
+    "forbidden": "dilarang evasi limit/bonus, klaim unlimited tanpa bukti, salin isi kompetitor"
+   },
+   "cta": {
+    "awal": "hasil dulu",
+    "tengah": "penanda kemajuan",
+    "akhir": "simpan + seri berikut"
+   },
+   "safety": "Kode scene original; jangan klaim unlimited/tanpa kredit. Fakta explainer wajib bersumber. Label AI wajib. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Klaim unlimited tanpa bukti",
+    "Kode tidak dipratinjau sebelum render",
+    "Fakta explainer tanpa sumber"
+   ],
+   "example": {
+    "title": "Kenapa Langit Biru, Animasi Kode",
+    "narration": "Cahaya matahari dihamburkan udara. Itu sebabnya langit biru.",
+    "imagePrompt": "Vertical 9:16 flat 2D explainer animation frame, sun rays scattering in blue sky diagram, clean shapes, AI label."
+   },
+   "checks": {
+    "label": "Code-Video Explainer (Master Skill)",
+    "minScenes": 3,
+    "need": [
+     "label AI"
+    ],
+    "fix": "Sebut batas/kuota jujur, label AI.",
+    "items": [
+     "Mode dipilih sadar",
+     "Kode scene per beat + pratinjau",
+     "Render lokal MP4 terverifikasi",
+     "Biaya disebut jujur",
+     "Label AI"
+    ]
+   },
+   "ilmuNiche": "code-video-explainer | Ide jadi video explainer lewat scene berkode deterministik: AI menulis kode scene, pratinjau lokal, render MP4 lokal hemat kuota. Mode drama/cinematic/explainer dipilih di awal. Klaim tanpa kredit/unlimited tidak dipakai; biaya dan batas disebut jujur. Thumbnail dulu.",
+   "multiAngle": "Diagram/diagram alir bergerak, zoom ke bagian yang dijelaskan, panah + label sinkron narasi, ringkasan visual penutup.",
+   "lipSync": "Narator santai berjeda; animasi kode disinkronkan ke penanda waktu narasi; subtitle karaoke 3 kata.",
+   "dialogRules": "Satu narator explainer; istilah teknis dijelaskan dengan bahasa sederhana saat pertama disebut.",
+   "musicCues": "[MUSIK: explainer ringan] pelan; [SFX: pop/klik] saat elemen diagram muncul.",
+   "qcChecklist": [
+    "Mode dipilih sadar",
+    "Kode scene per beat + pratinjau",
+    "Render lokal MP4 terverifikasi",
+    "Biaya disebut jujur",
+    "Label AI",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    "thumbnail + hook hasil -> ide + mode (drama/cinematic/explainer) -> AI menulis kode scene per beat -> pratinjau lokal -> revisi kode -> render MP4 lokal -> VO/SRT/karaoke -> label AI"
+   ],
+   "kualitas": "Render lokal deterministik; QC sinkron animasi-narasi per scene."
+  },
+  "composerrouter": {
+   "formatId": "composerrouter",
+   "version": "2026.12.23.1",
+   "label": "Composer Satu Prompt — Multi-Model Router (Master Skill)",
+   "cluster": "tutorial",
+   "factual": false,
+   "modeBrief": "Satu kotak prompt untuk gambar 4K + video pendek: composer original Yamaru merutekan satu brief ke model gambar lalu model video yang dipilih (mis. Seedream 5.5 gambar, Vivix W1.2 video 15 dtk di Vivix Studio), dengan estimasi kredit, checkpoint, dan fallback model. Pola di-ATM dari tontonan penuh Vivix Studio Heru Saputro Ns822kNvuc4 (12:34). Bonus Gem/akun: pakai akun sah sendiri sesuai ketentuan; dilarang mereplikasi celah email sementara/bonus berulang.",
+   "structure": "thumbnail + hook hasil -> satu prompt composer (subjek/gaya/rasio/durasi/audio) -> router pilih model gambar -> QC gambar 4K -> router model video 15 dtk -> checkpoint unduh -> finishing karaoke+label AI",
+   "hookFormulas": [
+    "SATU PROMPT: satu kotak, gambar+video jadi",
+    "HASIL DULU: klip final 3 detik pertama"
+   ],
+   "narration": {
+    "tempo": "santai berjeda sesuai format",
+    "sentence": "maks 16 kata/kalimat",
+    "pov": "pencerita/pemandu dekat",
+    "triggers": "kata pemicu: satu prompt, hasil nyata, batasnya"
+   },
+   "visual": {
+    "style": "vertikal 9:16, subjek dominan, subtitle karaoke 3 kata, label AI",
+    "angles": "variasi angle per scene",
+    "composition": "subjek tengah, subtitle di atas zona UI",
+    "forbidden": "dilarang evasi limit/bonus, klaim unlimited tanpa bukti, salin isi kompetitor"
+   },
+   "cta": {
+    "awal": "hasil dulu",
+    "tengah": "penanda kemajuan",
+    "akhir": "simpan + seri berikut"
+   },
+   "safety": "Kredit/bonus mengikuti ketentuan penyedia dan akun sah sendiri; dilarang email sementara/akun ganda untuk bonus berulang atau evasi limit. Klaim resolusi/durasi diverifikasi dari hasil unduhan. Label AI wajib. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Mengejar bonus dengan email sementara",
+    "Tidak cek resolusi/durasi hasil unduhan",
+    "Prompt tanpa rasio/durasi/audio"
+   ],
+   "example": {
+    "title": "Satu Prompt Jadi Klip 15 Detik",
+    "narration": "Satu prompt. Gambar dulu, lalu videonya bergerak.",
+    "imagePrompt": "Vertical 9:16 cinematic still from one composer prompt, locked subject, dramatic light, AI label, no watermark."
+   },
+   "checks": {
+    "label": "Composer Satu Prompt — Multi-Model Router (Master Skill)",
+    "minScenes": 3,
+    "need": [
+     "label AI"
+    ],
+    "fix": "Sebut batas/kuota jujur, label AI.",
+    "items": [
+     "Satu prompt lengkap subjek/gaya/rasio/durasi",
+     "Model gambar+video dipilih sadar kredit",
+     "Hasil 4K/15dtk diverifikasi file",
+     "Tanpa celah bonus/email sementara",
+     "Label AI"
+    ]
+   },
+   "ilmuNiche": "composer-router | Satu kotak prompt, banyak model: router memilih model gambar lalu model video sesuai tugas, resolusi/durasi hasil di-QC dari file nyata, checkpoint tiap tahap, fallback terjadwal bila model gagal/limit — tanpa evasi limit dan tanpa celah bonus/email sementara; bonus hanya untuk akun sah sesuai ketentuan penyedia. Thumbnail dulu sebelum render video.",
+   "multiAngle": "Satu composer dengan tab mode gambar/video, kartu model terpilih, pratinjau hasil tiap tahap, tabel QC resolusi/durasi.",
+   "lipSync": "Bila video berdialog: cek mulut bergerak sinkron; subtitle karaoke ditambah di finishing.",
+   "dialogRules": "Prompt dialog ditulis berlabel tokoh; satu instruksi jelas per generate.",
+   "musicCues": "[MUSIK: suasana scene] di finishing; audio bawaan model dicek sebelum dipakai.",
+   "qcChecklist": [
+    "Satu prompt lengkap subjek/gaya/rasio/durasi",
+    "Model gambar+video dipilih sadar kredit",
+    "Hasil 4K/15dtk diverifikasi file",
+    "Tanpa celah bonus/email sementara",
+    "Label AI",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    "thumbnail + hook hasil -> satu prompt composer (subjek/gaya/rasio/durasi/audio) -> router pilih model gambar -> QC gambar 4K -> router model video 15 dtk -> checkpoint unduh -> finishing karaoke+label AI"
+   ],
+   "kualitas": "QC file hasil (resolusi/durasi) wajib; klaim spesifikasi penyedia diverifikasi dari file, bukan brosur."
+  },
+  "mapstoryforge": {
+   "formatId": "mapstoryforge",
+   "version": "2026.12.23.1",
+   "label": "Map Story Forge (Master Skill)",
+   "cluster": "cerita",
+   "factual": true,
+   "modeBrief": "Animasi peta bercerita original: rute perjalanan/peristiwa di peta beranimasi (zoom negara ke titik, garis rute, penanda), aset disiapkan di luar Claude (naskah, VO ElevenLabs/AI Studio, transkrip SRT TurboScribe, referensi) lalu satu brief lengkap dikirim sekali untuk hemat kuota secara jujur. Pola di-ATM dari tontonan penuh Kreator Pintar GoINsXal81Q (19:00); skill/gaya visual kompetitor tidak disalin.",
+   "structure": "thumbnail + hook titik tujuan -> peta luas -> zoom bertahap -> rute beranimasi titik demi titik -> fakta/kejadian tiap titik -> tiba di tujuan -> penutup + seri rute berikut",
+   "hookFormulas": [
+    "TUJUAN DULU: titik akhir ditampilkan, lalu 'bagaimana sampai ke sini?'",
+    "RUTE MUSTAHIL: garis rute melewati tempat tak terduga",
+    "ZOOM MISTERI: satu titik kecil di peta ternyata menyimpan cerita besar"
+   ],
+   "narration": {
+    "tempo": "santai berjeda; horor: pelan menegangkan dengan jeda panjang",
+    "sentence": "maks 16 kata/kalimat; subtitle dari SRT transkrip sinkron suara",
+    "pov": "pencerita dekat; horor: rekaman ditemukan (fiksi berlabel)",
+    "triggers": "kata pemicu: lihat titik ini, rekaman terakhir, jangan putar balik"
+   },
+   "visual": {
+    "style": "vertikal 9:16; peta: zoom bertahap negara->kota->titik, rute beranimasi, penanda lokasi; horor analog: grain VHS, timestamp, distorsi ringan, gelap kontras; label AI/fiksi tampil",
+    "angles": "peta aerial zoom, detail penanda; horor: kamera statis CCTV/handycam, close-up benda aneh",
+    "composition": "subjek/peta dominan, subtitle di atas zona UI Shorts",
+    "forbidden": "dilarang: menyalin skill/gaya visual kompetitor, mengklaim fiksi sebagai rekaman asli, evasi limit akun, janji views"
+   },
+   "cta": {
+    "awal": "tanpa CTA, hook visual dulu",
+    "tengah": "penanda titik/rekaman berikutnya",
+    "akhir": "ajakan komentar + seri berikut"
+   },
+   "safety": "Fakta tempat/jarak/tahun wajib bersumber bila diklaim nyata; peta ilustrasi disebut ilustrasi. Hemat kuota = persiapan aset + brief satu kirim, dilarang evasi limit akun. Label AI wajib. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Zoom peta melompat tanpa konteks",
+    "Titik lokasi salah tempat",
+    "Brief dikirim berkali-kali boros kuota",
+    "Fakta tempat tanpa sumber"
+   ],
+   "example": {
+    "title": "Rute Naga Terakhir: Komodo ke Rinca",
+    "narration": "Lihat titik ini. Di sinilah naga terakhir itu tinggal.",
+    "imagePrompt": "Vertical 9:16 animated map illustration of Lesser Sunda islands Indonesia, glowing route line from Komodo to Rinca island, location pins, gradual zoom feel, AI label, no watermark."
+   },
+   "checks": {
+    "label": "Map Story Forge (Master Skill)",
+    "minScenes": 5,
+    "need": [
+     "brief satu kirim",
+     "label AI"
+    ],
+    "fix": "Siapkan aset di luar, kirim satu brief lengkap, label AI/fiksi.",
+    "items": [
+     "Aset disiapkan di luar sebelum kirim (hemat kuota jujur)",
+     "Brief satu kirim lengkap: naskah, VO, SRT, referensi, musik",
+     "Thumbnail dulu",
+     "Subtitle SRT sinkron",
+     "Label AI/fiksi tampil",
+     "Tanpa evasi limit akun"
+    ]
+   },
+   "ilmuNiche": "map-story-forge | Cerita peta narasi: aset disiapkan di luar alat render (naskah, VO, transkrip SRT, referensi, musik, thumbnail dulu) lalu satu paket brief lengkap dikirim sekali jalan demi hemat kuota jujur, tanpa evasi limit akun. Scene peta: zoom bertahap, rute bergerak, penanda lokasi, fakta bersumber fail-closed untuk klaim sejarah/geografi.",
+   "multiAngle": "Peta jauh untuk konteks wilayah, zoom bertahap ke lokasi, close-up penanda/rute, sisipan ilustrasi peristiwa berlabel AI.",
+   "lipSync": "Narator santai berjeda; subtitle karaoke sinkron; nama tempat disebut saat penandanya tersorot.",
+   "dialogRules": "Satu narator; tanggal dan nama tokoh/tempat disebut persis sumber; legenda dibedakan dari fakta.",
+   "musicCues": "[MUSIK: epik perjalanan pelan] di bawah narasi; [SFX: whoosh zoom] saat peta mendekat.",
+   "qcChecklist": [
+    "Aset disiapkan di luar sebelum kirim (hemat kuota jujur)",
+    "Brief satu kirim lengkap: naskah, VO, SRT, referensi, musik",
+    "Thumbnail dulu",
+    "Subtitle SRT sinkron",
+    "Label AI/fiksi tampil",
+    "Tanpa evasi limit akun",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    "thumbnail + hook titik tujuan -> peta luas -> zoom bertahap -> rute beranimasi titik demi titik -> fakta/kejadian tiap titik -> tiba di tujuan -> penutup + seri rute berikut"
+   ],
+   "kualitas": "Paket brief satu kirim .md tertanam; fakta peta wajib sumber tercantum."
+  },
+  "microdramaforge": {
+   "formatId": "microdramaforge",
+   "version": "2026.12.23.1",
+   "label": "Micro-Drama Forge (Master Skill)",
+   "cluster": "cerita",
+   "factual": false,
+   "modeBrief": "Micro-drama vertikal original berbantuan AI: hook hasil dulu, kuesioner terpandu (genre, tokoh terkunci, konflik, jumlah scene, rasio), master prompt original Yamaru, paket produksi per scene (dialog multi-suara, prompt gambar, prompt video, SFX/musik), batch gambar dengan referensi tokoh dibuat dulu, batch video terjadwal mengikuti kredit/kuota akun sendiri (tanpa evasi limit), satu instruksi eksekusi ke Google Flow Agent, checkpoint unduh per batch, finishing rakit+musik+karaoke+thumbnail+label AI. Pola di-ATM dari tontonan penuh NewN_id hpmXouygWnA (17:08); master prompt dan cerita kreator tidak disalin.",
+   "structure": "thumbnail/cover + hook hasil dulu -> kuesioner terpandu -> master prompt original -> paket produksi 6 scene (default) -> batch gambar: referensi tokoh dulu lalu scene -> batch video terjadwal per kredit -> checkpoint unduh -> finishing (rakit, musik, karaoke, label AI) -> QA + publishing pack",
+   "hookFormulas": [
+    "HASIL DULU: adegan paling menegangkan 0-3 detik, lalu 'tiga jam sebelumnya…'",
+    "IDENTITAS TERSEMBUNYI: tokoh diremehkan, penonton tahu dia siapa sebenarnya",
+    "SATU KALIMAT: satu kalimat memicu konflik seluruh episode",
+    "PILIHAN MUSTAHIL: tokoh harus memilih dua hal yang sama-sama penting"
+   ],
+   "narration": {
+    "tempo": "dialog drama pendek menghentak saat konflik, jeda napas antar adegan; satu scene satu beat 6-12 detik",
+    "sentence": "dialog maks 14 kata per baris, multi-suara per tokoh, [SFX] dan [MUSIK: suasana] per scene",
+    "pov": "adegan langsung orang pertama/ketiga dekat, bukan narator menjelaskan semua",
+    "triggers": "kata pemicu: ternyata, dengarkan baik-baik, mulai hari ini, kamu akan menyesal"
+   },
+   "visual": {
+    "style": "vertikal 9:16 sinematik, tokoh terkunci sama di cover+semua scene (wajah, rambut, pakaian), gambar bergerak + gerakan kamera, multi-angle, subtitle karaoke 3 kata, label AI",
+    "angles": "close-up emosi konflik, over-the-shoulder konfrontasi, wide establishing lokasi baru, low angle tokoh berkuasa",
+    "composition": "tokoh dominan 50-60% frame, momen tengah aksi, subtitle di atas zona UI Shorts",
+    "forbidden": "dilarang: tokoh berubah wajah/pakaian antar scene, menyalin master prompt/cerita/aset kreator sumber, merancang evasi limit/kredit, janji views/penghasilan"
+   },
+   "cta": {
+    "awal": "tanpa CTA di awal, hook konflik saja",
+    "tengah": "cliffhanger tengah + 'tonton sampai akhir'",
+    "akhir": "cliffhanger episode berikut + ajakan komentar pilihan tokoh"
+   },
+   "safety": "Cerita dan master prompt original Yamaru; pola workflow boleh di-ATM, isi kreator lain tidak disalin. Batch video dijadwalkan mengikuti kredit/kuota dan ketentuan penyedia (ChatGPT/Google Flow) — dilarang merancang evasi limit, akun palsu, atau bypass kredit; rotasi hanya akun sah milik sendiri sesuai ketentuan layanan, atau tunggu kuota pulih. Label AI wajib. Tanpa janji views/penghasilan. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Referensi tokoh tidak dibuat dulu (wajah berubah antar scene)",
+    "Gambar dan video dicampur tanpa batch/checkpoint",
+    "Kredit habis di tengah tanpa jadwal batch",
+    "Thumbnail dibuat sesudah video",
+    "Dialog satu suara untuk semua tokoh"
+   ],
+   "example": {
+    "title": "Pelayan yang Ternyata Pemilik Hotel",
+    "narration": "\"Kamu dipecat hari ini juga.\" — padahal hotel ini miliknya.",
+    "imagePrompt": "Vertical 9:16 cinematic micro-drama still, young Indonesian woman in simple waiter uniform standing calmly in a luxurious hotel lobby while a manager points at her angrily, locked character same face and outfit, dramatic chandelier light, close-up emotion, AI label, no text, no watermark."
+   },
+   "checks": {
+    "label": "Micro-Drama Forge",
+    "minScenes": 6,
+    "need": [
+     "referensi tokoh",
+     "label AI"
+    ],
+    "fix": "Kunci referensi tokoh dulu, jadwalkan batch video per kredit, finishing karaoke+thumbnail+label AI.",
+    "items": [
+     "Thumbnail/cover dibuat sebelum video",
+     "Hook hasil/konflik 0-3 detik",
+     "Tokoh terkunci sama di cover+semua scene",
+     "Dialog multi-suara + SFX/musik per scene",
+     "Batch gambar referensi tokoh dulu + checkpoint",
+     "Batch video terjadwal per kredit, tanpa evasi limit",
+     "Finishing: rakit, musik, karaoke sinkron",
+     "Label AI aktif",
+     "Cerita/master prompt original"
+    ]
+   },
+   "ilmuNiche": "micro-drama-forge | Kuesioner terpandu (genre/tokoh terkunci/konflik/jumlah scene/kredit), paket produksi per scene (dialog multi-suara, prompt gambar, prompt video, SFX/musik), batch gambar referensi tokoh dulu, batch video terjadwal mengikuti kredit akun sendiri — kredit habis berarti jadwalkan batch berikut, tanpa evasi limit. Finishing wajib: rakit, musik/SFX, karaoke, thumbnail dulu, label AI. Cerita dan master prompt original Yamaru.",
+   "multiAngle": "Master shot adegan, close-up tokoh berbicara, reaksi lawan bicara, wide penutup; adegan kunci minimal 3 angle, tokoh/pakaian terkunci.",
+   "lipSync": "Dialog multi-suara berlabel nama, maks 2 kalimat per giliran; close-up mulut bergerak sinkron suara tokohnya.",
+   "dialogRules": "Tiap tokoh satu suara konsisten; dialog sesuai adegan dan blocking; narator hanya menjembatani.",
+   "musicCues": "[MUSIK: suasana per scene] mengikuti emosi, [SFX] pada momen aksi; volume musik di bawah dialog.",
+   "qcChecklist": [
+    "Thumbnail/cover dibuat sebelum video",
+    "Hook hasil/konflik 0-3 detik",
+    "Tokoh terkunci sama di cover+semua scene",
+    "Dialog multi-suara + SFX/musik per scene",
+    "Batch gambar referensi tokoh dulu + checkpoint",
+    "Batch video terjadwal per kredit, tanpa evasi limit",
+    "Finishing: rakit, musik, karaoke sinkron",
+    "Label AI aktif",
+    "Cerita/master prompt original",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    {
+     "step": "1. Kuesioner Terpandu",
+     "options": [
+      "genre + nada",
+      "tokoh utama + ciri terkunci",
+      "konflik + twist",
+      "jumlah scene (default 6) + rasio 9:16",
+      "thumbnail/cover dulu"
+     ]
+    },
+    {
+     "step": "2. Master Prompt Original",
+     "options": [
+      "satu master prompt Yamaru untuk penulis AI (ChatGPT/Gemini/Muse)",
+      "keluaran JSON per scene: dialog, prompt gambar, prompt video, SFX/musik"
+     ]
+    },
+    {
+     "step": "3. Batch Gambar",
+     "options": [
+      "referensi tokoh dibuat dan dikunci dulu",
+      "gambar scene batch mengikuti referensi",
+      "checkpoint unduh + QC konsistensi tokoh"
+     ]
+    },
+    {
+     "step": "4. Batch Video Terjadwal",
+     "options": [
+      "video per scene mengikuti kredit/kuota akun sendiri",
+      "satu instruksi eksekusi ke Google Flow Agent",
+      "kredit habis = jadwalkan batch berikutnya, tanpa evasi limit",
+      "checkpoint unduh tiap batch"
+     ]
+    },
+    {
+     "step": "5. Finishing",
+     "options": [
+      "rakit urutan scene + transisi",
+      "musik + SFX di bawah dialog",
+      "subtitle karaoke 3 kata sinkron",
+      "thumbnail/cover hook + label AI",
+      "QA proof playback + publishing pack"
+     ]
+    }
+   ],
+   "kualitas": "Paket 6 scene default + checkpoint unduh; render film penuh tetap wajib QC hasil."
+  },
+  "modeltestjujur": {
+   "formatId": "modeltestjujur",
+   "version": "2026.12.23.1",
+   "label": "Uji Model Jujur — Kuota Bertanggal (Master Skill)",
+   "cluster": "tutorial",
+   "factual": false,
+   "modeBrief": "Menguji model AI gambar/video baru secara jujur: catat tanggal uji, kuota gratis terbatas apa adanya, batas fitur gratis (mis. tanpa gambar referensi), prompt uji sama, hasil + waktu + biaya dicatat, vonis bertanggal. Contoh pola fal AI: Nano Banana 3 gambar 4K + HappyWan video 10 dtk dari tontonan penuh Heru Saputro whWfTXHRbHY (11:26). Dilarang rotasi akun untuk evasi kuota.",
+   "structure": "klaim model -> catat tanggal+kuota+batas gratis -> prompt uji sama -> hasil/waktu/biaya dicatat -> banding jalur Yamaru -> vonis bertanggal",
+   "hookFormulas": [
+    "UJI HARI INI: tanggal dan kuota disebut di awal",
+    "BATASNYA: fitur gratis yang tidak ada disebut terang"
+   ],
+   "narration": {
+    "tempo": "santai berjeda sesuai format",
+    "sentence": "maks 16 kata/kalimat",
+    "pov": "pencerita/pemandu dekat",
+    "triggers": "kata pemicu: satu prompt, hasil nyata, batasnya"
+   },
+   "visual": {
+    "style": "vertikal 9:16, subjek dominan, subtitle karaoke 3 kata, label AI",
+    "angles": "variasi angle per scene",
+    "composition": "subjek tengah, subtitle di atas zona UI",
+    "forbidden": "dilarang evasi limit/bonus, klaim unlimited tanpa bukti, salin isi kompetitor"
+   },
+   "cta": {
+    "awal": "hasil dulu",
+    "tengah": "penanda kemajuan",
+    "akhir": "simpan + seri berikut"
+   },
+   "safety": "Kuota/batas berubah sewaktu-waktu: vonis selalu bertanggal dan diuji ulang sebelum diajarkan lagi. Dilarang rotasi akun evasi kuota. Label AI wajib. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Vonis tanpa tanggal",
+    "Batas gratis disembunyikan",
+    "Rotasi akun mengejar kuota"
+   ],
+   "example": {
+    "title": "Uji Nano Banana 3 Hari Ini",
+    "narration": "Hari ini kami uji. Kuota gratisnya terbatas, ini batasnya.",
+    "imagePrompt": "Vertical 9:16 model test screen, prompt and generated image side by side, date and quota note highlighted, AI label."
+   },
+   "checks": {
+    "label": "Uji Model Jujur — Kuota Bertanggal (Master Skill)",
+    "minScenes": 3,
+    "need": [
+     "label AI"
+    ],
+    "fix": "Sebut batas/kuota jujur, label AI.",
+    "items": [
+     "Tanggal uji dicatat",
+     "Kuota+batas gratis disebut",
+     "Prompt sama, hasil apa adanya",
+     "Vonis bertanggal",
+     "Tanpa evasi kuota"
+    ]
+   },
+   "ilmuNiche": "uji-model-jujur | Model AI diuji dengan prompt yang sama, tanggal uji dicatat, kuota gratis dan batasnya disebut apa adanya (mis. tanpa gambar referensi di tier gratis), hasil dan kegagalan ditampilkan, vonis bertanggal karena kebijakan penyedia bisa berubah. Tanpa rotasi akun untuk evasi kuota. Thumbnail dulu.",
+   "multiAngle": "Layar platform dengan zoom ke kuota/batas, prompt yang sama untuk semua model, hasil berdampingan, tabel vonis.",
+   "lipSync": "Narator santai berjeda; subtitle karaoke sinkron; angka kuota disebut dengan tanggal cek.",
+   "dialogRules": "Satu narator; bedakan klaim penyedia, hasil tes sendiri, dan opini.",
+   "musicCues": "[MUSIK: teknologi ringan] pelan di bawah narasi.",
+   "qcChecklist": [
+    "Tanggal uji dicatat",
+    "Kuota+batas gratis disebut",
+    "Prompt sama, hasil apa adanya",
+    "Vonis bertanggal",
+    "Tanpa evasi kuota",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    "klaim model -> catat tanggal+kuota+batas gratis -> prompt uji sama -> hasil/waktu/biaya dicatat -> banding jalur Yamaru -> vonis bertanggal"
+   ],
+   "kualitas": "Vonis selalu bertanggal; kuota/batas diverifikasi ulang sebelum dikutip lagi."
+  },
+  "tutorialhpsatset": {
+   "formatId": "tutorialhpsatset",
+   "version": "2026.12.23.1",
+   "label": "Tutorial HP Sat-Set",
+   "cluster": "kreator",
+   "factual": false,
+   "modeBrief": "Shorts tutorial teknologi/AI/editing di HP: hasil akhir ditunjukkan di detik pertama, lalu maksimal 3-5 langkah layar HP dengan panah merah + lingkaran sorot + zoom sinkron narasi, bukti hasil di akhir, CTA simpan/subscribe + funnel sosmed. Original Yamaru, pola di-ATM dari format tutorial Shorts channel FR Tutorial.",
+   "structure": "hasil dulu (0-3 dtk) -> masalah singkat -> langkah 1..3/5 (satu langkah satu scene, panah+zoom ke tombol/menu yang disebut) -> bukti hasil sebelum-sesudah -> CTA simpan + janji seri berikutnya",
+   "hookFormulas": [
+    "HASIL DULU: frame pertama hasil akhir + teks <=6 kata ('Thumbnail kecil, tetap terbaca!'), baru cara membuatnya.",
+    "TANPA APLIKASI BERAT: 'Cukup dari HP, tanpa laptop' untuk tutorial yang memang bisa di HP.",
+    "KESALAHAN UMUM: buka dengan kesalahan yang sering dilakukan penonton, lalu perbaikannya dalam 3 langkah.",
+    "SATU TOMBOL: satu fitur/tombol yang jarang diketahui, ditunjukkan efeknya dulu baru letaknya."
+   ],
+   "narration": {
+    "pov": "pemandu dekat orang kedua ('langkah satu, ketuk...'), seolah mendampingi penonton memegang HP",
+    "sentence": "maks 12 kata per kalimat; teks layar maks 6 kata; nama menu/tombol disebut persis seperti di layar",
+    "tempo": "santai berjeda tapi padat: kalimat pendek, jeda napas antar langkah, satu langkah satu scene 6-10 detik, total 45-75 detik",
+    "triggers": "kata pemicu: cukup dari HP, tanpa ribet, langkah satu, terakhir tes dulu, simpan biar tidak hilang"
+   },
+   "visual": {
+    "angles": "full layar HP untuk konteks, zoom crop ke tombol/menu untuk langkah, before-after berdampingan untuk bukti hasil",
+    "composition": "label langkah sepertiga atas, HP di tengah, subtitle di atas zona UI Shorts (hindari 20% bawah)",
+    "forbidden": "dilarang: menyalin isi/aset/naskah channel sumber, klaim fitur yang tidak ada di aplikasi yang ditutorialkan, langkah melompat tanpa menunjukkan letak menu, teks tertutup UI Shorts",
+    "style": "vertikal 9:16, mockup/layar HP dominan di tengah, tiap bagian yang disebut narasi diberi panah merah + lingkaran sorot berdenyut + zoom-in sinkron lalu zoom-out (aturan tutorial Yamaru), label langkah besar di atas, subtitle karaoke 3 kata, label AI tampil"
+   },
+   "cta": {
+    "akhir": "ajakan simpan + subscribe/follow + janji seri berikutnya yang spesifik; funnel sosmed lain disebut di deskripsi",
+    "awal": "tanpa CTA di awal, hasil dulu sebagai hook",
+    "tengah": "penanda kemajuan ('tinggal satu langkah lagi')"
+   },
+   "safety": "Konten tutorial harus original dan benar-benar bisa diikuti: setiap langkah diverifikasi di aplikasi/versi yang disebut, nama menu persis, bila fitur berbayar/berbeda versi disebut jujur. Label AI wajib untuk visual/suara AI. Dilarang menjanjikan views/subscriber/penghasilan. Pola format boleh di-ATM, isi/naskah/aset channel lain tidak disalin. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Hasil akhir tidak tampil di 3 detik pertama",
+    "Langkah lebih dari 5 dalam satu Shorts",
+    "Panah/zoom tidak tepat ke menu yang disebut",
+    "Nama menu tidak persis seperti di layar",
+    "Thumbnail dibuat sesudah video"
+   ],
+   "example": {
+    "scenes": [
+     "Hasil dulu: thumbnail kecil tetap terbaca",
+     "Langkah 1: maksimal 4 kata",
+     "Langkah 2: satu objek utama",
+     "Langkah 3: kontras tinggi",
+     "Tes seukuran kuku",
+     "CTA simpan + seri hook 3 detik"
+    ],
+    "title": "Thumbnail Terbaca Seukuran Kuku, Cukup dari HP",
+    "narration": "Thumbnail kecil, tapi tetap terbaca. Ini caranya, cukup dari HP saja.",
+    "imagePrompt": "Vertical 9:16 phone screen mockup showing a bold readable thumbnail, red arrow and pulsing circle highlight with zoom-in on the thumbnail text, step label on top, karaoke subtitle, AI label, no watermark."
+   },
+   "checks": {
+    "items": [
+     "Hasil akhir tampil di 3 detik pertama",
+     "Thumbnail dibuat sebelum video",
+     "Langkah <=5, satu langkah satu scene",
+     "Panah+lingkaran+zoom tepat sasaran tiap menu yang disebut",
+     "Nama menu/tombol persis seperti di layar",
+     "Subtitle karaoke sinkron narasi",
+     "Narator santai berjeda antar langkah",
+     "Bukti hasil/tes nyata ditunjukkan",
+     "Label AI tampil",
+     "CTA simpan/subscribe di akhir, bukan di awal",
+     "Tidak ada klaim views/penghasilan",
+     "Isi/naskah/aset original, bukan salinan channel sumber"
+    ]
+   },
+   "ilmuNiche": "tutorial-hp-satset | Satu trik HP per video pendek: hasil akhir ditunjukkan 0-3 detik, lalu 3-5 langkah layar HP, tiap langkah diberi panah merah + lingkaran sorot + label + zoom sinkron dengan narasi, ditutup bukti hasil dan CTA simpan. Thumbnail dulu sebelum render; langkah yang disebut narasi wajib tersorot selama disebut.",
+   "multiAngle": "Layar HP tegak penuh untuk konteks, zoom-in ke tombol/menu yang disebut, lingkaran sorot + panah merah pada titik sentuh, zoom-out sebelum langkah berikut. Rekaman/mockup layar jujur, jangan mengaku rekaman asli bila mockup.",
+   "lipSync": "Narator santai berjeda; tidak ada tokoh berbicara di layar. Subtitle karaoke 3 kata sinkron suara; jeda napas antar langkah.",
+   "dialogRules": "Satu narator; tiap langkah satu kalimat perintah pendek; sebut nama menu persis seperti tampil di layar.",
+   "musicCues": "[MUSIK: ringan tutorial] pelan di bawah narasi; [SFX: klik] tiap ketukan tombol, [SFX: ding] saat bukti hasil muncul.",
+   "qcChecklist": [
+    "Frame pertama hook terbaca <2 detik",
+    "Panah/zoom tidak menutupi teks penting",
+    "Subtitle tidak tertutup UI Shorts",
+    "Durasi 45-75 detik, di bawah batas Shorts 3 menit",
+    "Loudness sekitar -14 LUFS",
+    "Transisi antar scene tidak mengganggu langkah"
+   ],
+   "stepMenu": [
+    {
+     "options": [
+      "tunjukkan hasil akhir 0-3 detik",
+      "teks hook <=6 kata",
+      "thumbnail dibuat dulu sebelum render"
+     ],
+     "step": "1. Hasil Dulu"
+    },
+    {
+     "options": [
+      "maks 3-5 langkah",
+      "satu langkah satu scene",
+      "panah+lingkaran+zoom ke menu yang disebut"
+     ],
+     "step": "2. Langkah Layar HP"
+    },
+    {
+     "options": [
+      "before-after",
+      "tes nyata di layar (mis. tes seukuran kuku)",
+      "sebut batas/kekurangan jujur"
+     ],
+     "step": "3. Bukti Hasil"
+    },
+    {
+     "options": [
+      "simpan + subscribe",
+      "janji seri berikutnya spesifik",
+      "sosmed lain di deskripsi"
+     ],
+     "step": "4. CTA + Funnel"
+    }
+   ],
+   "kualitas": "Contoh uji nyata 36,10 dtk lolos QC frame sorotan; vonis jadi belum masuk."
+  },
+  "voiceoverforge": {
+   "formatId": "voiceoverforge",
+   "version": "2026.12.23.1",
+   "label": "Voice-Over Forge (Master Skill)",
+   "cluster": "tutorial",
+   "factual": false,
+   "modeBrief": "Voice over AI berkualitas studio: hook bukti suara, satu fitur Gemini Speech Generation di Google AI Studio (aistudio.google.com/generate-speech), mode Single Speaker untuk narasi dan Multi Speaker untuk dialog, atur Temperature, pilih suara + Style Instruction, generate per chunk naskah, A/B suara dengan naskah sama, pilih pemenang, unduh dan rakit. Pola di-ATM dari tontonan penuh Kampus Tutorial 43aqL8RCYgE (6:05); naskah/contoh suara kreator tidak disalin.",
+   "structure": "hook bukti suara -> tentukan mode Single/Multi Speaker -> pecah naskah per chunk -> pilih suara + Style Instruction -> atur Temperature -> generate chunk -> A/B suara naskah sama -> pilih pemenang -> unduh -> rakit + loudness -14 LUFS + label AI",
+   "hookFormulas": [
+    "BUKTI SUARA: 3 detik hasil suara terbaik diputar dulu, baru caranya",
+    "SATU FITUR: satu fitur dituntaskan, bukan semua menu dibahas",
+    "A/B NYATA: naskah sama, dua suara, penonton ikut memilih"
+   ],
+   "narration": {
+    "tempo": "narator santai berjeda untuk dokumenter/tutorial; dialog multi-suara untuk drama",
+    "sentence": "chunk maks ±340 karakter per generate agar stabil; tanda baca = jeda napas",
+    "pov": "sesuai format: pencerita dekat atau dialog tokoh",
+    "triggers": "kata pemicu: dengarkan bedanya, suara pertama, suara kedua, pemenangnya"
+   },
+   "visual": {
+    "style": "layar Google AI Studio dengan panah merah+lingkaran+zoom ke mode, Temperature, pilihan suara, Style Instruction; waveform hasil; label AI",
+    "angles": "full layar konteks, zoom crop ke kontrol yang disebut",
+    "composition": "label langkah di atas, subtitle di atas zona UI Shorts",
+    "forbidden": "dilarang: meniru suara orang nyata/artis tanpa izin, mengklaim suara AI sebagai rekaman manusia, menyalin naskah kreator sumber"
+   },
+   "cta": {
+    "awal": "tanpa CTA, bukti suara dulu",
+    "tengah": "ajak komentar pilihan A/B",
+    "akhir": "simpan + seri suara berikutnya"
+   },
+   "safety": "Suara AI wajib label AI; dilarang meniru identitas suara orang nyata/artis tanpa izin. Ketentuan Google AI Studio/Gemini berlaku untuk output; cek saat generate. Handoff chunk: naskah bersih tanpa tag, satu chunk satu generate, simpan pengaturan pemenang (suara+Temperature+Style) agar konsisten antar chunk. Tanpa janji views/penghasilan. Aturan Yamaru mengikat: thumbnail/cover dulu sebelum render; format faktual riset bersumber fail-closed (<3 fakta berhenti, ideal 6-10); label AI bila platform mewajibkan; tanpa evasi limit/bonus/akun; tanpa klaim unlimited/viral/penghasilan; fakta produk jangan dikarang.",
+   "mistakes": [
+    "Chunk terlalu panjang (suara berubah di tengah)",
+    "Temperature terlalu tinggi untuk narasi faktual (intonasi liar)",
+    "Ganti suara di tengah proyek tanpa A/B",
+    "Style Instruction kosong/generik",
+    "Tidak menyimpan pengaturan pemenang"
+   ],
+   "example": {
+    "title": "Suara Dokumenter Santai Berjeda",
+    "narration": "Kenapa komodo hanya ada di Indonesia? Jawabannya kita bedah satu per satu.",
+    "imagePrompt": "Vertical 9:16 screen tutorial of an AI speech generation page, Single Speaker mode and voice picker highlighted with red arrow and circle zoom, waveform below, AI label, no watermark."
+   },
+   "checks": {
+    "label": "Voice-Over Forge",
+    "minScenes": 3,
+    "need": [
+     "chunk",
+     "label AI"
+    ],
+    "fix": "Pecah chunk, kunci suara+Temperature+Style pemenang A/B, label AI.",
+    "items": [
+     "Mode Single/Multi sesuai naskah",
+     "Style Instruction spesifik",
+     "Temperature sesuai format",
+     "Chunk ±340 karakter, berurutan",
+     "A/B naskah sama sebelum kunci suara",
+     "Pengaturan pemenang tersimpan",
+     "Loudness -14 LUFS, label AI"
+    ]
+   },
+   "ilmuNiche": "voice-over-forge | Suara AI dipilih lewat bukti, bukan tebakan: deteksi Single/Multi Speaker dari format \"Nama: baris\", Style Instruction builder, Temperature rendah untuk narasi stabil, sedang ekspresif, tinggi wajib A/B; naskah dipecah chunk ±340 karakter, A/B dua suara dengan naskah sama, handoff ke Google AI Studio Speech, unduh paket chunk. Dilarang meniru suara orang nyata tanpa izin. Thumbnail dulu untuk video tutorialnya.",
+   "multiAngle": "Layar alat TTS dengan zoom ke pilihan suara, Style Instruction, dan Temperature; gelombang audio hasil A/B berdampingan.",
+   "lipSync": "Hasil VO dicek sinkron subtitle karaoke; jeda napas antar kalimat dipertahankan.",
+   "dialogRules": "Multi-speaker: label nama konsisten, satu suara per tokoh; style instruction menyebut tempo, emosi, dan jeda.",
+   "musicCues": "Tanpa musik saat sampel suara diputar (biar bersih dinilai); [MUSIK: ringan] hanya di pembuka/penutup tutorial.",
+   "qcChecklist": [
+    "Mode Single/Multi sesuai naskah",
+    "Style Instruction spesifik",
+    "Temperature sesuai format",
+    "Chunk ±340 karakter, berurutan",
+    "A/B naskah sama sebelum kunci suara",
+    "Pengaturan pemenang tersimpan",
+    "Loudness -14 LUFS, label AI",
+    "Thumbnail/cover jadi sebelum render dan tokoh/produk terkunci sama di semua scene",
+    "Label AI aktif bila platform mewajibkan; tanpa klaim unlimited/viral/penghasilan",
+    "Subtitle karaoke sinkron suara; tidak ada frame hitam"
+   ],
+   "stepMenu": [
+    {
+     "step": "1. Mode",
+     "options": [
+      "Single Speaker: narasi satu suara",
+      "Multi Speaker: dialog dua tokoh atau lebih, format Nama: baris"
+     ]
+    },
+    {
+     "step": "2. Suara + Style Instruction",
+     "options": [
+      "pilih karakter suara sesuai format",
+      "Style Instruction spesifik: bahasa, tempo, emosi, jeda"
+     ]
+    },
+    {
+     "step": "3. Temperature",
+     "options": [
+      "rendah ±0,3-0,6: stabil untuk narasi faktual",
+      "sedang ±0,7-0,9: ekspresif seimbang",
+      "tinggi >1,0: variatif, risiko intonasi liar — uji dulu"
+     ]
+    },
+    {
+     "step": "4. Chunk + Generate",
+     "options": [
+      "naskah dipecah ±340 karakter/chunk",
+      "satu chunk satu generate, unduh berurutan"
+     ]
+    },
+    {
+     "step": "5. A/B + Rakit",
+     "options": [
+      "naskah sama dua suara/pengaturan, pilih pemenang",
+      "pengaturan pemenang dikunci semua chunk",
+      "rakit + loudness -14 LUFS + label AI"
+     ]
+    }
+   ],
+   "kualitas": "Rencana A/B + paket chunk .md tertanam; suara final tetap dicek telinga sebelum render."
   }
  }
 }
