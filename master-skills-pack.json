@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.23.3",
+ "packVersion": "2026.12.23.4",
  "app": "YAMARU AI STUDIO",
- "count": 290,
+ "count": 291,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -28230,6 +28230,121 @@
     }
    ],
    "kualitas": "Skill gerbang baru v2026.12.23.3 (aturan jadi 2026-12-23); belum teruji di tab asli — QC hasil pertama menunggu pemakaian nyata pada video sejarah/biografi berikutnya. Standar lolos: nol detail bibliografi karangan, pemetaan sumber→klaim lengkap, tiga keluaran wajib ada."
+  },
+  "transisibersuara": {
+   "formatId": "transisibersuara",
+   "version": "2026.12.23.4",
+   "label": "Agen Transisi Bersuara",
+   "cluster": "sistem",
+   "factual": false,
+   "modeBrief": "Transisi visual 26 gaya original (whip pan, zoom punch, flash putih, glitch halus, film burn, light leak, page turn, ink reveal, smoke wipe, glass shatter halus, speed ramp, match cut, morph, spin blur, slide bertingkat, iris, kaleidoskop singkat, dll) dipilih acak berbobot emosi/niche, tidak sama berurutan, seed proyek, mode Acak/Hemat/Dramatis, durasi 0,25-0,8 detik. Setiap transisi berpasangan SFX sintesis original Yamaru (whoosh, riser, boom lembut, shutter, paper, chime, reverse cymbal, bass drop, glitch tick, wind, water, drum hit, glass) sinkron titik potong, volume ducking otomatis -12 dB di bawah narasi/dialog, loudness akhir -14 LUFS. Pilihan suara Otomatis/Senyap/Dramatis tersimpan permanen. Render spec per scene (gaya, durasi, SFX, volume) masuk Paket Scene.",
+   "structure": "thumbnail dulu -> scene + emosi/niche dibaca -> gaya transisi dipilih berbobot (seed proyek, tidak sama berurutan) -> durasi sesuai mode -> SFX pasangan disintesis original -> ducking -12 dB di bawah narasi/dialog -> render spec per scene ke Paket Scene -> QC sinkron frame+audio -> loudness -14 LUFS + label AI",
+   "hookFormulas": [
+    "POTONGAN BERSUARA: pergantian scene pertama diberi SFX paling khas 0-3 detik.",
+    "TANPA JEDA MATI: tiap scene menyambung dengan transisi + bunyi, ritme tidak putus.",
+    "NARASI RAJA: SFX terasa tapi selalu di bawah suara narator."
+   ],
+   "narration": {
+    "pov": "narator/dialog format asal; SFX transisi tidak menggantikan suara tokoh",
+    "sentence": "kalimat tidak dipotong SFX; puncak bunyi tepat di titik potong antar scene",
+    "tempo": "ritme potongan mengikuti emosi: hemat untuk tenang/religi, dramatis untuk aksi/kejutan",
+    "triggers": "kata pemicu emosi menentukan bobot gaya: tiba-tiba, ternyata, tenang, promo, legenda"
+   },
+   "visual": {
+    "angles": "efek mengikuti arah gerak kamera scene: whip/slide searah pan, zoom punch ke subjek kunci, page turn untuk sejarah/buku",
+    "style": "transisi sinematik original antar scene, tokoh/produk terkunci tidak berubah oleh efek, label AI"
+   },
+   "cta": {
+    "akhir": "CTA spesifik satu saja + label AI",
+    "awal": "hook hasil/konflik dulu, tanpa CTA di awal",
+    "tengah": "penanda kemajuan atau cliffhanger tengah"
+   },
+   "safety": "Pola transisi bersuara boleh di-ATM dari video yang ditonton; gaya visual dirancang original Yamaru dan semua SFX disintesis sendiri, aset/suara/naskah kreator lain tidak disalin. SFX wajib ducking -12 dB di bawah narasi/dialog dan mode Senyap selalu tersedia. Thumbnail/cover dibuat dulu sebelum render, label AI aktif, tanpa janji views/viral/penghasilan.",
+   "mistakes": [
+    "SFX lebih keras dari narasi sampai kata tertutup",
+    "Transisi sama berurutan terus-menerus",
+    "Memakai aset suara/gaya kreator lain apa adanya",
+    "Mode dramatis untuk video religi/tenang tanpa alasan emosi",
+    "Loudness akhir tidak diukur, hasil pecah atau terlalu pelan",
+    "Spec transisi tidak masuk Paket Scene sehingga render ulang berbeda"
+   ],
+   "example": {
+    "imagePrompt": "Vertical cinematic storyboard frames with locked character, transition preview card, sound wave accent, AI label, no watermark.",
+    "narration": "Satu video, dua belas pergantian. Tiap potongan punya bunyinya sendiri, tapi narasi tetap yang utama.",
+    "scenes": [
+     "Hook judul CONTOH",
+     "Whip pan + whoosh ke scene aksi",
+     "Zoom punch + bass drop ke produk",
+     "Page turn + paper ke sejarah",
+     "Glitch halus + glitch tick ke fakta",
+     "Light leak + chime ke penutup"
+    ],
+    "title": "Contoh Transisi Bersuara — 12 Pergantian Scene"
+   },
+   "checks": {
+    "items": [
+     "26 gaya transisi visual tersedia, dipilih berbobot emosi/niche",
+     "Tidak ada gaya yang sama berurutan; seed proyek membuat rencana sama tiap render ulang",
+     "Durasi transisi 0,25-0,8 detik sesuai mode Acak/Hemat/Dramatis",
+     "Setiap transisi berpasangan SFX sintesis original sinkron titik potong",
+     "SFX ducking -12 dB di bawah narasi/dialog, tidak menutupi kata",
+     "Loudness akhir terukur -14 LUFS",
+     "Pilihan suara Otomatis/Senyap/Dramatis tersimpan permanen",
+     "Render spec per scene (gaya, durasi, SFX, volume) masuk Paket Scene",
+     "Thumbnail dulu + label AI; gaya dan suara original, bukan aset kreator lain"
+    ]
+   },
+   "ilmuNiche": "agen-transisi-bersuara | 26 gaya transisi visual original dipilih acak berbobot emosi/niche, seed proyek, tidak sama berurutan, mode Acak/Hemat/Dramatis, durasi 0,25-0,8 detik. 13 SFX sintesis original (whoosh, riser, boom lembut, shutter, paper, chime, reverse cymbal, bass drop, glitch tick, wind, water, drum hit, glass) sinkron titik potong, ducking -12 dB di bawah narasi/dialog, mode suara Otomatis/Senyap/Dramatis tersimpan permanen, loudness akhir -14 LUFS, render spec per scene masuk Paket Scene.",
+   "multiAngle": "Arah efek mengikuti gerak kamera dan subjek kunci scene asal/tujuan; tokoh/produk terkunci tidak berubah oleh transisi.",
+   "lipSync": "SFX tidak menggeser timing dialog; mulut/lip-sync scene asal dipertahankan, puncak SFX hanya di titik potong antar scene.",
+   "dialogRules": "Dialog/narasi format asal tidak dipotong SFX; puncak bunyi tepat di titik potong antar scene dan ducking -12 dB menjaga kata tetap jelas.",
+   "musicCues": "[SFX: pasangan gaya transisi, ducking -12 dB di bawah narasi/dialog] [MUSIK: suasana format asal]; mode Senyap mematikan SFX transisi tanpa mengubah musik.",
+   "qcChecklist": [
+    "26 gaya transisi visual original tersedia, dipilih berbobot emosi/niche",
+    "Tidak ada gaya sama berurutan; seed proyek membuat rencana sama tiap render ulang",
+    "Durasi 0,25-0,8 detik sesuai mode Acak/Hemat/Dramatis",
+    "13 SFX sintesis original berpasangan sinkron titik potong",
+    "Ducking -12 dB di bawah narasi/dialog, kata tidak tertutup",
+    "Mode suara Otomatis/Senyap/Dramatis tersimpan permanen",
+    "Loudness akhir terukur -14 LUFS",
+    "Render spec per scene (gaya, durasi, SFX, volume) masuk Paket Scene",
+    "Thumbnail/cover jadi sebelum render dan label AI aktif"
+   ],
+   "stepMenu": [
+    {
+     "options": [
+      "emosi tiap pergantian scene dari teks narasi",
+      "niche dari format terpilih",
+      "thumbnail/cover dulu"
+     ],
+     "step": "1. Baca Emosi + Niche"
+    },
+    {
+     "options": [
+      "26 gaya original, tidak sama berurutan",
+      "seed proyek tersimpan, rencana sama tiap render ulang",
+      "mode Acak/Hemat/Dramatis, durasi 0,25-0,8 detik"
+     ],
+     "step": "2. Pilih Gaya Berbobot"
+    },
+    {
+     "options": [
+      "SFX original per gaya, puncak sinkron titik potong",
+      "ducking otomatis -12 dB di bawah narasi/dialog",
+      "suara Otomatis/Senyap/Dramatis tersimpan"
+     ],
+     "step": "3. Pasangkan SFX Sintesis"
+    },
+    {
+     "options": [
+      "render spec per scene masuk Paket Scene",
+      "QC SFX terdengar sinkron, narasi tidak tertutup",
+      "loudness akhir terukur -14 LUFS + label AI"
+     ],
+     "step": "4. Spec + QC Audio"
+    }
+   ],
+   "kualitas": "Skill baru v2026.12.23.4; QC sinkron frame+audio, SFX terdengar tanpa menutup narasi, loudness akhir terukur -14 LUFS. Belum teruji di tab asli sampai pemakaian nyata pertama."
   }
  }
 }

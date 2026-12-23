@@ -1,8 +1,8 @@
 {
- "appVersion": "11.9.8",
- "skillPack": {
-  "version": "2026.12.23.3",
-  "notes": "290 Master Skill: 289 skill v2026.12.23.2 + 1 skill baru referensilengkap (Agen Referensi Lengkap) dan gerbang Referensi Lengkap (aturan jadi 2026-12-23) ditambahkan ke 17 entri sejarah/biografi/dokumenter/longform dan sejenisnya (sejarah, biografi, dokumenter, studiodokumenter, longformstory, mapstoryforge, militer, filmsejarahfilm, profil, penemuan, arkeologi, budaya, legenda, mitologi, ceritarakyat, studioceritarakyat, truecrime): bibliografi terverifikasi (penulis/judul persis/penerbit/tahun/jilid atau nomor hadis/ISBN-URL bila terverifikasi/tanggal akses), pemetaan sumber→klaim, fakta vs legenda/tradisi dibedakan, atribusi belum terverifikasi dinyatakan tanpa karangan detail, kitab klasik termasyhur valid bila relevan dengan jilid terverifikasi per edisi, layar referensi penutup (boleh 2 layar), deskripsi upload siap salin, file REFERENSI-LENGKAP di Paket Scene, render/upload ditahan bila referensi belum lengkap. appVersion tetap 11.9.8."
- },
- "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
+  "appVersion": "11.9.8",
+  "skillPack": {
+    "version": "2026.12.23.4",
+    "notes": "291 Master Skill: 290 skill v2026.12.23.3 + 1 skill baru transisibersuara (Agen Transisi Bersuara): 26 gaya transisi visual original dipilih acak berbobot emosi/niche, seed proyek, tidak sama berurutan, mode Acak/Hemat/Dramatis durasi 0,25-0,8 detik; 13 SFX sintesis original sinkron titik potong dengan ducking -12 dB di bawah narasi/dialog, mode suara Otomatis/Senyap/Dramatis tersimpan permanen, loudness akhir -14 LUFS, render spec per scene masuk Paket Scene. appVersion tetap 11.9.8."
+  },
+  "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
 }
