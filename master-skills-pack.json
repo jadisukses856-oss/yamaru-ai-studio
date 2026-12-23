@@ -1,7 +1,7 @@
 {
- "packVersion": "2026.12.23.5",
+ "packVersion": "2026.12.23.7",
  "app": "YAMARU AI STUDIO",
- "count": 292,
+ "count": 296,
  "skillLock": {
   "formatId": "cariskill",
   "version": "2026.12.17.4",
@@ -28369,6 +28369,117 @@
     "forbidden": "dilarang: clickbait tidak sesuai isi, angka karangan, janji penghasilan/views"
    },
    "cta": "akhir: satu pertanyaan komentar spesifik; pin komentar terbaik; follow untuk seri berikutnya"
+  },
+  "masterbuilder2": {
+   "formatId": "masterbuilder2",
+   "version": "2026.12.23.1",
+   "label": "Master Skill 2.0 — Autonomous Software Engineering (15 Agen + Orchestrator)",
+   "cluster": "sistem",
+   "modeBrief": "Mengubah ide bahasa natural menjadi aplikasi web/mobile siap uji lewat organisasi AI: 15 agen spesialis (Product Manager, Business Analyst, Software Architect, UI/UX, Frontend, Backend, Database, API Integration, Security, QA Automation, Performance, DevOps, Mobile, Accessibility, Documentation) dikoordinasi Orchestrator yang menyelesaikan konflik. Project context memory dijaga, autonomous engineering ide->spesifikasi->arsitektur->generate->DB->backend->frontend->integrasi->tes->perbaiki->artefak->deploy terisolasi. Security zero trust least privilege, rahasia tidak di frontend, AI safety governance persetujuan manusia aksi sensitif, automated quality engine laporan jujur hanya tes yang dijalankan, database intelligence migrasi reversibel, cloud deployment terverifikasi, mobile/offline dibedakan jujur, autonomous maintenance, multi-tenant SaaS isolasi workspace, cost intelligence batas anggaran, WCAG 2.2 + lokalisasi, release quality gate menahan rilis bila build/tes kritis/keamanan/migrasi/backup/izin/artefak/konfigurasi belum terverifikasi. Non-negotiable: tidak ada fungsi palsu, URL/APK karangan, klaim tes tanpa bukti, hapus data tanpa izin, bocor rahasia, rilis tidak aman.",
+   "structure": "ide -> Orchestrator bagi tugas 15 agen -> konteks proyek -> arsitektur -> UI -> frontend/backend/DB/API -> security+QA+perf+a11y -> gerbang rilis -> deploy terverifikasi -> maintenance",
+   "hookFormulas": [
+    "Satu ide, satu tim AI: 15 agen spesialis bekerja, Orchestrator menjaga gerbang rilis."
+   ],
+   "narration": {
+    "tempo": "jelaskan per agen singkat, bukti tes disebut apa adanya",
+    "sentence": "kalimat pendek, satu gagasan",
+    "pov": "tim engineering yang transparan",
+    "triggers": "ternyata, kuncinya, gerbangnya, buktinya"
+   },
+   "visual": {
+    "style": "Kantor Agen Builder: roster agen kiri-kanan status hidup, grafik handoff tengah, progress proyek, slider agen aktif + bantuan AI",
+    "angles": "dashboard satu layar HP+laptop",
+    "composition": "satu fokus orkestrasi",
+    "forbidden": "dilarang: klaim deploy/APK/tes berhasil tanpa bukti, angka karangan"
+   },
+   "cta": "akhir: jalankan tim AI, cek gerbang rilis sebelum deploy"
+  },
+  "creator3": {
+   "formatId": "creator3",
+   "version": "2026.12.23.1",
+   "label": "Master Skills 3.0 — Ultimate Creator (Creator/Video/SEO/Traffic/Image/Audio/Live/Business)",
+   "cluster": "kreator",
+   "modeBrief": "Creator Intelligence 15, Video Editing 20+16 lanjutan (dua mode: timeline profesional + editing otomatis), SEO 20, Traffic Growth 20, Image 10, Audio 15, Live 10, Business Monetization 15, Content Intelligence 10, Publishing 10. Menu 12 studio satu layar. One-Click Creator Factory: satu ide menjadi riset, strategi, naskah, media, video utama + 5 pendek, thumbnail, caption per platform, SEO, artikel, landing, jadwal, laporan. Bawaan produk: semua pengguna satu platform, premium biaya operasional efisien, dua mode video satu studio.",
+   "structure": "ide -> riset audiens/keyword/tren -> strategi -> naskah+storyboard -> media -> video automation -> SEO -> distribusi -> publishing persetujuan -> analytics -> optimasi data nyata",
+   "hookFormulas": [
+    "Satu ide masuk, satu paket kampanye keluar: riset sampai laporan performa."
+   ],
+   "narration": {
+    "tempo": "santai berjeda, bukti disebut apa adanya",
+    "sentence": "kalimat pendek satu gagasan",
+    "pov": "kreator profesional transparan",
+    "triggers": "ternyata, kuncinya, buktinya, langkahnya"
+   },
+   "visual": {
+    "style": "12 studio satu layar, kartu neon ungu-biru-cyan, thumbnail hook dulu, label ILUSTRASI AI",
+    "camera": "zoom sinkron bagian yang disebut, panah+lingkaran untuk tutorial"
+   },
+   "cta": "Preview dan persetujuan pengguna sebelum publikasi; label AI bila platform mewajibkan.",
+   "guardrails": [
+    "Tanpa janji viral/views/penghasilan/lolos monetisasi",
+    "Konten orisinal, ATM pola bukan jiplak",
+    "Lisensi musik/footage/suara terverifikasi",
+    "Fakta bersumber, legenda dibedakan",
+    "Publish hanya API resmi + OAuth + persetujuan manusia"
+   ]
+  },
+  "viral4": {
+   "formatId": "viral4",
+   "version": "2026.12.23.1",
+   "label": "Master Skill 4.0 — Viral & Monetization Intelligence (25 skill)",
+   "cluster": "kreator",
+   "modeBrief": "25 Viral Growth skills: Hook Lab 5-10 hook berskor heuristik transparan tanpa clickbait menipu, Retention Architecture, Shareability/Save-Worthy, Thumbnail CTR, Drop-Off Detector, Monetization Guard per platform YouTube/TikTok/Instagram/Facebook (originalitas, copyright, repetitif, policy, disclosure AI/sponsor, rekomendasi, metadata, kelayakan akun), Growth Experiment hook/thumbnail/judul/durasi/retention dari data aktual. Target jutaan views = target eksperimen, bukan janji; tanpa bot/views palsu/manipulasi algoritma; keputusan distribusi dan monetisasi di platform.",
+   "structure": "riset topik -> Hook Lab -> retention architecture -> produksi -> packaging lab -> optimasi per platform -> Monetization Guard -> publish persetujuan -> performance learning",
+   "hookFormulas": [
+    "Hook kuat dibuktikan isi, guard lolos checklist, data nyata yang memutuskan langkah berikut."
+   ],
+   "narration": {
+    "tempo": "santai berjeda, bukti disebut apa adanya",
+    "sentence": "kalimat pendek satu gagasan",
+    "pov": "kreator profesional transparan",
+    "triggers": "ternyata, kuncinya, buktinya, langkahnya"
+   },
+   "visual": {
+    "style": "12 studio satu layar, kartu neon ungu-biru-cyan, thumbnail hook dulu, label ILUSTRASI AI",
+    "camera": "zoom sinkron bagian yang disebut, panah+lingkaran untuk tutorial"
+   },
+   "cta": "Preview dan persetujuan pengguna sebelum publikasi; label AI bila platform mewajibkan.",
+   "guardrails": [
+    "Tanpa janji viral/views/penghasilan/lolos monetisasi",
+    "Konten orisinal, ATM pola bukan jiplak",
+    "Lisensi musik/footage/suara terverifikasi",
+    "Fakta bersumber, legenda dibedakan",
+    "Publish hanya API resmi + OAuth + persetujuan manusia"
+   ]
+  },
+  "umkm5": {
+   "formatId": "umkm5",
+   "version": "2026.12.23.1",
+   "label": "Master Skill 5.0 — Universal Video & UMKM Factory (30 skill, semua niche)",
+   "cluster": "jualan",
+   "modeBrief": "Universal niche intelligence 30 kategori termasuk kustom, 30 skill pre/pro/post-production, UMKM Video Factory: promo produk, katalog, diskon, launching, testimoni berizin, menu, proses produksi, brand story, marketplace, WhatsApp, TikTok Shop sesuai aturan. Product Lock/Logo Lock/Text Accuracy Lock/Brand Color/Character Consistency/Scene Continuity/Reference Image Matching: produk tidak diubah menyesatkan, harga/teks persis, tidak mengarang spesifikasi/testimoni/sertifikasi/klaim. Zero-Defect QA pipeline: input/script/visual/audio/timeline/brand/platform/subtitle/export, cacat kritis blokir rilis, perbaiki-render ulang-uji ulang, persetujuan manusia. Tiga level: UMKM Quick, Professional Creator, Hollywood-Style.",
+   "structure": "brief produk -> konsep+storyboard+shot list -> produksi terkunci produk/logo/teks -> editing dua mode -> Zero-Defect QA -> preview persetujuan -> export per platform",
+   "hookFormulas": [
+    "Dari satu foto produk jadi kampanye iklan profesional, produk tetap persis aslinya."
+   ],
+   "narration": {
+    "tempo": "santai berjeda, bukti disebut apa adanya",
+    "sentence": "kalimat pendek satu gagasan",
+    "pov": "kreator profesional transparan",
+    "triggers": "ternyata, kuncinya, buktinya, langkahnya"
+   },
+   "visual": {
+    "style": "12 studio satu layar, kartu neon ungu-biru-cyan, thumbnail hook dulu, label ILUSTRASI AI",
+    "camera": "zoom sinkron bagian yang disebut, panah+lingkaran untuk tutorial"
+   },
+   "cta": "Preview dan persetujuan pengguna sebelum publikasi; label AI bila platform mewajibkan.",
+   "guardrails": [
+    "Tanpa janji viral/views/penghasilan/lolos monetisasi",
+    "Konten orisinal, ATM pola bukan jiplak",
+    "Lisensi musik/footage/suara terverifikasi",
+    "Fakta bersumber, legenda dibedakan",
+    "Publish hanya API resmi + OAuth + persetujuan manusia"
+   ]
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "appVersion": "11.9.8",
  "skillPack": {
-  "version": "2026.12.23.5",
-  "notes": "292 Master Skill: 291 skill v2026.12.23.4 + 1 skill baru channelops (Agen Operasional Channel, ATM pola video TikTok @itsjwireal, original Yamaru): 11 alat kelola channel — 5 hook dari 21 rumus original berskor transparan, lint judul+thumbnail satu pasangan, daftar edit transkrip, triase komentar 4 tumpukan, jadwal sesuai jam luang, pencari video meledak kelipatan median, pembaca retensi, kandidat Shorts, SEO jujur, chapter tervalidasi, audit satu perbaikan. Skor heuristik, bukan janji views, tidak publish otomatis. appVersion tetap 11.9.8."
+  "version": "2026.12.23.7",
+  "notes": "296 Master Skill: 293 skill v2026.12.23.6 + creator3 (Master Skills 3.0 Creator/Video/SEO/Traffic, 12 studio, One-Click Creator Factory) + viral4 (4.0 Viral & Monetization: Hook Lab berskor, Monetization Guard per platform, Growth Experiment, tanpa janji viral) + umkm5 (5.0 Universal Video UMKM Factory semua niche, Product/Logo/Text Lock, Zero-Defect QA blokir cacat kritis, 3 level produksi). Bawaan produk: semua pengguna satu platform, premium efisien, dua mode video. appVersion tetap 11.9.8."
  },
  "notes": "Upgrade v2026.12.20.5: Master Skill Musik + Agen Cover/Thumbnail tertanam. App tetap 11.9.8 (tes v11.10.0 berjalan)."
 }
